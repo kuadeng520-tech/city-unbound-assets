@@ -1,0 +1,6038 @@
+{
+ "D-0001": {
+  "file": "voice/lines/wangayi/D-0001.mp3",
+  "section": "1",
+  "speaker": "NPC·王阿姨",
+  "text": "晨光好呀，吃过早饭没？",
+  "voice": "claire"
+ },
+ "D-0002": {
+  "file": "voice/lines/wangayi/D-0002.mp3",
+  "section": "1",
+  "speaker": "NPC·王阿姨",
+  "text": "我现在没个固定班，先在广场这边活动活动。",
+  "voice": "claire"
+ },
+ "D-0003": {
+  "file": "voice/lines/wangayi/D-0003.mp3",
+  "section": "1",
+  "speaker": "NPC·王阿姨",
+  "text": "慢点走，外滩人多，看着点脚下。",
+  "voice": "claire"
+ },
+ "D-0004": {
+  "file": "voice/lines/laochen/D-0004.mp3",
+  "section": "1",
+  "speaker": "NPC·老陈",
+  "text": "站岗中，有事招呼一声。",
+  "voice": "charles"
+ },
+ "D-0005": {
+  "file": "voice/lines/laochen/D-0005.mp3",
+  "section": "1",
+  "speaker": "NPC·老陈",
+  "text": "陆家嘴这边晚上灯光老灵的。",
+  "voice": "charles"
+ },
+ "D-0006": {
+  "file": "voice/lines/laochen/D-0006.mp3",
+  "section": "1",
+  "speaker": "NPC·老陈",
+  "text": "过马路看车，安全第一。",
+  "voice": "charles"
+ },
+ "D-0007": {
+  "file": "voice/lines/xiaolin/D-0007.mp3",
+  "section": "1",
+  "speaker": "NPC·小林",
+  "text": "刚下班，准备去外滩吹吹风。",
+  "voice": "anna"
+ },
+ "D-0008": {
+  "file": "voice/lines/xiaolin/D-0008.mp3",
+  "section": "1",
+  "speaker": "NPC·小林",
+  "text": "今天的会开得头昏脑涨。",
+  "voice": "anna"
+ },
+ "D-0009": {
+  "file": "voice/lines/xiaolin/D-0009.mp3",
+  "section": "1",
+  "speaker": "NPC·小林",
+  "text": "你也常来陆家嘴这边吗？",
+  "voice": "anna"
+ },
+ "D-0010": {
+  "file": "voice/lines/aqiang/D-0010.mp3",
+  "section": "1",
+  "speaker": "NPC·阿强",
+  "text": "手上还有两单，先走了啊！",
+  "voice": "benjamin"
+ },
+ "D-0011": {
+  "file": "voice/lines/aqiang/D-0011.mp3",
+  "section": "1",
+  "speaker": "NPC·阿强",
+  "text": "这一片我熟，哪家店出餐快门儿清。",
+  "voice": "benjamin"
+ },
+ "D-0012": {
+  "file": "voice/lines/aqiang/D-0012.mp3",
+  "section": "1",
+  "speaker": "NPC·阿强",
+  "text": "骑车注意安全，头盔戴好。",
+  "voice": "benjamin"
+ },
+ "D-0013": {
+  "file": "voice/lines/xiaozhou/D-0013.mp3",
+  "section": "1",
+  "speaker": "NPC·小周",
+  "text": "最近在找新工作，先在广场这边帮帮忙。",
+  "voice": "alex"
+ },
+ "D-0014": {
+  "file": "voice/lines/xiaozhou/D-0014.mp3",
+  "section": "1",
+  "speaker": "NPC·小周",
+  "text": "以前守便利店，夜里饿了的人全靠那口热乎的。",
+  "voice": "alex"
+ },
+ "D-0015": {
+  "file": "voice/lines/xiaozhou/D-0015.mp3",
+  "section": "1",
+  "speaker": "NPC·小周",
+  "text": "你要是知道哪儿招人，记得告诉我一声。",
+  "voice": "alex"
+ },
+ "D-0016": {
+  "file": "voice/lines/amay/D-0016.mp3",
+  "section": "1",
+  "speaker": "NPC·阿May",
+  "text": "现在在正大广场这边做活，手艺还在，生煎现做现卖。",
+  "voice": "bella"
+ },
+ "D-0017": {
+  "file": "voice/lines/amay/D-0017.mp3",
+  "section": "1",
+  "speaker": "NPC·阿May",
+  "text": "吃饱了才有力气逛街，对伐？",
+  "voice": "bella"
+ },
+ "D-0018": {
+  "file": "voice/lines/amay/D-0018.mp3",
+  "section": "1",
+  "speaker": "NPC·阿May",
+  "text": "饿了就来店里坐坐，生煎套餐管饱。",
+  "voice": "bella"
+ },
+ "D-0019": {
+  "file": "voice/lines/chenlaoshi/D-0019.mp3",
+  "section": "1",
+  "speaker": "NPC·陈老师",
+  "text": "外滩这一排老建筑，每栋都有故事。",
+  "voice": "diana"
+ },
+ "D-0020": {
+  "file": "voice/lines/chenlaoshi/D-0020.mp3",
+  "section": "1",
+  "speaker": "NPC·陈老师",
+  "text": "看书要爱惜，折角可不行。",
+  "voice": "diana"
+ },
+ "D-0021": {
+  "file": "voice/lines/chenlaoshi/D-0021.mp3",
+  "section": "1",
+  "speaker": "NPC·陈老师",
+  "text": "安静看书的人，运气都不会差。",
+  "voice": "diana"
+ },
+ "D-0022": {
+  "file": "voice/lines/xiaomei/D-0022.mp3",
+  "section": "1",
+  "speaker": "NPC·小美",
+  "text": "我在备考呢，想考去苏州那边的学校。",
+  "voice": "anna"
+ },
+ "D-0023": {
+  "file": "voice/lines/xiaomei/D-0023.mp3",
+  "section": "1",
+  "speaker": "NPC·小美",
+  "text": "广场这边采光好，坐得住，适合看书。",
+  "voice": "anna"
+ },
+ "D-0024": {
+  "file": "voice/lines/xiaomei/D-0024.mp3",
+  "section": "1",
+  "speaker": "NPC·小美",
+  "text": "等考完了，我要把外滩夜景看个够。",
+  "voice": "anna"
+ },
+ "D-0025": {
+  "file": "voice/lines/daliu/D-0025.mp3",
+  "section": "1",
+  "speaker": "NPC·大刘",
+  "text": "滨江这一带我天天巡，路熟得很。",
+  "voice": "david"
+ },
+ "D-0026": {
+  "file": "voice/lines/daliu/D-0026.mp3",
+  "section": "1",
+  "speaker": "NPC·大刘",
+  "text": "在江边走走停停，扶好栏杆，安全第一。",
+  "voice": "david"
+ },
+ "D-0027": {
+  "file": "voice/lines/daliu/D-0027.mp3",
+  "section": "1",
+  "speaker": "NPC·大刘",
+  "text": "这一片我守了八年了，闭着眼都认路。",
+  "voice": "david"
+ },
+ "D-0028": {
+  "file": "voice/lines/wangayi/D-0028.mp3",
+  "section": "2",
+  "speaker": "NPC·王阿姨",
+  "text": "每天沿着江边走两圈，风吹着，人精神。你们年轻人也要多动动，别老坐着。",
+  "voice": "claire"
+ },
+ "D-0029": {
+  "file": "voice/lines/wangayi/D-0029.mp3",
+  "section": "2",
+  "speaker": "NPC·王阿姨",
+  "text": "我女儿在苏州工作，忙是忙，每个周末都打电话回来。你们年轻人，在外头也要多往家里报平安。",
+  "voice": "claire"
+ },
+ "D-0030": {
+  "file": "voice/lines/wangayi/D-0030.mp3",
+  "section": "2",
+  "speaker": "NPC·王阿姨",
+  "text": "哎哟，嘴真甜！今早晨练多走了两圈，人精神了，气色自然就好。",
+  "voice": "claire"
+ },
+ "D-0031": {
+  "file": "voice/lines/laochen/D-0031.mp3",
+  "section": "2",
+  "speaker": "NPC·老陈",
+  "text": "上海中心，632 米，我天天在它脚底下站岗。抬头看久了，脖子都练出劲儿了。",
+  "voice": "charles"
+ },
+ "D-0032": {
+  "file": "voice/lines/laochen/D-0032.mp3",
+  "section": "2",
+  "speaker": "NPC·老陈",
+  "text": "我刚站岗那会儿，陆家嘴还没这么多高楼。现在夜里灯一亮，跟天上的星星连成一片，看不够。",
+  "voice": "charles"
+ },
+ "D-0033": {
+  "file": "voice/lines/laochen/D-0033.mp3",
+  "section": "2",
+  "speaker": "NPC·老陈",
+  "text": "那是！站岗就得有个站岗的样子。腰板挺直，心里也敞亮。",
+  "voice": "charles"
+ },
+ "D-0034": {
+  "file": "voice/lines/xiaolin/D-0034.mp3",
+  "section": "2",
+  "speaker": "NPC·小林",
+  "text": "忙是真忙，不过项目上线那天，看着东方明珠的灯，觉得都值了。你呢，工作顺不顺心？",
+  "voice": "anna"
+ },
+ "D-0035": {
+  "file": "voice/lines/xiaolin/D-0035.mp3",
+  "section": "2",
+  "speaker": "NPC·小林",
+  "text": "真的吗？今天特意早起化了妆……被你看出来了，还挺开心的。",
+  "voice": "anna"
+ },
+ "D-0036": {
+  "file": "voice/lines/xiaolin/D-0036.mp3",
+  "section": "2",
+  "speaker": "NPC·小林",
+  "text": "好呀！外滩的晚风最舒服了。下次下班，你在滨江那边等我，不见不散。",
+  "voice": "anna"
+ },
+ "D-0037": {
+  "file": "voice/lines/aqiang/D-0037.mp3",
+  "section": "2",
+  "speaker": "NPC·阿强",
+  "text": "外滩那几家老字号最稳，出餐快还不撒汤。新开的店你得等，急死个人。",
+  "voice": "benjamin"
+ },
+ "D-0038": {
+  "file": "voice/lines/aqiang/D-0038.mp3",
+  "section": "2",
+  "speaker": "NPC·阿强",
+  "text": "勤快点一天五六十单。累是累，可看着这座城市从早忙到晚，心里也热乎。",
+  "voice": "benjamin"
+ },
+ "D-0039": {
+  "file": "voice/lines/aqiang/D-0039.mp3",
+  "section": "2",
+  "speaker": "NPC·阿强",
+  "text": "哎，谢了兄弟！跑了一上午，正渴着呢。你这人，能处！",
+  "voice": "benjamin"
+ },
+ "D-0040": {
+  "file": "voice/lines/xiaozhou/D-0040.mp3",
+  "section": "2",
+  "speaker": "NPC·小周",
+  "text": "投了几份简历，还在等消息。以前守店时饭团和关东煮卖得最好，夜里加班的人全靠它们续命。",
+  "voice": "alex"
+ },
+ "D-0041": {
+  "file": "voice/lines/xiaozhou/D-0041.mp3",
+  "section": "2",
+  "speaker": "NPC·小周",
+  "text": "嘿嘿，强迫症晚期。以前理货架就讲究整齐，现在干啥都改不了这个习惯。",
+  "voice": "alex"
+ },
+ "D-0042": {
+  "file": "voice/lines/xiaozhou/D-0042.mp3",
+  "section": "2",
+  "speaker": "NPC·小周",
+  "text": "想闯一闯呗。这座城市机会多，人也热心——像你这样的朋友，就挺好的。",
+  "voice": "alex"
+ },
+ "D-0043": {
+  "file": "voice/lines/amay/D-0043.mp3",
+  "section": "2",
+  "speaker": "NPC·阿May",
+  "text": "火候是关键：急不得，也拖不得。趁热出锅那一声『滋啦』，最治愈了。",
+  "voice": "bella"
+ },
+ "D-0044": {
+  "file": "voice/lines/amay/D-0044.mp3",
+  "section": "2",
+  "speaker": "NPC·阿May",
+  "text": "那当然，师傅手把手教的！等我有了新店面，第一个请你尝尝我的手艺。",
+  "voice": "bella"
+ },
+ "D-0045": {
+  "file": "voice/lines/amay/D-0045.mp3",
+  "section": "2",
+  "speaker": "NPC·阿May",
+  "text": "我老家在安徽，小时候过年才吃得上家乡小吃。把年味做成日常，是我一直想做的事。",
+  "voice": "bella"
+ },
+ "D-0046": {
+  "file": "voice/lines/chenlaoshi/D-0046.mp3",
+  "section": "2",
+  "speaker": "NPC·陈老师",
+  "text": "《上海老建筑》吧，从外滩看到石库门，看完再去街上走一圈，这座城就不一样了。",
+  "voice": "diana"
+ },
+ "D-0047": {
+  "file": "voice/lines/chenlaoshi/D-0047.mp3",
+  "section": "2",
+  "speaker": "NPC·陈老师",
+  "text": "每栋老房子都有故事。武康大楼、国际饭店……有空我带你去认认门牌，讲讲背后的掌故。",
+  "voice": "diana"
+ },
+ "D-0048": {
+  "file": "voice/lines/chenlaoshi/D-0048.mp3",
+  "section": "2",
+  "speaker": "NPC·陈老师",
+  "text": "小时候家里没电视，抱着一本旧书能看一下午。后来发现，书里有整个世界，就再也放不下了。",
+  "voice": "diana"
+ },
+ "D-0049": {
+  "file": "voice/lines/xiaomei/D-0049.mp3",
+  "section": "2",
+  "speaker": "NPC·小美",
+  "text": "现代物流管理，我想考去苏州那边的学校。数学有点难，不过在广场长椅上自习，氛围也好，坐得住。",
+  "voice": "anna"
+ },
+ "D-0050": {
+  "file": "voice/lines/xiaomei/D-0050.mp3",
+  "section": "2",
+  "speaker": "NPC·小美",
+  "text": "谢谢你……其实我压力挺大的。听你这么说，心里松快多了。等考完试，我请你喝奶茶！",
+  "voice": "anna"
+ },
+ "D-0051": {
+  "file": "voice/lines/xiaomei/D-0051.mp3",
+  "section": "2",
+  "speaker": "NPC·小美",
+  "text": "苏州那边学校多、机会也多。不过上海我也舍不得，到时候……走一步看一步吧，先把试考好。",
+  "voice": "anna"
+ },
+ "D-0052": {
+  "file": "voice/lines/daliu/D-0052.mp3",
+  "section": "2",
+  "speaker": "NPC·大刘",
+  "text": "一排老建筑全是故事：汇丰、海关、和平饭店……顺着江边走一圈，老上海和新上海全看遍了。",
+  "voice": "david"
+ },
+ "D-0053": {
+  "file": "voice/lines/daliu/D-0053.mp3",
+  "section": "2",
+  "speaker": "NPC·大刘",
+  "text": "那是，江边人多，眼睛得尖，脚步得稳。安全这根弦，在我这儿从不松。",
+  "voice": "david"
+ },
+ "D-0054": {
+  "file": "voice/lines/daliu/D-0054.mp3",
+  "section": "2",
+  "speaker": "NPC·大刘",
+  "text": "八年喽。看着陆家嘴一年比一年亮堂，江边的人换了一茬又一茬，我这脚步还没停。",
+  "voice": "david"
+ },
+ "D-0055": {
+  "file": "voice/lines/xiaolin/D-0055.mp3",
+  "section": "3",
+  "speaker": "NPC·小林",
+  "text": "其实……我也一直在等你开口。从你在外滩陪我看夜景那天起，我就知道是你了。往后下班的路，我们一起走。",
+  "voice": "anna"
+ },
+ "D-0056": {
+  "file": "voice/lines/xiaolin/D-0056.mp3",
+  "section": "3",
+  "speaker": "NPC·小林",
+  "text": "对不起，我现在满脑子都是工作，还没准备好谈感情。我们先做好朋友，好吗？",
+  "voice": "anna"
+ },
+ "D-0057": {
+  "file": "voice/lines/xiaozhou/D-0057.mp3",
+  "section": "3",
+  "speaker": "NPC·小周",
+  "text": "我、我本来想等你生日，买束花送你的……既然你先说了，那就从今天起，你就是我心里最要紧的人。",
+  "voice": "alex"
+ },
+ "D-0058": {
+  "file": "voice/lines/xiaozhou/D-0058.mp3",
+  "section": "3",
+  "speaker": "NPC·小周",
+  "text": "你这话把我问愣住了……我还没想过这些。先让我缓缓，咱们还是好朋友，行吗？",
+  "voice": "alex"
+ },
+ "D-0059": {
+  "file": "voice/lines/chat-duixiang/D-0059.mp3",
+  "section": "3",
+  "speaker": "NPC（聊天对象）",
+  "text": "哇，「〔…〕」！太破费了……谢谢你，我会好好收着的。（好感 +〔…〕）",
+  "voice": "alex"
+ },
+ "D-0060": {
+  "file": "voice/lines/xitong-riji/D-0060.mp3",
+  "section": "3",
+  "speaker": "系统（魔都日记）",
+  "text": "你和〔…〕在一起了。魔都的日子，从此多了一个人陪你走。",
+  "voice": "alex"
+ },
+ "D-0061": {
+  "file": "voice/lines/xitong-kaiju/D-0061.mp3",
+  "section": "4",
+  "speaker": "系统（开局引导）",
+  "text": "阿哥，车就停在明珠广场边上，先抬头看看东方明珠，再兜一圈。",
+  "voice": "alex"
+ },
+ "D-0062": {
+  "file": "voice/lines/xitong-kaiju/D-0062.mp3",
+  "section": "4",
+  "speaker": "系统（开局引导）",
+  "text": "新订单来了！电动车就停在住所门口路边，先骑车去沪丰食品取餐，超时要扣钱的。",
+  "voice": "alex"
+ },
+ "D-0063": {
+  "file": "voice/lines/xitong-kaiju/D-0063.mp3",
+  "section": "4",
+  "speaker": "系统（开局引导）",
+  "text": "九点半上海中心有个会，别迟到。车停在明珠广场边上。",
+  "voice": "alex"
+ },
+ "D-0064": {
+  "file": "voice/lines/xitong-renwu/D-0064.mp3",
+  "section": "4",
+  "speaker": "系统（任务中心）",
+  "text": "开车去上海中心大厦门口接朋友",
+  "voice": "alex"
+ },
+ "D-0065": {
+  "file": "voice/lines/xitong-renwu/D-0065.mp3",
+  "section": "4",
+  "speaker": "系统（任务中心）",
+  "text": "朋友上车了：先去陆家嘴兜一圈！",
+  "voice": "alex"
+ },
+ "D-0066": {
+  "file": "voice/lines/xitong-renwu/D-0066.mp3",
+  "section": "4",
+  "speaker": "系统（任务中心）",
+  "text": "带朋友到东方明珠塔下打卡拍照",
+  "voice": "alex"
+ },
+ "D-0067": {
+  "file": "voice/lines/xitong-renwu/D-0067.mp3",
+  "section": "4",
+  "speaker": "系统（任务中心）",
+  "text": "打卡完成！朋友说晚上外滩夜景更灵。",
+  "voice": "alex"
+ },
+ "D-0068": {
+  "file": "voice/lines/xitong-renwu/D-0068.mp3",
+  "section": "4",
+  "speaker": "系统（任务中心）",
+  "text": "回外滩滨江看夜景（切到夜晚更有味道）",
+  "voice": "alex"
+ },
+ "D-0069": {
+  "file": "voice/lines/xitong-renwu/D-0069.mp3",
+  "section": "4",
+  "speaker": "系统（任务中心）",
+  "text": "朋友请你吃了顿好的，红包 +¥888。",
+  "voice": "alex"
+ },
+ "D-0070": {
+  "file": "voice/lines/xitong-renwu/D-0070.mp3",
+  "section": "4",
+  "speaker": "系统（任务中心）",
+  "text": "到沪丰食品取餐",
+  "voice": "alex"
+ },
+ "D-0071": {
+  "file": "voice/lines/xitong-renwu/D-0071.mp3",
+  "section": "4",
+  "speaker": "系统（任务中心）",
+  "text": "餐取到了，送到外滩滨江的顾客手里。",
+  "voice": "alex"
+ },
+ "D-0072": {
+  "file": "voice/lines/xitong-renwu/D-0072.mp3",
+  "section": "4",
+  "speaker": "系统（任务中心）",
+  "text": "把餐送到外滩滨江",
+  "voice": "alex"
+ },
+ "D-0073": {
+  "file": "voice/lines/xitong-renwu/D-0073.mp3",
+  "section": "4",
+  "speaker": "系统（任务中心）",
+  "text": "准时送达！配送费 +¥28，好评。",
+  "voice": "alex"
+ },
+ "D-0074": {
+  "file": "voice/lines/xitong-renwu/D-0074.mp3",
+  "section": "4",
+  "speaker": "系统（任务中心）",
+  "text": "回东方明珠塔下取下一单",
+  "voice": "alex"
+ },
+ "D-0075": {
+  "file": "voice/lines/xitong-renwu/D-0075.mp3",
+  "section": "4",
+  "speaker": "系统（任务中心）",
+  "text": "取到了，是送去上海中心的加急单。",
+  "voice": "alex"
+ },
+ "D-0076": {
+  "file": "voice/lines/xitong-renwu/D-0076.mp3",
+  "section": "4",
+  "speaker": "系统（任务中心）",
+  "text": "过江送到上海中心大厦门口",
+  "voice": "alex"
+ },
+ "D-0077": {
+  "file": "voice/lines/xitong-renwu/D-0077.mp3",
+  "section": "4",
+  "speaker": "系统（任务中心）",
+  "text": "加急单送达！配送费 +¥45，今天收入破百。",
+  "voice": "alex"
+ },
+ "D-0078": {
+  "file": "voice/lines/xitong-renwu/D-0078.mp3",
+  "section": "4",
+  "speaker": "系统（任务中心）",
+  "text": "开车过江，到上海中心大厦门口",
+  "voice": "alex"
+ },
+ "D-0079": {
+  "file": "voice/lines/xitong-renwu/D-0079.mp3",
+  "section": "4",
+  "speaker": "系统（任务中心）",
+  "text": "准时到！会议顺利，方案一次通过。",
+  "voice": "alex"
+ },
+ "D-0080": {
+  "file": "voice/lines/xitong-renwu/D-0080.mp3",
+  "section": "4",
+  "speaker": "系统（任务中心）",
+  "text": "去东方明珠塔下接客户",
+  "voice": "alex"
+ },
+ "D-0081": {
+  "file": "voice/lines/xitong-renwu/D-0081.mp3",
+  "section": "4",
+  "speaker": "系统（任务中心）",
+  "text": "客户接到，她想先去外滩逛逛。",
+  "voice": "alex"
+ },
+ "D-0082": {
+  "file": "voice/lines/xitong-renwu/D-0082.mp3",
+  "section": "4",
+  "speaker": "系统（任务中心）",
+  "text": "带客户去外滩滨江看夜景",
+  "voice": "alex"
+ },
+ "D-0083": {
+  "file": "voice/lines/xitong-renwu/D-0083.mp3",
+  "section": "4",
+  "speaker": "系统（任务中心）",
+  "text": "夜景看好了！客户很满意，报销 +¥200。",
+  "voice": "alex"
+ },
+ "D-0084": {
+  "file": "voice/lines/xitong-renwu/D-0084.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "城市不只是用来逛的——从这一课起，你建的东西会真实地留在这个世界里。先打开建设模式，看看你手里有什么工具。",
+  "voice": "alex"
+ },
+ "D-0085": {
+  "file": "voice/lines/xitong-renwu/D-0085.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：退出建设模式不会丢任何东西，随时可以再进来。",
+  "voice": "alex"
+ },
+ "D-0086": {
+  "file": "voice/lines/xitong-renwu/D-0086.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "路是城市的血管。在建设模式里用道路工具点出一条折线（至少一端接上现有道路），它会变成真实可走、可开、可导航的路。",
+  "voice": "alex"
+ },
+ "D-0087": {
+  "file": "voice/lines/xitong-renwu/D-0087.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "落点不合规（穿楼／穿水／没接上路网）会被拒绝并说明原因，改个位置重试即可。",
+  "voice": "alex"
+ },
+ "D-0088": {
+  "file": "voice/lines/xitong-renwu/D-0088.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "一条断头路价值有限。再修一条路，让至少两条你建的路都接通现有路网（或彼此相连），路网才开始成形。",
+  "voice": "alex"
+ },
+ "D-0089": {
+  "file": "voice/lines/xitong-renwu/D-0089.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "接网口径：端点距现有道路或另一条玩家道路 90 米内算接通；把新路一端点到老路边上即可。",
+  "voice": "alex"
+ },
+ "D-0090": {
+  "file": "voice/lines/xitong-renwu/D-0090.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "先规划、再建设。用区划工具圈出一块住宅区——区划会以蓝色半透明面真实显示在世界里，它是放住宅的前提。",
+  "voice": "alex"
+ },
+ "D-0091": {
+  "file": "voice/lines/xitong-renwu/D-0091.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "区划至少 3 个顶点、100 平方米，且不得压到已有建筑和水面。",
+  "voice": "alex"
+ },
+ "D-0092": {
+  "file": "voice/lines/xitong-renwu/D-0092.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "在刚划好的住宅区里放下第一栋住宅（占位白模，第一阶段只做外部体块＋碰撞）。放好后回漫游看看——它真的站在那儿。",
+  "voice": "alex"
+ },
+ "D-0093": {
+  "file": "voice/lines/xitong-renwu/D-0093.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "住宅只能放在住宅区内；与已有建筑重叠会被拒绝并提示「位置被占用」。",
+  "voice": "alex"
+ },
+ "D-0094": {
+  "file": "voice/lines/xitong-renwu/D-0094.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "建好的东西要留得住。打开城市数据面板核对你的建设计数（真实计数，来自玩家建设域），再保存一次游戏——建设成果和任务进度在同一份存档里。",
+  "voice": "alex"
+ },
+ "D-0095": {
+  "file": "voice/lines/xitong-renwu/D-0095.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "面板里人口／就业／经济仍显示「尚未建立模型」是如实标注，不是故障——第一阶段不做这些模拟。",
+  "voice": "alex"
+ },
+ "D-0096": {
+  "file": "voice/lines/xitong-renwu/D-0096.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "先把城市走熟：打开手机看一眼任务，打开地图认认路，再切到第一人称走上一小段——这座城接下来还要靠双脚丈量。",
+  "voice": "alex"
+ },
+ "D-0097": {
+  "file": "voice/lines/xitong-renwu/D-0097.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：面板随时能开，路随时能走。",
+  "voice": "alex"
+ },
+ "D-0098": {
+  "file": "voice/lines/xitong-renwu/D-0098.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "V 键切换第一／第三人称；走 50 米、跑 50 米、跳一次、按 F 互动一次——移动的基本功就齐了。",
+  "voice": "alex"
+ },
+ "D-0099": {
+  "file": "voice/lines/xitong-renwu/D-0099.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "跳跃是空格（已核实存在）；互动键 F 对着车门、居民或设施按。",
+  "voice": "alex"
+ },
+ "D-0100": {
+  "file": "voice/lines/xitong-renwu/D-0100.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "打开全屏地图，用文字搜索「上海中心」并设为目的地，再跟着导航路线走到外滩滨江——路线沿真实道路算，偏离太多会重算（全程重算不超过 2 次）。",
+  "voice": "alex"
+ },
+ "D-0101": {
+  "file": "voice/lines/xitong-renwu/D-0101.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "重算超过 2 次不判失败——回到路线附近重新出发即可，本条件按接取后累计重算次数判。",
+  "voice": "alex"
+ },
+ "D-0102": {
+  "file": "voice/lines/xitong-renwu/D-0102.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "驾驶基础不能丢：找到你的车（出身座驾或出生点旁的轿车），上车开满 200 米，再稳稳停下、下车。",
+  "voice": "alex"
+ },
+ "D-0103": {
+  "file": "voice/lines/xitong-renwu/D-0103.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "撞墙不会判失败；把车停稳（速度归零）再下车即可。GLB 轿车只能在道路上开，出身座驾不限。",
+  "voice": "alex"
+ },
+ "D-0104": {
+  "file": "voice/lines/xitong-renwu/D-0104.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "这座城里不少建筑能真进去：东方明珠、上海中心、金茂、环球、水族馆、美术馆……走到入口按 F 进一座看看（白模流线，先验证空间连通）。",
+  "voice": "alex"
+ },
+ "D-0105": {
+  "file": "voice/lines/xitong-renwu/D-0105.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：任选一座可进入建筑，入口处都有交互提示。",
+  "voice": "alex"
+ },
+ "D-0106": {
+  "file": "voice/lines/xitong-renwu/D-0106.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "地铁 2／14 号线、观光隧道、轮渡都真实运营（公交 71 路已下线，不在本任务内）。任选一样，完整乘坐一次：上车（登船）→ 到站下车。",
+  "voice": "alex"
+ },
+ "D-0107": {
+  "file": "voice/lines/xitong-renwu/D-0107.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "中途下错站不判失败：再坐一次完整行程即可（起终点位移需 ≥300 米）。",
+  "voice": "alex"
+ },
+ "D-0108": {
+  "file": "voice/lines/xitong-renwu/D-0108.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "建设专项一：修一条真实完整的新路——几何看得见、导航算得出、车开得上去。在你修的路上实际驾驶至少 50 米，才算修通。",
+  "voice": "alex"
+ },
+ "D-0109": {
+  "file": "voice/lines/xitong-renwu/D-0109.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "判定读真实世界：只有「记录了一条路」不算数——路要真能开、导航真能走（§8.3 判定铁律）。",
+  "voice": "alex"
+ },
+ "D-0110": {
+  "file": "voice/lines/xitong-renwu/D-0110.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "建设专项二：划出一片住宅区，在区内放下至少两栋住宅——一片小小的居民区就在世界里立起来了（外部可见＋碰撞，内部房间第一阶段不做）。",
+  "voice": "alex"
+ },
+ "D-0111": {
+  "file": "voice/lines/xitong-renwu/D-0111.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "住宅必须落在住宅区内才计数（建筑记录里有所属区划）。",
+  "voice": "alex"
+ },
+ "D-0112": {
+  "file": "voice/lines/xitong-renwu/D-0112.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "建设专项三：划商业区、放一间商铺，再回漫游走过去——按 F 进店，在自己店里完成一次消费。商铺是真实可交互的，不是摆设。",
+  "voice": "alex"
+ },
+ "D-0113": {
+  "file": "voice/lines/xitong-renwu/D-0113.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "进店与消费都读真实事件：站在店外、或只开店没消费，都不算完成。",
+  "voice": "alex"
+ },
+ "D-0114": {
+  "file": "voice/lines/xitong-renwu/D-0114.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "建设专项四：规划要能改。把一条你建的路改个宽度档，或者干脆拆掉——拆掉之后路要真的消失，导航也不许再走它。",
+  "voice": "alex"
+ },
+ "D-0115": {
+  "file": "voice/lines/xitong-renwu/D-0115.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "只能改／拆自己建的路；真实道路（REAL_ROADS）一律不动。",
+  "voice": "alex"
+ },
+ "D-0116": {
+  "file": "voice/lines/xitong-renwu/D-0116.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "建设专项五：把一栋你建的建筑移动／旋转／改尺寸，或者拆除它。拆除后走到原址——碰撞应该已经不在了。",
+  "voice": "alex"
+ },
+ "D-0117": {
+  "file": "voice/lines/xitong-renwu/D-0117.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "移动时先注销旧碰撞、再按新位置登记；改完回漫游核对位置真的变了。",
+  "voice": "alex"
+ },
+ "D-0118": {
+  "file": "voice/lines/xitong-renwu/D-0118.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "建设专项六：先保存一次，再退出重进（或读取存档槽）——你建的路、区、楼要一栋不少地回来，位置朝向数量都不变，任务进度也不能丢。",
+  "voice": "alex"
+ },
+ "D-0119": {
+  "file": "voice/lines/xitong-renwu/D-0119.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "读档后数量对不上不会判完成：先确认建设产物都在，再保存一次、重进一次。",
+  "voice": "alex"
+ },
+ "D-0120": {
+  "file": "voice/lines/xitong-renwu/D-0120.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "漫游生活一：在你亲手建起来的小街区里过日子——从你建的住宅出发，走到你建的商铺。目标就是你建的那两栋，拆了任何一栋，任务都会失效。",
+  "voice": "alex"
+ },
+ "D-0121": {
+  "file": "voice/lines/xitong-renwu/D-0121.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "目标建筑被删 → 任务置为失败，可重新接取（目标会按当时的建设产物重新钉）。",
+  "voice": "alex"
+ },
+ "D-0122": {
+  "file": "voice/lines/xitong-renwu/D-0122.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "漫游生活二：走进你建的商铺，按 F 进店，完成一次消费——你建的店，要真的能用。",
+  "voice": "alex"
+ },
+ "D-0123": {
+  "file": "voice/lines/xitong-renwu/D-0123.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "消费读现金扣减与购物事件；店被拆了任务会失效，可重接。",
+  "voice": "alex"
+ },
+ "D-0124": {
+  "file": "voice/lines/xitong-renwu/D-0124.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "漫游生活三：开上你自己修的路——在玩家道路上实际驾驶至少 50 米，再把车停稳、下车。你修的路，要真的能通车。",
+  "voice": "alex"
+ },
+ "D-0125": {
+  "file": "voice/lines/xitong-renwu/D-0125.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "判定读驾驶位置与玩家道路的真实距离，不认「在路边开过」。",
+  "voice": "alex"
+ },
+ "D-0126": {
+  "file": "voice/lines/xitong-renwu/D-0126.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "漫游生活四（联合验证）：在你建的街区里过完一条生活路线——沿你修的路走或开 20 米、在你建的商铺消费一次、最后回到你建的住宅。建设、导航、漫游、交互，一次验完。",
+  "voice": "alex"
+ },
+ "D-0127": {
+  "file": "voice/lines/xitong-renwu/D-0127.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "任一目标产物被删，任务失效可重接；三段都读真实世界状态与事件。",
+  "voice": "alex"
+ },
+ "D-0128": {
+  "file": "voice/lines/xitong-renwu/D-0128.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "任务、订单、职业、社交全在手机里：打开手机任务页，看看当前能接什么。之后接单、打卡、请假都要从这里走。",
+  "voice": "alex"
+ },
+ "D-0129": {
+  "file": "voice/lines/xitong-renwu/D-0129.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：手机随时能打开。",
+  "voice": "alex"
+ },
+ "D-0130": {
+  "file": "voice/lines/xitong-renwu/D-0130.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "跑单、找岗、赴约都要先认路：打开地图，看看自己在哪、目标在哪，再设一次导航。",
+  "voice": "alex"
+ },
+ "D-0131": {
+  "file": "voice/lines/xitong-renwu/D-0131.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：地图随时能打开。",
+  "voice": "alex"
+ },
+ "D-0132": {
+  "file": "voice/lines/xitong-renwu/D-0132.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "魔都值得留影：打开拍照模式，给眼前的街景拍一张，照片会进手机相册——以后带游客看景点也要拍照留档。",
+  "voice": "alex"
+ },
+ "D-0133": {
+  "file": "voice/lines/xitong-renwu/D-0133.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：拍照模式随时能开。",
+  "voice": "alex"
+ },
+ "D-0134": {
+  "file": "voice/lines/xitong-renwu/D-0134.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "欢迎来到魔都。先认识你的两个随身工具：打开手机看一眼（任务和状态都在里面），再打开地图认认这座城市的模样。",
+  "voice": "alex"
+ },
+ "D-0135": {
+  "file": "voice/lines/xitong-renwu/D-0135.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：面板随时能开，关掉重开也算数。",
+  "voice": "alex"
+ },
+ "D-0136": {
+  "file": "voice/lines/xitong-renwu/D-0136.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "V 键在第一人称和第三人称之间切换：第一人称看细节，第三人称看全局。两种视角各切到一次，把手感找回来。",
+  "voice": "alex"
+ },
+ "D-0137": {
+  "file": "voice/lines/xitong-renwu/D-0137.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：多按几次 V 即可，两种视角都停留过才算。",
+  "voice": "alex"
+ },
+ "D-0138": {
+  "file": "voice/lines/xitong-renwu/D-0138.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "移动基本功：走 50 米、跑 50 米、跳一次（空格，已核实可用）、对着车门/居民/设施按 F 互动一次。这座城靠双脚和好奇心打开。",
+  "voice": "alex"
+ },
+ "D-0139": {
+  "file": "voice/lines/xitong-renwu/D-0139.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "跳跃是空格；互动键 F 要对着可互动对象按（车门、居民、设施旁都有提示）。",
+  "voice": "alex"
+ },
+ "D-0140": {
+  "file": "voice/lines/xitong-renwu/D-0140.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "打开全屏地图，用文字搜索「上海中心」——搜索走真实地点库（searchPlaces），选中结果设为导航目的地，路线会沿真实道路算出来。",
+  "voice": "alex"
+ },
+ "D-0141": {
+  "file": "voice/lines/xitong-renwu/D-0141.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "搜不到时检查输入的是「上海中心」四个字；设导航要在搜索结果或地图上点一个目的地。",
+  "voice": "alex"
+ },
+ "D-0142": {
+  "file": "voice/lines/xitong-renwu/D-0142.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "找到你的车——出身座驾（外卖电动车）停在住所门口路边，出生点旁还有一辆 GLB 轿车。走近车门按 F 上车，再下车一次，驾驶的第一步就完成了。",
+  "voice": "alex"
+ },
+ "D-0143": {
+  "file": "voice/lines/xitong-renwu/D-0143.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "上不了车先看提示：共享车要先租，自己的车走近车门按 F 即可。",
+  "voice": "alex"
+ },
+ "D-0144": {
+  "file": "voice/lines/xitong-renwu/D-0144.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "开出去：驾驶行驶满 200 米，再把车稳稳停下（速度归零）。驾驶距离只按认领车辆累计——自己的车，或正处于你有效租赁中的共享车（driveTaskCredit 唯一谓词）。",
+  "voice": "alex"
+ },
+ "D-0145": {
+  "file": "voice/lines/xitong-renwu/D-0145.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "撞墙不判失败；把车停稳再下车。GLB 轿车只能在道路上开。",
+  "voice": "alex"
+ },
+ "D-0146": {
+  "file": "voice/lines/xitong-renwu/D-0146.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "设一个导航目的地，跟着路线一路到达外滩滨江。路线沿真实路网算，偏离 70 米会重算——全程重算不超过 2 次才算合格（读 routeProgress 的重算计数）。",
+  "voice": "alex"
+ },
+ "D-0147": {
+  "file": "voice/lines/xitong-renwu/D-0147.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "重算超 2 次不判失败：回到路线附近重新设一次导航再出发即可（计数按接取后累计）。",
+  "voice": "alex"
+ },
+ "D-0148": {
+  "file": "voice/lines/xitong-renwu/D-0148.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "换乘练习：从陆家嘴坐地铁 2 号线到南京东路，再换 14 号线回陆家嘴（或轮渡＋地铁组合）——完成两次完整乘坐（起终点位移 ≥300 米才算一次）。公交 71 路已下线，不在本任务内。",
+  "voice": "alex"
+ },
+ "D-0149": {
+  "file": "voice/lines/xitong-renwu/D-0149.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "中途下错站不判失败：再坐一次完整行程即可，两次不要求同一天。",
+  "voice": "alex"
+ },
+ "D-0150": {
+  "file": "voice/lines/xitong-renwu/D-0150.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "从这一课起你不只是游客。打开建设模式（真实建设视角），选一个工具在地面上点出第一个草稿点——放置预览出来了，建设的手感就有了。",
+  "voice": "alex"
+ },
+ "D-0151": {
+  "file": "voice/lines/xitong-renwu/D-0151.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：预览只是草稿，不落点、不花钱，随时能清掉重来。",
+  "voice": "alex"
+ },
+ "D-0152": {
+  "file": "voice/lines/xitong-renwu/D-0152.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "动手建：在建设视角里画一条真实的路（落点合规、至少一端接上路网），再划一个真实的区（区划以半透明 overlay 显示在世界里，存档可查）。",
+  "voice": "alex"
+ },
+ "D-0153": {
+  "file": "voice/lines/xitong-renwu/D-0153.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "判定读真实世界状态：路要真生成、区要真存在；落点穿楼/穿水/没接网会被拒绝并说明原因。",
+  "voice": "alex"
+ },
+ "D-0154": {
+  "file": "voice/lines/xitong-renwu/D-0154.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "在区划里放建筑：一栋住宅白模＋一间商铺白模。放好后它们真实可见、有碰撞、随存档保存——回漫游走过去摸一摸。",
+  "voice": "alex"
+ },
+ "D-0155": {
+  "file": "voice/lines/xitong-renwu/D-0155.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "建筑只能放在对应区划内（住宅进住宅区、商铺进商业区）；与已有建筑重叠会被拒绝。",
+  "voice": "alex"
+ },
+ "D-0156": {
+  "file": "voice/lines/xitong-renwu/D-0156.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "打开数据面板，看一眼你的真实建设计数（人口/就业/经济等模型尚未建立，面板如实标注、不会拿放置数量冒充）。然后做一次真实调整：改一条路或移动一栋建筑，指标随之变化。",
+  "voice": "alex"
+ },
+ "D-0157": {
+  "file": "voice/lines/xitong-renwu/D-0157.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "调整只认真实变更事件（改路/移楼/拆楼）；面板里「尚未建立模型」是如实标注，不是故障。",
+  "voice": "alex"
+ },
+ "D-0158": {
+  "file": "voice/lines/xitong-renwu/D-0158.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "城市建设从一条路开始。在建设模式里用道路工具画出一条合规折线（逐点不穿楼、不穿水、至少一端接通现有路网），并选定宽度档（3.5 米单车道或 7 米双车道）。",
+  "voice": "alex"
+ },
+ "D-0159": {
+  "file": "voice/lines/xitong-renwu/D-0159.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "落点不合规会被拒绝并说明原因（穿楼/穿水/未接网/太短），换个位置重试即可。",
+  "voice": "alex"
+ },
+ "D-0160": {
+  "file": "voice/lines/xitong-renwu/D-0160.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "规划要落地成通行：新路须四条判定全过——几何真实生成、接通路网、导航能算出经过它的路线、你亲自开车在上面走满 30 米。存档一致性由统一世界状态保证（建设与任务进度同一份存档）。",
+  "voice": "alex"
+ },
+ "D-0161": {
+  "file": "voice/lines/xitong-renwu/D-0161.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "判定读真实世界：只有「记录了一条路」不算数——路要真能开、导航真能走。",
+  "voice": "alex"
+ },
+ "D-0162": {
+  "file": "voice/lines/xitong-renwu/D-0162.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "先规划、再建设：用区划工具圈出一块住宅区。区划以蓝色半透明面真实显示在世界里，并随存档保存——这是之后放住宅的前提。",
+  "voice": "alex"
+ },
+ "D-0163": {
+  "file": "voice/lines/xitong-renwu/D-0163.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "区划至少 3 个顶点、100 平方米，且不得压到已有建筑和水面。",
+  "voice": "alex"
+ },
+ "D-0164": {
+  "file": "voice/lines/xitong-renwu/D-0164.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "同住宅区一样的手法，圈出一块商业区（橙色 overlay）。商业区是放商铺的前提，先把地留出来。",
+  "voice": "alex"
+ },
+ "D-0165": {
+  "file": "voice/lines/xitong-renwu/D-0165.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "区划至少 3 个顶点、100 平方米，且不得压到已有建筑和水面。",
+  "voice": "alex"
+ },
+ "D-0166": {
+  "file": "voice/lines/xitong-renwu/D-0166.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "给公共服务留一块地：圈出一块公共设施区（绿色 overlay）。医院学校式的公共建筑今后就落在这里，第一阶段先放公共服务白模。",
+  "voice": "alex"
+ },
+ "D-0167": {
+  "file": "voice/lines/xitong-renwu/D-0167.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "区划至少 3 个顶点、100 平方米，且不得压到已有建筑和水面。",
+  "voice": "alex"
+ },
+ "D-0168": {
+  "file": "voice/lines/xitong-renwu/D-0168.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "在公共设施区里放下一栋公共服务建筑（白模）：有体块、有碰撞、随存档保存，回漫游能走到它跟前。放完保存一次游戏，让成果落盘。",
+  "voice": "alex"
+ },
+ "D-0169": {
+  "file": "voice/lines/xitong-renwu/D-0169.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "公共建筑只能放在公共设施区内；保存前删掉它，判定会按世界现态不通过（判定时刻重读）。",
+  "voice": "alex"
+ },
+ "D-0170": {
+  "file": "voice/lines/xitong-renwu/D-0170.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "指定区域：上海中心门口（2352,985）到三件套广场（2445.5,939.5）。接取时会先实测一次两地间的导航路线长度；你修一条能让路线变短的路，再让系统按真实路网重测——路线确实缩短了，才算改善。",
+  "voice": "alex"
+ },
+ "D-0171": {
+  "file": "voice/lines/xitong-renwu/D-0171.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "路线没缩短不算完成：在两地之间修一条更直的接驳路再测。判定只认 planRoute 的真实路网实测，不认口头描述。",
+  "voice": "alex"
+ },
+ "D-0172": {
+  "file": "voice/lines/xitong-renwu/D-0172.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "陆家嘴信号路口 INT-28（1950.8,867.8，交通规则层登记的信号路口）一带通行慢。先到现场定位，再修一条分流路，最后用导航实测对比上海中心—三件套广场的路线是否缩短。拥堵度量模型尚未建立：本任务不编拥堵百分比，只认通行路线实测。",
+  "voice": "alex"
+ },
+ "D-0173": {
+  "file": "voice/lines/xitong-renwu/D-0173.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "分流路要真能缩短实测路线才算解决；站在路口不动、或修一条无关的路，都不会通过判定。",
+  "voice": "alex"
+ },
+ "D-0174": {
+  "file": "voice/lines/xitong-renwu/D-0174.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "给公共交通做接驳：在陆家嘴站附近修一条接驳路（或站点步行接驳路），然后亲自坐一次地铁/轮渡/观光隧道验证可达。公交 71 路已下线，规划不得使用它。",
+  "voice": "alex"
+ },
+ "D-0175": {
+  "file": "voice/lines/xitong-renwu/D-0175.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "接驳路须真实生成并保存；乘坐须完整一次（起终点位移 ≥300 米）。",
+  "voice": "alex"
+ },
+ "D-0176": {
+  "file": "voice/lines/xitong-renwu/D-0176.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "在公共设施区内新增一处服务设施，再打开数据面板查看覆盖统计——覆盖只按「区划内设施数」单独统计（实测计数），不换算服务人口（人口模型尚未建立）。",
+  "voice": "alex"
+ },
+ "D-0177": {
+  "file": "voice/lines/xitong-renwu/D-0177.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "设施必须落在公共设施区内才计数（建筑记录里有所属区划）；面板数字是设施计数，不是人口覆盖率。",
+  "voice": "alex"
+ },
+ "D-0178": {
+  "file": "voice/lines/xitong-renwu/D-0178.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "打开收支面板，只读你的真实流水（life.cash 的收入与支出记录），再完成一次有记录的调整：修一条路或让一间商铺开店。城市财政模型尚未建立——本任务只做「看真实流水＋做一次真实调整」，不写财政赤字解决、不做模拟结论。",
+  "voice": "alex"
+ },
+ "D-0179": {
+  "file": "voice/lines/xitong-renwu/D-0179.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "调整只认有记录的真实动作（新建道路/建筑、商铺开店）；只看面板不调整不会完成。",
+  "voice": "alex"
+ },
+ "D-0180": {
+  "file": "voice/lines/xitong-renwu/D-0180.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "在商业区放一栋商业建筑，岗位数按放置记录登记（几栋建筑＝几条岗位登记记录）。就业模型尚未建立：面板与本任务只登记动作记录，不写「新增就业 N 人」式的模拟结论。放完打开数据面板核对登记。",
+  "voice": "alex"
+ },
+ "D-0181": {
+  "file": "voice/lines/xitong-renwu/D-0181.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "商业建筑须真实放置并保存；登记口径是放置记录，不是就业人数统计。",
+  "voice": "alex"
+ },
+ "D-0182": {
+  "file": "voice/lines/xitong-renwu/D-0182.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "让你建的商铺动起来：开店营业，再在自己店里完成一次消费。口径说清：这里的「营业记录」就是开店与消费的动作记录本身，不冒充营业额（营业额模型尚未建立）。",
+  "voice": "alex"
+ },
+ "D-0183": {
+  "file": "voice/lines/xitong-renwu/D-0183.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "先有一间自己建的商铺：走到商铺前按 F 打开店铺面板开店，再买一份商品。",
+  "voice": "alex"
+ },
+ "D-0184": {
+  "file": "voice/lines/xitong-renwu/D-0184.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "开一家店，然后让时间走满一个游戏日（统一时钟累计 1440 游戏分钟）：开店事件在前、跨日在后，营业记录才成立。时间按 gameClock 统一时钟判定，与倍率档位无关。",
+  "voice": "alex"
+ },
+ "D-0185": {
+  "file": "voice/lines/xitong-renwu/D-0185.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "跨日只认统一时钟真实流逝的游戏分钟；退出游戏离线暂停，时间不会离线推进。",
+  "voice": "alex"
+ },
+ "D-0186": {
+  "file": "voice/lines/xitong-renwu/D-0186.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "在住宅区里放一栋住宅：白模体块＋碰撞＋保存，漫游里真实可见。说清口径：这里只验「房子建起来了」——居民入住模型尚未建立，本任务不写居民入住（面板上的入住登记只是动作记录）。",
+  "voice": "alex"
+ },
+ "D-0187": {
+  "file": "voice/lines/xitong-renwu/D-0187.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "住宅只能放在住宅区内；放好又拆掉，判定按世界现态不通过。",
+  "voice": "alex"
+ },
+ "D-0188": {
+  "file": "voice/lines/xitong-renwu/D-0188.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "在商业区里放一间商铺，再回漫游走到它跟前按 F 打开店铺面板。第一阶段商铺只有外部体块＋店铺面板，不冒充真实内装。",
+  "voice": "alex"
+ },
+ "D-0189": {
+  "file": "voice/lines/xitong-renwu/D-0189.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "商铺只能放在商业区内；进店判定读真实交互事件，站在店外不算。",
+  "voice": "alex"
+ },
+ "D-0190": {
+  "file": "voice/lines/xitong-renwu/D-0190.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "综合验收：修一条新路、划一个新区、放一栋新建筑，三件全是真实世界状态——路能走、区可见、楼能撞。把你这一阵子学的建设手艺一次用完。",
+  "voice": "alex"
+ },
+ "D-0191": {
+  "file": "voice/lines/xitong-renwu/D-0191.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "三件都按接取后的新增量判定（baseline 差值）；接取前建好的不算在本任务内。",
+  "voice": "alex"
+ },
+ "D-0192": {
+  "file": "voice/lines/xitong-renwu/D-0192.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "复盘一次调整：移动/旋转/改尺寸一栋你建的建筑，或者干脆拆除它（撤销口径见建设模式的改/拆操作）。调整前后打开数据面板对比指标变化——判定只认真实变更事件或数量真实减少。",
+  "voice": "alex"
+ },
+ "D-0193": {
+  "file": "voice/lines/xitong-renwu/D-0193.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "只能改/拆自己建的建筑；真实建筑（注册表 433 栋）一律不动。取消本任务不会撤销任何已做的调整。",
+  "voice": "alex"
+ },
+ "D-0194": {
+  "file": "voice/lines/xitong-renwu/D-0194.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "先去认识这座城市的门面：走到东方明珠塔下（地点库已核验：塔高 468 米），再进一座可进入建筑内部看看——到达只是第一步，认识它才算完成。",
+  "voice": "alex"
+ },
+ "D-0195": {
+  "file": "voice/lines/xitong-renwu/D-0195.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "进馆要在入口处按交互提示进入（东方明珠内部流线已建）；只在塔下打卡不算完成。",
+  "voice": "alex"
+ },
+ "D-0196": {
+  "file": "voice/lines/xitong-renwu/D-0196.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "登上中国第一高楼：用塔顶传送或内部流线登上上海中心观景层（观景层 deckY 631.15 米，地点库登记塔高 632 米），在云端看一眼这座城市。",
+  "voice": "alex"
+ },
+ "D-0197": {
+  "file": "voice/lines/xitong-renwu/D-0197.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "塔顶传送在游览面板里（需玩法与碰撞开关就绪）；在地面门口转圈不算登塔。",
+  "voice": "alex"
+ },
+ "D-0198": {
+  "file": "voice/lines/xitong-renwu/D-0198.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "在陆家嘴金融区走一圈：先到三件套广场（陆家嘴代表点），再到上海中心门口——脚下这栋就是城市制高点（632 米）。两个点都走到，才算认识了这片金融商务区。",
+  "voice": "alex"
+ },
+ "D-0199": {
+  "file": "voice/lines/xitong-renwu/D-0199.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：两个点先后到达即可，顺序不限（到达按到过锁存）。",
+  "voice": "alex"
+ },
+ "D-0200": {
+  "file": "voice/lines/xitong-renwu/D-0200.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "在陆家嘴逛一次街：完成一次真实消费——结账事件成立意味着现金真的扣减、东西真的进背包（库存变化可在手机背包里核对）。",
+  "voice": "alex"
+ },
+ "D-0201": {
+  "file": "voice/lines/xitong-renwu/D-0201.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "现金不够结不了账：先做几个任务攒点钱。只把东西放进购物篮不算消费。",
+  "voice": "alex"
+ },
+ "D-0202": {
+  "file": "voice/lines/xitong-renwu/D-0202.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "第一天上班别迟到：到达上海中心门口的工作点（2352,985），在交互点按 F 把事情办起来——各身份的任务链都从这里的工作地开始（身份链口径）。",
+  "voice": "alex"
+ },
+ "D-0203": {
+  "file": "voice/lines/xitong-renwu/D-0203.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "互动要在工作点附近按 F（对着交互提示）；只路过门口不算到岗。",
+  "voice": "alex"
+ },
+ "D-0204": {
+  "file": "voice/lines/xitong-renwu/D-0204.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "赶一趟早高峰：在统一时钟 7–9 点时段内累计身处满 10 个游戏分钟，并完成一次完整公共交通乘坐。时间按 gameClock 判定——调倍率档位只改流速，不改时段口径。",
+  "voice": "alex"
+ },
+ "D-0205": {
+  "file": "voice/lines/xitong-renwu/D-0205.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "睡觉/办事跳过时段不算身处早高峰（逐拍积分、跳钟不计）；乘坐须完整一次。",
+  "voice": "alex"
+ },
+ "D-0206": {
+  "file": "voice/lines/xitong-renwu/D-0206.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "开车到三件套广场东侧的停车排——P0 共享车的还车锚点（2453.3,957.4）就在那里，把车开进锚点 10 米内并停稳（速度归零）。驾驶计数走 driveTaskCredit：自己的车或你租赁中的共享车才作数。",
+  "voice": "alex"
+ },
+ "D-0207": {
+  "file": "voice/lines/xitong-renwu/D-0207.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "步行走到锚点不算（drive_stop 只在驾驶停稳时触发）；把车停在锚点外也不会通过。",
+  "voice": "alex"
+ },
+ "D-0208": {
+  "file": "voice/lines/xitong-renwu/D-0208.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "沿陆家嘴滨江走一段：先设好导航，再步行满 300 米，最后到达东昌路渡口（东金线东岸泊位）——江风、步道和对岸的外滩，一次走完。",
+  "voice": "alex"
+ },
+ "D-0209": {
+  "file": "voice/lines/xitong-renwu/D-0209.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "步行距离只认步行（开车/骑车不计入 walk 口径）；导航目的地设哪里都行，关键是走满并到达。",
+  "voice": "alex"
+ },
+ "D-0210": {
+  "file": "voice/lines/xitong-renwu/D-0210.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "在陆家嘴坐一次公共交通：地铁、轮渡、观光隧道任选一样，完整乘坐一次（上车到下车、位移 ≥300 米）。公交 71 路已下线，不在本任务内。",
+  "voice": "alex"
+ },
+ "D-0211": {
+  "file": "voice/lines/xitong-renwu/D-0211.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "在站台上站一会儿不算乘坐：要真正上车/登船并到达另一端。",
+  "voice": "alex"
+ },
+ "D-0212": {
+  "file": "voice/lines/xitong-renwu/D-0212.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "去陆家嘴信号路口 INT-28（1950.8,867.8，72 处信号灯规则层登记的路口之一）实地看一次通行，再打开导航实测一条路线。拥堵度量模型尚未建立：本任务只认实地到达＋路线实测记录，不编任何拥堵数字。",
+  "voice": "alex"
+ },
+ "D-0213": {
+  "file": "voice/lines/xitong-renwu/D-0213.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：在地图上看路口不算，要亲自走到路口附近。",
+  "voice": "alex"
+ },
+ "D-0214": {
+  "file": "voice/lines/xitong-renwu/D-0214.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "按外卖链的模式跑一单：先到三件套广场取餐点（2445.5,939.5）取餐，再送到外滩滨江（875.2,98.4）。取和送是两个到达条件，先后顺序按进度锁存。",
+  "voice": "alex"
+ },
+ "D-0215": {
+  "file": "voice/lines/xitong-renwu/D-0215.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "只取不送、或只到外滩没取餐，都不算完成；过江坐地铁/轮渡都行。",
+  "voice": "alex"
+ },
+ "D-0216": {
+  "file": "voice/lines/xitong-renwu/D-0216.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "等天黑下来（统一时钟 19 点后），到东方明珠广场看陆家嘴夜景。判定读统一时钟的真实时段——白天站在广场上不会提前完成。",
+  "voice": "alex"
+ },
+ "D-0217": {
+  "file": "voice/lines/xitong-renwu/D-0217.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "时段外到达不锁存：19 点后再到一次即可；调时间倍率只改流速，时段口径不变。",
+  "voice": "alex"
+ },
+ "D-0218": {
+  "file": "voice/lines/xitong-renwu/D-0218.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "到外滩建筑群的群质心（849.4,639.1，地点库登记：中山东一路西侧 30 栋 OSM 命名建筑组成的建筑群代表点）走一圈，再在地图搜索里查一次「外滩」——到达之外，也把这片建筑群的来历看一遍。",
+  "voice": "alex"
+ },
+ "D-0219": {
+  "file": "voice/lines/xitong-renwu/D-0219.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "搜索要在全屏地图的搜索框里查；只到达不查资料不算完成。",
+  "voice": "alex"
+ },
+ "D-0220": {
+  "file": "voice/lines/xitong-renwu/D-0220.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "指定历史建筑：和平饭店北楼（地点库登记 SH-0122，740.1,324.5，高 77 米）。走到它跟前，再点选打开它的建筑信息卡看一眼立面与资料——到达＋查资料，两件都做到。",
+  "voice": "alex"
+ },
+ "D-0221": {
+  "file": "voice/lines/xitong-renwu/D-0221.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "建筑信息卡要点选这栋建筑本体打开（点空地或别的楼不算）；卡片标题含「和平饭店」才计数。",
+  "voice": "alex"
+ },
+ "D-0222": {
+  "file": "voice/lines/xitong-renwu/D-0222.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "走完外滩滨江步行路线：设好导航，沿滨江步行满 400 米，最后到达外滩滨江点（875.2,98.4）。路线沿真实道路与步道，慢慢走、慢慢看。",
+  "voice": "alex"
+ },
+ "D-0223": {
+  "file": "voice/lines/xitong-renwu/D-0223.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "步行距离只认步行口径；坐车到外滩不算完成步行路线。",
+  "voice": "alex"
+ },
+ "D-0224": {
+  "file": "voice/lines/xitong-renwu/D-0224.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "一江两岸各站一次：西岸到外滩滨江（875.2,98.4），东岸到陆家嘴三件套广场（2445.5,939.5）。站在两边看对岸，魔都的格局就清楚了。",
+  "voice": "alex"
+ },
+ "D-0225": {
+  "file": "voice/lines/xitong-renwu/D-0225.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：两岸先后到达即可，顺序不限。",
+  "voice": "alex"
+ },
+ "D-0226": {
+  "file": "voice/lines/xitong-renwu/D-0226.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "在外滩找一位生活 NPC 聊一句（阶段 0 定稿：改用 gameLife 的生活 NPC——他们有日程、台词与关系系统，走到跟前按 F 就能开聊；满街的 crowd 路人没有对话系统，本任务不写成路人会对话）。外滩一带常驻的有阿May、大刘等，去打个招呼。",
+  "voice": "alex"
+ },
+ "D-0227": {
+  "file": "voice/lines/xitong-renwu/D-0227.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "聊不上先看对方日程（状态页有「此刻在忙什么」）；crowd 路人不能对话是如实口径，不是故障。",
+  "voice": "alex"
+ },
+ "D-0228": {
+  "file": "voice/lines/xitong-renwu/D-0228.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "按沪爷身份链的接送模式跑一趟：先到上海中心门口（2352,985）接上人，再送到东方明珠塔下（1774.8,300）。接和送是两个到达条件，缺一不可。",
+  "voice": "alex"
+ },
+ "D-0229": {
+  "file": "voice/lines/xitong-renwu/D-0229.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "只到一个点不算完成；开车步行均可（本任务走位置到达判定，与车辆来源无关，沿 legacy 口径）。",
+  "voice": "alex"
+ },
+ "D-0230": {
+  "file": "voice/lines/xitong-renwu/D-0230.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "找到外滩滨江观景点（875.2,98.4），在那里拍一张照片存进手机相册——观景点＋照片，两个动作都留下记录才算数。",
+  "voice": "alex"
+ },
+ "D-0231": {
+  "file": "voice/lines/xitong-renwu/D-0231.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "拍照用手机相册或触屏拍照键；照片不进相册说明没拍成，再拍一次。",
+  "voice": "alex"
+ },
+ "D-0232": {
+  "file": "voice/lines/xitong-renwu/D-0232.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "等夜里（统一时钟 19 点后）到外滩滨江看万国建筑群亮灯。判定读统一时钟真实时段，白天到达不锁存。",
+  "voice": "alex"
+ },
+ "D-0233": {
+  "file": "voice/lines/xitong-renwu/D-0233.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "时段外到达不算：19 点后再到一次即可。",
+  "voice": "alex"
+ },
+ "D-0234": {
+  "file": "voice/lines/xitong-renwu/D-0234.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "城市摄影·外滩：到外滩一带（滨江点 30 米内）拍一张照片。判定口径：到达点即拍摄地点参数——先到外滩再按快门，照片存进相册即完成。",
+  "voice": "alex"
+ },
+ "D-0235": {
+  "file": "voice/lines/xitong-renwu/D-0235.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "在别处拍照、没到外滩，不算完成本任务（到达与拍照两个条件独立锁存，建议先到再拍）。",
+  "voice": "alex"
+ },
+ "D-0236": {
+  "file": "voice/lines/xitong-renwu/D-0236.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "到外滩南侧的信号灯路口（INT-11 信号点 959.91,840.6，交通规则层登记：统一相位机＋让行规则）按规则过一次街：走到路口，再步行穿过它（步行满 40 米）。相位与让行规则读 gameTraffic 规则层，绿灯通行、红灯等待。",
+  "voice": "alex"
+ },
+ "D-0237": {
+  "file": "voice/lines/xitong-renwu/D-0237.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "开车穿过不算（步行口径）；判定读到达＋步行穿越，信号相位以规则层 phaseAt 为准。",
+  "voice": "alex"
+ },
+ "D-0238": {
+  "file": "voice/lines/xitong-renwu/D-0238.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "探索外滩滨江公共空间：到滨江步道南段（868,60，生活 NPC 日程里的滨江活动点）一带走走，再沿步道步行满 100 米——长椅、步道、江面，都是这座城市的公共客厅。",
+  "voice": "alex"
+ },
+ "D-0239": {
+  "file": "voice/lines/xitong-renwu/D-0239.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：到达与步行都按累计/锁存计，慢慢逛即可。",
+  "voice": "alex"
+ },
+ "D-0240": {
+  "file": "voice/lines/xitong-renwu/D-0240.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "跨一次江：轮渡、地铁、观光隧道三选一完成一次完整乘坐，并且两岸各到达一次（外滩滨江＋陆家嘴三件套广场）——起终点分处两岸，这条跨江路线才成立。",
+  "voice": "alex"
+ },
+ "D-0241": {
+  "file": "voice/lines/xitong-renwu/D-0241.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "只坐车不过江、或只在一岸活动，都不算完成；71 路已下线不在选项内。",
+  "voice": "alex"
+ },
+ "D-0242": {
+  "file": "voice/lines/xitong-renwu/D-0242.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "过一天通勤的日子：从住所出发（HOME_DOOR，外滩住所 850.9,90.7——起始住房门口点，v614 阶段 1 起），坐地铁或轮渡到工作地上海中心门口。住所、交通、工作地，三个条件都真实发生才算。",
+  "voice": "alex"
+ },
+ "D-0243": {
+  "file": "voice/lines/xitong-renwu/D-0243.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "71 路已下线不在选项内；乘坐须完整一次。住所落点口径见 gameLife 的 HOME_DOOR 说明。",
+  "voice": "alex"
+ },
+ "D-0244": {
+  "file": "voice/lines/xitong-renwu/D-0244.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "过日子要花钱：完成一次真实消费（结账＝现金扣减＋进背包），给自己添置点东西。",
+  "voice": "alex"
+ },
+ "D-0245": {
+  "file": "voice/lines/xitong-renwu/D-0245.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "现金不够先做任务攒钱；只逛不买不算完成。",
+  "voice": "alex"
+ },
+ "D-0246": {
+  "file": "voice/lines/xitong-renwu/D-0246.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "干一次正经活：到上海中心的工作点把事情办了（工作点交互「在上海中心办事」，身份工作链事件口径）——办完这趟，今天的工作活动就记上了。",
+  "voice": "alex"
+ },
+ "D-0247": {
+  "file": "voice/lines/xitong-renwu/D-0247.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "工作点在上海中心门口（2352,985），走到交互点按 F 触发；路过不算。",
+  "voice": "alex"
+ },
+ "D-0248": {
+  "file": "voice/lines/xitong-renwu/D-0248.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "和一位生活 NPC 好好聊一次：先打个招呼（开聊），再选一个话题聊下去。关系变化走 gameLife 的关系事件（好感/话题记录都会真实落进存档）。",
+  "voice": "alex"
+ },
+ "D-0249": {
+  "file": "voice/lines/xitong-renwu/D-0249.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "话题要在聊天面板里选（NPC_TOPICS 话题库）；只打招呼不选话题不算完成。",
+  "voice": "alex"
+ },
+ "D-0250": {
+  "file": "voice/lines/xitong-renwu/D-0250.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "用导航走一趟完整的家到公司：先设导航，再从住所（HOME_DOOR）出发到达工作地（上海中心门口）——导航＋两端到达，一次出行闭环。",
+  "voice": "alex"
+ },
+ "D-0251": {
+  "file": "voice/lines/xitong-renwu/D-0251.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：两端先后到达即可；交通方式不限（本任务验的是出行闭环，不是通勤方式）。",
+  "voice": "alex"
+ },
+ "D-0252": {
+  "file": "voice/lines/xitong-renwu/D-0252.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "把一天过满：跨一次区（外滩与陆家嘴各到达一次）、买一次东西、和一位生活 NPC 聊一次——通勤、购物、社交三件套在同一天里凑齐，这就是魔都生活的一天。",
+  "voice": "alex"
+ },
+ "D-0253": {
+  "file": "voice/lines/xitong-renwu/D-0253.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "四件缺一不可，但顺序不限、不限交通方式；每个条件独立锁存/累计。",
+  "voice": "alex"
+ },
+ "D-0254": {
+  "file": "voice/lines/xitong-renwu/D-0254.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "外卖员的第一单——打开手机任务页接单，派单按已完成单数轮换 9 单订单池。",
+  "voice": "alex"
+ },
+ "D-0255": {
+  "file": "voice/lines/xitong-renwu/D-0255.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：接单随时能做，任务页里点开订单即可。",
+  "voice": "alex"
+ },
+ "D-0256": {
+  "file": "voice/lines/xitong-renwu/D-0256.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "按订单卡走到取餐点 3.4 米内取餐。",
+  "voice": "alex"
+ },
+ "D-0257": {
+  "file": "voice/lines/xitong-renwu/D-0257.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：取餐随时能做，走到取餐点 3.4 米内即可。",
+  "voice": "alex"
+ },
+ "D-0258": {
+  "file": "voice/lines/xitong-renwu/D-0258.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "把餐送到送达点 12 米内，按单结算进账。",
+  "voice": "alex"
+ },
+ "D-0259": {
+  "file": "voice/lines/xitong-renwu/D-0259.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：送达随时能做，走到送达点 12 米内即可。",
+  "voice": "alex"
+ },
+ "D-0260": {
+  "file": "voice/lines/xitong-renwu/D-0260.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "在限时内送达，超时要扣一半费。",
+  "voice": "alex"
+ },
+ "D-0261": {
+  "file": "voice/lines/xitong-renwu/D-0261.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：超时只是扣一半配送费，不耽误下一单，随时能再跑。",
+  "voice": "alex"
+ },
+ "D-0262": {
+  "file": "voice/lines/xitong-renwu/D-0262.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "多跑几单熟悉路线，累计送达 5 单。",
+  "voice": "alex"
+ },
+ "D-0263": {
+  "file": "voice/lines/xitong-renwu/D-0263.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：单量累计不清零，随时接着跑。",
+  "voice": "alex"
+ },
+ "D-0264": {
+  "file": "voice/lines/xitong-renwu/D-0264.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "跑单量再上一层，累计送达 10 单。",
+  "voice": "alex"
+ },
+ "D-0265": {
+  "file": "voice/lines/xitong-renwu/D-0265.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：单量累计不清零，随时接着跑。",
+  "voice": "alex"
+ },
+ "D-0266": {
+  "file": "voice/lines/xitong-renwu/D-0266.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "把一单送到上海中心（地点库 SH-0024）。",
+  "voice": "alex"
+ },
+ "D-0267": {
+  "file": "voice/lines/xitong-renwu/D-0267.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "送错地方不算：只有送到上海中心（SH-0024）才算数。",
+  "voice": "alex"
+ },
+ "D-0268": {
+  "file": "voice/lines/xitong-renwu/D-0268.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "跑满 20 单，外卖主线毕业，前置解锁白领职业线。",
+  "voice": "alex"
+ },
+ "D-0269": {
+  "file": "voice/lines/xitong-renwu/D-0269.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：单量累计不清零，随时接着跑。",
+  "voice": "alex"
+ },
+ "D-0270": {
+  "file": "voice/lines/xitong-renwu/D-0270.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "外卖主线跑量：累计送达 30 单。",
+  "voice": "alex"
+ },
+ "D-0271": {
+  "file": "voice/lines/xitong-renwu/D-0271.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：单量累计不清零，随时接着跑。",
+  "voice": "alex"
+ },
+ "D-0272": {
+  "file": "voice/lines/xitong-renwu/D-0272.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "跑量再上一层：累计送达 50 单。",
+  "voice": "alex"
+ },
+ "D-0273": {
+  "file": "voice/lines/xitong-renwu/D-0273.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：单量累计不清零，随时接着跑。",
+  "voice": "alex"
+ },
+ "D-0274": {
+  "file": "voice/lines/xitong-renwu/D-0274.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "百单骑手：累计送达 100 单。",
+  "voice": "alex"
+ },
+ "D-0275": {
+  "file": "voice/lines/xitong-renwu/D-0275.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：单量累计不清零，随时接着跑。",
+  "voice": "alex"
+ },
+ "D-0276": {
+  "file": "voice/lines/xitong-renwu/D-0276.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "把一单送到东方明珠广场（地点库 SH-0003）。",
+  "voice": "alex"
+ },
+ "D-0277": {
+  "file": "voice/lines/xitong-renwu/D-0277.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "送错地方不算：只有送到东方明珠广场（SH-0003）才算数。",
+  "voice": "alex"
+ },
+ "D-0278": {
+  "file": "voice/lines/xitong-renwu/D-0278.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "把一单送到环球金融中心（地点库 SH-0001）。",
+  "voice": "alex"
+ },
+ "D-0279": {
+  "file": "voice/lines/xitong-renwu/D-0279.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "送错地方不算：只有送到环球金融中心（SH-0001）才算数。",
+  "voice": "alex"
+ },
+ "D-0280": {
+  "file": "voice/lines/xitong-renwu/D-0280.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "把一单送到金茂大厦（地点库 SH-0057）。",
+  "voice": "alex"
+ },
+ "D-0281": {
+  "file": "voice/lines/xitong-renwu/D-0281.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "送错地方不算：只有送到金茂大厦（SH-0057）才算数。",
+  "voice": "alex"
+ },
+ "D-0282": {
+  "file": "voice/lines/xitong-renwu/D-0282.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "把一单送到外滩滨江（地点库 SH-0125）。",
+  "voice": "alex"
+ },
+ "D-0283": {
+  "file": "voice/lines/xitong-renwu/D-0283.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "送错地方不算：只有送到外滩滨江（SH-0125）才算数。",
+  "voice": "alex"
+ },
+ "D-0284": {
+  "file": "voice/lines/xitong-renwu/D-0284.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "准时是骑手的招牌：累计 5 单在限时内送达。",
+  "voice": "alex"
+ },
+ "D-0285": {
+  "file": "voice/lines/xitong-renwu/D-0285.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：超时只是扣一半配送费，下一单再准时就行。",
+  "voice": "alex"
+ },
+ "D-0286": {
+  "file": "voice/lines/xitong-renwu/D-0286.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "准时率稳住了：累计 10 单在限时内送达。",
+  "voice": "alex"
+ },
+ "D-0287": {
+  "file": "voice/lines/xitong-renwu/D-0287.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：超时只是扣一半配送费，下一单再准时就行。",
+  "voice": "alex"
+ },
+ "D-0288": {
+  "file": "voice/lines/xitong-renwu/D-0288.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "金牌骑手：累计 20 单在限时内送达。",
+  "voice": "alex"
+ },
+ "D-0289": {
+  "file": "voice/lines/xitong-renwu/D-0289.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：超时只是扣一半配送费，下一单再准时就行。",
+  "voice": "alex"
+ },
+ "D-0290": {
+  "file": "voice/lines/xitong-renwu/D-0290.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "取餐也是手艺：累计到取餐点取餐 10 次。",
+  "voice": "alex"
+ },
+ "D-0291": {
+  "file": "voice/lines/xitong-renwu/D-0291.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：走到取餐点 3.4 米内即可取餐。",
+  "voice": "alex"
+ },
+ "D-0292": {
+  "file": "voice/lines/xitong-renwu/D-0292.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "单子接得多，路才跑得熟：累计接单 30 次。",
+  "voice": "alex"
+ },
+ "D-0293": {
+  "file": "voice/lines/xitong-renwu/D-0293.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：接单随时能做，任务页里点开订单即可。",
+  "voice": "alex"
+ },
+ "D-0294": {
+  "file": "voice/lines/xitong-renwu/D-0294.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "夜里 22–24 时把一单送到外滩滨江：夜班单少但路静，准时率反而高。",
+  "voice": "alex"
+ },
+ "D-0295": {
+  "file": "voice/lines/xitong-renwu/D-0295.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "白天送到不算：须在 22–24 时之间送达外滩滨江。",
+  "voice": "alex"
+ },
+ "D-0296": {
+  "file": "voice/lines/xitong-renwu/D-0296.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "早上 7–9 时把一单送到上海中心：早高峰车多人多，路线要提前想好。",
+  "voice": "alex"
+ },
+ "D-0297": {
+  "file": "voice/lines/xitong-renwu/D-0297.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "错过早高峰不算：须在 7–9 时之间送达上海中心。",
+  "voice": "alex"
+ },
+ "D-0298": {
+  "file": "voice/lines/xitong-renwu/D-0298.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "两百单骑手：累计送达 200 单，外卖主线跑量封顶。",
+  "voice": "alex"
+ },
+ "D-0299": {
+  "file": "voice/lines/xitong-renwu/D-0299.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：单量累计不清零，随时接着跑。",
+  "voice": "alex"
+ },
+ "D-0300": {
+  "file": "voice/lines/xitong-renwu/D-0300.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "接单过五十：累计接单 50 次。",
+  "voice": "alex"
+ },
+ "D-0301": {
+  "file": "voice/lines/xitong-renwu/D-0301.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：接单随时能做，任务页里点开订单即可。",
+  "voice": "alex"
+ },
+ "D-0302": {
+  "file": "voice/lines/xitong-renwu/D-0302.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "取餐过三十：累计到取餐点取餐 30 次。",
+  "voice": "alex"
+ },
+ "D-0303": {
+  "file": "voice/lines/xitong-renwu/D-0303.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：走到取餐点 3.4 米内即可取餐。",
+  "voice": "alex"
+ },
+ "D-0304": {
+  "file": "voice/lines/xitong-renwu/D-0304.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "刚来上海，住的地方还没着落。先去看看房，合租便宜、单间清静、整租最宽敞。",
+  "voice": "alex"
+ },
+ "D-0305": {
+  "file": "voice/lines/xitong-renwu/D-0305.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：看房随时能做，走到任意一套房源门口即可。",
+  "voice": "alex"
+ },
+ "D-0306": {
+  "file": "voice/lines/xitong-renwu/D-0306.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "看中了就签下来。合同一签，这套房的门口就是以后的家门口。",
+  "voice": "alex"
+ },
+ "D-0307": {
+  "file": "voice/lines/xitong-renwu/D-0307.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：签约随时能做，走到房源门口按 F 即可。",
+  "voice": "alex"
+ },
+ "D-0308": {
+  "file": "voice/lines/xitong-renwu/D-0308.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "房东不赊账，首月租金签约时就得付清。",
+  "voice": "alex"
+ },
+ "D-0309": {
+  "file": "voice/lines/xitong-renwu/D-0309.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：付首月租随时能做，签约后在同一门口按 F 即可。",
+  "voice": "alex"
+ },
+ "D-0310": {
+  "file": "voice/lines/xitong-renwu/D-0310.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "钥匙到手，第一晚就住在这里。",
+  "voice": "alex"
+ },
+ "D-0311": {
+  "file": "voice/lines/xitong-renwu/D-0311.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：入住即站在门口，付完首月租即完成。",
+  "voice": "alex"
+ },
+ "D-0312": {
+  "file": "voice/lines/xitong-renwu/D-0312.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "新家还空着，牙刷毛巾总得先备齐。",
+  "voice": "alex"
+ },
+ "D-0313": {
+  "file": "voice/lines/xitong-renwu/D-0313.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：买日用品随时能做，去沪丰食品或便利店结账即可。",
+  "voice": "alex"
+ },
+ "D-0314": {
+  "file": "voice/lines/xitong-renwu/D-0314.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "忙了一天，回家才是正经事。",
+  "voice": "alex"
+ },
+ "D-0315": {
+  "file": "voice/lines/xitong-renwu/D-0315.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：回住所随时能做，走到租住的住所门口即可。",
+  "voice": "alex"
+ },
+ "D-0316": {
+  "file": "voice/lines/xitong-renwu/D-0316.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "白领档已解锁。先去招商银行门口看看你的第一个岗位——外滩的银行职员。",
+  "voice": "alex"
+ },
+ "D-0317": {
+  "file": "voice/lines/xitong-renwu/D-0317.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：走到招商银行门口即可。",
+  "voice": "alex"
+ },
+ "D-0318": {
+  "file": "voice/lines/xitong-renwu/D-0318.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "到岗位门口按 F 入职，职级从实习起。工资按月发，发薪日是每月第 1 天。",
+  "voice": "alex"
+ },
+ "D-0319": {
+  "file": "voice/lines/xitong-renwu/D-0319.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：入职随时能做，到岗位门口按 F 即可。",
+  "voice": "alex"
+ },
+ "D-0320": {
+  "file": "voice/lines/xitong-renwu/D-0320.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "工作日到岗位门口按 F 打卡。10:00 之后打卡算迟到，扣当日工资 10%。",
+  "voice": "alex"
+ },
+ "D-0321": {
+  "file": "voice/lines/xitong-renwu/D-0321.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：工作日到岗打卡即可，周末不用打卡。",
+  "voice": "alex"
+ },
+ "D-0322": {
+  "file": "voice/lines/xitong-renwu/D-0322.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "连续三个工作日到岗打卡。连续旷工三个工作日会被开除——别断。",
+  "voice": "alex"
+ },
+ "D-0323": {
+  "file": "voice/lines/xitong-renwu/D-0323.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：打卡天数按累计天数算，重放同一值不重复累计。",
+  "voice": "alex"
+ },
+ "D-0324": {
+  "file": "voice/lines/xitong-renwu/D-0324.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "有事请一天假：到岗位门口按 F 请假，扣当日工资 50%，不算旷工。",
+  "voice": "alex"
+ },
+ "D-0325": {
+  "file": "voice/lines/xitong-renwu/D-0325.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：请假随时能做，到岗位门口按 F 即可。",
+  "voice": "alex"
+ },
+ "D-0326": {
+  "file": "voice/lines/xitong-renwu/D-0326.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "每月第 1 天发上月工资。入职当月按在职天数折算，季度末还有绩效奖。",
+  "voice": "alex"
+ },
+ "D-0327": {
+  "file": "voice/lines/xitong-renwu/D-0327.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：到发薪日自动发薪，工资进现金。",
+  "voice": "alex"
+ },
+ "D-0328": {
+  "file": "voice/lines/xitong-renwu/D-0328.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "下班去便利店打个夜班：打卡→收银 3 次→理货 2 次，领 130 元。当日已做主业按 50% 计。",
+  "voice": "alex"
+ },
+ "D-0329": {
+  "file": "voice/lines/xitong-renwu/D-0329.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：便利店打工链随时能做，打卡到岗开始。",
+  "voice": "alex"
+ },
+ "D-0330": {
+  "file": "voice/lines/xitong-renwu/D-0330.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "第二个月的工资也到账了。工资是白领档最稳的收入，别断了打卡。",
+  "voice": "alex"
+ },
+ "D-0331": {
+  "file": "voice/lines/xitong-renwu/D-0331.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：到第二个发薪日自动发薪，工资进现金。",
+  "voice": "alex"
+ },
+ "D-0332": {
+  "file": "voice/lines/xitong-renwu/D-0332.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "实习期满转正：累计打卡 10 天、领过 1 份工资。完成即升初级职员，月薪 4,500→8,000 元。",
+  "voice": "alex"
+ },
+ "D-0333": {
+  "file": "voice/lines/xitong-renwu/D-0333.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：打卡天数与发薪次数累计不清零。",
+  "voice": "alex"
+ },
+ "D-0334": {
+  "file": "voice/lines/xitong-renwu/D-0334.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "第一次升职：累计打卡 30 天、领过 2 份工资。完成即升中级职员，月薪 8,000→15,000 元。",
+  "voice": "alex"
+ },
+ "D-0335": {
+  "file": "voice/lines/xitong-renwu/D-0335.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：打卡天数与发薪次数累计不清零。",
+  "voice": "alex"
+ },
+ "D-0336": {
+  "file": "voice/lines/xitong-renwu/D-0336.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "第二次升职：累计打卡 60 天、领过 4 份工资。完成即升高级职员，月薪 15,000→25,000 元。",
+  "voice": "alex"
+ },
+ "D-0337": {
+  "file": "voice/lines/xitong-renwu/D-0337.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：打卡天数与发薪次数累计不清零。",
+  "voice": "alex"
+ },
+ "D-0338": {
+  "file": "voice/lines/xitong-renwu/D-0338.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "第三次升职：累计打卡 100 天、领过 6 份工资。完成即升经理，月薪 25,000→40,000 元。",
+  "voice": "alex"
+ },
+ "D-0339": {
+  "file": "voice/lines/xitong-renwu/D-0339.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：打卡天数与发薪次数累计不清零。",
+  "voice": "alex"
+ },
+ "D-0340": {
+  "file": "voice/lines/xitong-renwu/D-0340.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "第四次升职：累计打卡 150 天、领过 9 份工资。完成即升总监，月薪 40,000→80,000 元。",
+  "voice": "alex"
+ },
+ "D-0341": {
+  "file": "voice/lines/xitong-renwu/D-0341.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：打卡天数与发薪次数累计不清零。",
+  "voice": "alex"
+ },
+ "D-0342": {
+  "file": "voice/lines/xitong-renwu/D-0342.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "第五次升职，也是最后一级：累计打卡 220 天、领过 12 份工资，且资产事业类任务已完成 15 个（手册 §4.3：副总裁须资产事业主线前段）。完成即升副总裁，月薪 80,000→150,000 元。",
+  "voice": "alex"
+ },
+ "D-0343": {
+  "file": "voice/lines/xitong-renwu/D-0343.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "资产事业类差 15 个时先去做买卖：买车、买房、开店都算资产事业类。",
+  "voice": "alex"
+ },
+ "D-0344": {
+  "file": "voice/lines/xitong-renwu/D-0344.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "第二个岗位在汇丰银行大楼：先去门口认认路。",
+  "voice": "alex"
+ },
+ "D-0345": {
+  "file": "voice/lines/xitong-renwu/D-0345.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：走到汇丰银行大楼门口即可。",
+  "voice": "alex"
+ },
+ "D-0346": {
+  "file": "voice/lines/xitong-renwu/D-0346.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "第三个岗位在有利大楼：先去门口认认路。",
+  "voice": "alex"
+ },
+ "D-0347": {
+  "file": "voice/lines/xitong-renwu/D-0347.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：走到有利大楼门口即可。",
+  "voice": "alex"
+ },
+ "D-0348": {
+  "file": "voice/lines/xitong-renwu/D-0348.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "第四个岗位在金光中心：先去门口认认路。",
+  "voice": "alex"
+ },
+ "D-0349": {
+  "file": "voice/lines/xitong-renwu/D-0349.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：走到金光中心门口即可。",
+  "voice": "alex"
+ },
+ "D-0350": {
+  "file": "voice/lines/xitong-renwu/D-0350.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "第五个岗位在太平金融大厦：先去门口认认路。",
+  "voice": "alex"
+ },
+ "D-0351": {
+  "file": "voice/lines/xitong-renwu/D-0351.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：走到太平金融大厦门口即可。",
+  "voice": "alex"
+ },
+ "D-0352": {
+  "file": "voice/lines/xitong-renwu/D-0352.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "出勤稳住了：累计打卡 5 天。",
+  "voice": "alex"
+ },
+ "D-0353": {
+  "file": "voice/lines/xitong-renwu/D-0353.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：打卡天数累计不清零。",
+  "voice": "alex"
+ },
+ "D-0354": {
+  "file": "voice/lines/xitong-renwu/D-0354.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "一个月没断过：累计打卡 20 天。",
+  "voice": "alex"
+ },
+ "D-0355": {
+  "file": "voice/lines/xitong-renwu/D-0355.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：打卡天数累计不清零。",
+  "voice": "alex"
+ },
+ "D-0356": {
+  "file": "voice/lines/xitong-renwu/D-0356.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "全勤两个月：累计打卡 50 天。",
+  "voice": "alex"
+ },
+ "D-0357": {
+  "file": "voice/lines/xitong-renwu/D-0357.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：打卡天数累计不清零。",
+  "voice": "alex"
+ },
+ "D-0358": {
+  "file": "voice/lines/xitong-renwu/D-0358.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "第三个月的工资也到账了。",
+  "voice": "alex"
+ },
+ "D-0359": {
+  "file": "voice/lines/xitong-renwu/D-0359.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：到发薪日自动发薪，工资进现金。",
+  "voice": "alex"
+ },
+ "D-0360": {
+  "file": "voice/lines/xitong-renwu/D-0360.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "半年工资到账：领过 6 份工资。",
+  "voice": "alex"
+ },
+ "D-0361": {
+  "file": "voice/lines/xitong-renwu/D-0361.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：到发薪日自动发薪，工资进现金。",
+  "voice": "alex"
+ },
+ "D-0362": {
+  "file": "voice/lines/xitong-renwu/D-0362.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "干满一年：领过 12 份工资。",
+  "voice": "alex"
+ },
+ "D-0363": {
+  "file": "voice/lines/xitong-renwu/D-0363.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：到发薪日自动发薪，工资进现金。",
+  "voice": "alex"
+ },
+ "D-0364": {
+  "file": "voice/lines/xitong-renwu/D-0364.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "下班再打一份工：便利店夜班做满 3 次。",
+  "voice": "alex"
+ },
+ "D-0365": {
+  "file": "voice/lines/xitong-renwu/D-0365.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：便利店打工链随时能做，打卡到岗开始。",
+  "voice": "alex"
+ },
+ "D-0366": {
+  "file": "voice/lines/xitong-renwu/D-0366.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "夜班老手：便利店夜班做满 10 次。",
+  "voice": "alex"
+ },
+ "D-0367": {
+  "file": "voice/lines/xitong-renwu/D-0367.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：便利店打工链随时能做，打卡到岗开始。",
+  "voice": "alex"
+ },
+ "D-0368": {
+  "file": "voice/lines/xitong-renwu/D-0368.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "有事就请假：累计请过 3 次假（每次扣当日工资 50%，不算旷工）。",
+  "voice": "alex"
+ },
+ "D-0369": {
+  "file": "voice/lines/xitong-renwu/D-0369.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：请假随时能做，到岗位门口按 F 即可。",
+  "voice": "alex"
+ },
+ "D-0370": {
+  "file": "voice/lines/xitong-renwu/D-0370.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "五个岗位门口都认过路：招商银行、汇丰银行大楼、有利大楼、金光中心、太平金融大厦。",
+  "voice": "alex"
+ },
+ "D-0371": {
+  "file": "voice/lines/xitong-renwu/D-0371.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：五个门口逐个走到即可，到过即锁存。",
+  "voice": "alex"
+ },
+ "D-0372": {
+  "file": "voice/lines/xitong-renwu/D-0372.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "干满两年：领过 24 份工资。",
+  "voice": "alex"
+ },
+ "D-0373": {
+  "file": "voice/lines/xitong-renwu/D-0373.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：到发薪日自动发薪，工资进现金。",
+  "voice": "alex"
+ },
+ "D-0374": {
+  "file": "voice/lines/xitong-renwu/D-0374.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "全勤一年：累计打卡 365 天。白领主线跑量封顶。",
+  "voice": "alex"
+ },
+ "D-0375": {
+  "file": "voice/lines/xitong-renwu/D-0375.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：打卡天数累计不清零。",
+  "voice": "alex"
+ },
+ "D-0376": {
+  "file": "voice/lines/xitong-renwu/D-0376.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "陆家嘴有两家车行，先去东边那家门口看看——买车之前，先知道车行在哪。",
+  "voice": "alex"
+ },
+ "D-0377": {
+  "file": "voice/lines/xitong-renwu/D-0377.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：走到车行门口即可。",
+  "voice": "alex"
+ },
+ "D-0378": {
+  "file": "voice/lines/xitong-renwu/D-0378.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "进了车行，看看在售的五款车：普通轿车 20 万起，超跑要 500 万。档位不够的车会置灰。",
+  "voice": "alex"
+ },
+ "D-0379": {
+  "file": "voice/lines/xitong-renwu/D-0379.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：打开车行面板看看车就行。",
+  "voice": "alex"
+ },
+ "D-0380": {
+  "file": "voice/lines/xitong-renwu/D-0380.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "看中哪款先试驾：免费开 200 米，试试手感再决定买不买。锁定的车型只看不驾。",
+  "voice": "alex"
+ },
+ "D-0381": {
+  "file": "voice/lines/xitong-renwu/D-0381.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：试驾免费，下车试驾车就回库了。",
+  "voice": "alex"
+ },
+ "D-0382": {
+  "file": "voice/lines/xitong-renwu/D-0382.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "全款买下第一辆车：钱从现金出，车进资产表、计净资产，车库里多一个车位上的车。",
+  "voice": "alex"
+ },
+ "D-0383": {
+  "file": "voice/lines/xitong-renwu/D-0383.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：现金够、档位够就能买；贷款购买留到以后。",
+  "voice": "alex"
+ },
+ "D-0384": {
+  "file": "voice/lines/xitong-renwu/D-0384.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "新车停在车库槽位上：开上它兜一圈，再停回自家车库槽位附近下车，就算入库了。",
+  "voice": "alex"
+ },
+ "D-0385": {
+  "file": "voice/lines/xitong-renwu/D-0385.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：把自有车停进车库槽位 15 米内再下车。",
+  "voice": "alex"
+ },
+ "D-0386": {
+  "file": "voice/lines/xitong-renwu/D-0386.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "开上自己的车，在路上开满 500 米。租来的共享车不算，自己的车才算。",
+  "voice": "alex"
+ },
+ "D-0387": {
+  "file": "voice/lines/xitong-renwu/D-0387.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：开自己的车满 500 米就行，从接任务起算。",
+  "voice": "alex"
+ },
+ "D-0388": {
+  "file": "voice/lines/xitong-renwu/D-0388.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "车是消费品不是投资品，卖车必亏：卖价按年折 10%、下限 10%，另收 5% 交易税，不足 30 天再收 20% 转手费。",
+  "voice": "alex"
+ },
+ "D-0389": {
+  "file": "voice/lines/xitong-renwu/D-0389.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：车行面板里卖车，卖完钱进现金。",
+  "voice": "alex"
+ },
+ "D-0390": {
+  "file": "voice/lines/xitong-renwu/D-0390.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "车库有五个槽位，集齐五款车加配给电动车就是「车神」。先拥有两辆，慢慢攒。",
+  "voice": "alex"
+ },
+ "D-0391": {
+  "file": "voice/lines/xitong-renwu/D-0391.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：累计买过两辆车就行，卖掉重买也算。",
+  "voice": "alex"
+ },
+ "D-0392": {
+  "file": "voice/lines/xitong-renwu/D-0392.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "租房只是过渡，自己的房子才是家。北边有五套待售房：最便宜的两百万起，顶级的一亿——先去门口看看，再谈买不买。",
+  "voice": "alex"
+ },
+ "D-0393": {
+  "file": "voice/lines/xitong-renwu/D-0393.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：看房随时能做，走到任意一套待售房门口即可。",
+  "voice": "alex"
+ },
+ "D-0394": {
+  "file": "voice/lines/xitong-renwu/D-0394.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "站在待售房门口按 F，打开买房面板：房价、首付、贷款期限、月供都写在上面，档位不够的买法会置灰。",
+  "voice": "alex"
+ },
+ "D-0395": {
+  "file": "voice/lines/xitong-renwu/D-0395.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：打开买房面板看看就行。",
+  "voice": "alex"
+ },
+ "D-0396": {
+  "file": "voice/lines/xitong-renwu/D-0396.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "全款或贷款，买下第一套属于自己的房子：钱从现金出首付（或全款），房子进资产表、计净资产，回家导航从此指向新家。",
+  "voice": "alex"
+ },
+ "D-0397": {
+  "file": "voice/lines/xitong-renwu/D-0397.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：现金够首付（或全款）、档位够就能买；贷款买房也算。",
+  "voice": "alex"
+ },
+ "D-0398": {
+  "file": "voice/lines/xitong-renwu/D-0398.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "首付两成起、剩下的向银行借：月供按等额本息算，每月放款日的对应日扣款。信用要先开通（教学 15 个＋外卖主线 5 个），额度不够银行会拒贷。",
+  "voice": "alex"
+ },
+ "D-0399": {
+  "file": "voice/lines/xitong-renwu/D-0399.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：信用开通、额度够就能贷；全款买过房的，再贷一套也算。",
+  "voice": "alex"
+ },
+ "D-0400": {
+  "file": "voice/lines/xitong-renwu/D-0400.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "钥匙到手，第一晚就住在自己的房子门口。站在新家门口，就算入住了。",
+  "voice": "alex"
+ },
+ "D-0401": {
+  "file": "voice/lines/xitong-renwu/D-0401.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：走到名下任意一套房产门口即可。",
+  "voice": "alex"
+ },
+ "D-0402": {
+  "file": "voice/lines/xitong-renwu/D-0402.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "毛坯住着不舒服：简装两万五起，顶级定制三百万。装修费加家具包一次付清，住着舒坦了，睡觉回精力都多。",
+  "voice": "alex"
+ },
+ "D-0403": {
+  "file": "voice/lines/xitong-renwu/D-0403.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：在自家房子门口打开买房面板，选一档装修即可。",
+  "voice": "alex"
+ },
+ "D-0404": {
+  "file": "voice/lines/xitong-renwu/D-0404.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "贷款不是白借的：首期月供在放款日后 30 天到期，现金够就自动扣。按时还涨信用，逾期 7 天内补上不罚息。",
+  "voice": "alex"
+ },
+ "D-0405": {
+  "file": "voice/lines/xitong-renwu/D-0405.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：等首期月供到期、现金够就自动扣；现金不够会记逾期。",
+  "voice": "alex"
+ },
+ "D-0406": {
+  "file": "voice/lines/xitong-renwu/D-0406.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "一套自住、一套放着升值：五档房子集齐就是「房王」，奖金一百万。先拥有两套，慢慢攒。",
+  "voice": "alex"
+ },
+ "D-0407": {
+  "file": "voice/lines/xitong-renwu/D-0407.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：累计买过两套房就行，卖掉重买也算。",
+  "voice": "alex"
+ },
+ "D-0408": {
+  "file": "voice/lines/xitong-renwu/D-0408.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "打工攒的钱可以变成自己的店：先建一栋商业建筑（小商铺或商业楼），站门口按 F 打开店铺面板，投 5 万开一家小店。店开起来，每天按客流赚钱。",
+  "voice": "alex"
+ },
+ "D-0409": {
+  "file": "voice/lines/xitong-renwu/D-0409.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：现金够 5 万、档位到白领就能开；钱不够先打工攒。",
+  "voice": "alex"
+ },
+ "D-0410": {
+  "file": "voice/lines/xitong-renwu/D-0410.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "店里没货就没生意：进货 5 元一件，卖 9 元一件。在店铺面板一次进 100 件以上，货架就满了。",
+  "voice": "alex"
+ },
+ "D-0411": {
+  "file": "voice/lines/xitong-renwu/D-0411.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：一次进 100 件以上才算（面板里写着进货价 5 元一件）。",
+  "voice": "alex"
+ },
+ "D-0412": {
+  "file": "voice/lines/xitong-renwu/D-0412.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "货上架了，客流来了，晚上结算就是正数：只要有一天经营净收入大于 0，就算赚到了第一桶金。周末客流更多，记得提前补货。",
+  "voice": "alex"
+ },
+ "D-0413": {
+  "file": "voice/lines/xitong-renwu/D-0413.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：库存为 0 的日子不结算，先进货再等第二天结算。",
+  "voice": "alex"
+ },
+ "D-0414": {
+  "file": "voice/lines/xitong-renwu/D-0414.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "买了第二套房就不用空着：不是自住的那套可以在房产面板打开出租开关，每月 1 号租金自动到账。第一笔租金到账，这套房就开始替你打工了。",
+  "voice": "alex"
+ },
+ "D-0415": {
+  "file": "voice/lines/xitong-renwu/D-0415.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：须先买第二套房并打开出租开关；自住房不能出租。",
+  "voice": "alex"
+ },
+ "D-0416": {
+  "file": "voice/lines/xitong-renwu/D-0416.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "这座城里住着九位街坊：王阿姨、老陈、小林、阿强、小周、阿May、陈老师、小美、大刘。走到任何一位跟前按 F 打个招呼，每天头一回聊天好感 ＋3。",
+  "voice": "alex"
+ },
+ "D-0417": {
+  "file": "voice/lines/xitong-renwu/D-0417.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：走到任何一位 NPC 跟前按 F 聊天就行。",
+  "voice": "alex"
+ },
+ "D-0418": {
+  "file": "voice/lines/xitong-renwu/D-0418.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "打招呼只是开头：每个人都有三个话题，选一个聊下去。聊得对路好感涨 3–6 点；同一话题同一天只涨一次，台词照常聊。",
+  "voice": "alex"
+ },
+ "D-0419": {
+  "file": "voice/lines/xitong-renwu/D-0419.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：聊天界面里选任意一个话题就行。",
+  "voice": "alex"
+ },
+ "D-0420": {
+  "file": "voice/lines/xitong-renwu/D-0420.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "光聊天不够，礼物才是心意：食品店有糕点礼盒（¥48，好感 ＋16）、便利店有黑巧克力（¥14，好感 ＋10）。买一件放进背包，聊天时按送礼送出去。",
+  "voice": "alex"
+ },
+ "D-0421": {
+  "file": "voice/lines/xitong-renwu/D-0421.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：先去货架买一件礼物（礼盒或巧克力），再找人聊天时送出去。",
+  "voice": "alex"
+ },
+ "D-0422": {
+  "file": "voice/lines/xitong-renwu/D-0422.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "阿May 在正大广场餐厅当班（8–21 时），去她柜台点一份生煎套餐（¥28），再找张餐桌坐下慢慢吃。钱从现金扣，套餐现煎要等几分钟。",
+  "voice": "alex"
+ },
+ "D-0423": {
+  "file": "voice/lines/xitong-renwu/D-0423.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：现金够 ¥28 就能点餐；阿May 8–21 时在餐厅上班。",
+  "voice": "alex"
+ },
+ "D-0424": {
+  "file": "voice/lines/xitong-renwu/D-0424.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "小林下班后 18–21 时在外滩滨江步道看夜景。傍晚去步道找她，和她聊上几句——她的话题里就有「约她下班去外滩吹风」。",
+  "voice": "alex"
+ },
+ "D-0425": {
+  "file": "voice/lines/xitong-renwu/D-0425.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：18–21 时去外滩滨江步道（小林站位 7 米内），走到她跟前按 F 聊天。",
+  "voice": "alex"
+ },
+ "D-0426": {
+  "file": "voice/lines/xitong-renwu/D-0426.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "好感 40 点就是朋友：每天聊聊、选对的话题、偶尔送份礼，好感慢慢涨。跨日也会涨 1 点——日子处得久，关系自然近。",
+  "voice": "alex"
+ },
+ "D-0427": {
+  "file": "voice/lines/xitong-renwu/D-0427.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：和任何一位 NPC 的好感到 40 点就行；手机「联系人」页能看到好感。",
+  "voice": "alex"
+ },
+ "D-0428": {
+  "file": "voice/lines/xitong-renwu/D-0428.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "上海海洋水族馆在陆家嘴环路 1388 号：1F 大厅进馆，乘扶梯上 3F 展区，再下 2F、穿 155 米海底隧道。约上聊得来的朋友一起去，进馆就算到了。",
+  "voice": "alex"
+ },
+ "D-0429": {
+  "file": "voice/lines/xitong-renwu/D-0429.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：走到水族馆地面入口 7 米内按 F 进馆就行；进馆免费。",
+  "voice": "alex"
+ },
+ "D-0430": {
+  "file": "voice/lines/xitong-renwu/D-0430.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "好感先到 70 才敢开口，80 以上开口才成：小林和小周是能表白的两位。成了就是恋人，手机里会多一条魔都日记；不成也别灰心，先做好朋友。",
+  "voice": "alex"
+ },
+ "D-0431": {
+  "file": "voice/lines/xitong-renwu/D-0431.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：好感 80 以上再表白才成；小林或小周都算。",
+  "voice": "alex"
+ },
+ "D-0432": {
+  "file": "voice/lines/xitong-renwu/D-0432.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "街坊里王阿姨最热心：走到她跟前按 F 打个招呼，每天头一回聊天好感＋3。",
+  "voice": "alex"
+ },
+ "D-0433": {
+  "file": "voice/lines/xitong-renwu/D-0433.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：走到王阿姨跟前按 F 聊天就行。",
+  "voice": "alex"
+ },
+ "D-0434": {
+  "file": "voice/lines/xitong-renwu/D-0434.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "陈老师话题多：和他聊上一个话题，聊得对路好感涨 3–6 点。",
+  "voice": "alex"
+ },
+ "D-0435": {
+  "file": "voice/lines/xitong-renwu/D-0435.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：聊天界面里选任意一个话题就行。",
+  "voice": "alex"
+ },
+ "D-0436": {
+  "file": "voice/lines/xitong-renwu/D-0436.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "小美还是学生，一份小礼物就很开心：先去买糕点礼盒或黑巧克力，再找她聊天时送出去。",
+  "voice": "alex"
+ },
+ "D-0437": {
+  "file": "voice/lines/xitong-renwu/D-0437.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：先买一件礼物，再找小美聊天时送出去。",
+  "voice": "alex"
+ },
+ "D-0438": {
+  "file": "voice/lines/xitong-renwu/D-0438.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "朋友不嫌多：再和一位街坊处到朋友（好感 40 点）。",
+  "voice": "alex"
+ },
+ "D-0439": {
+  "file": "voice/lines/xitong-renwu/D-0439.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：和任何两位 NPC 的好感都到 40 点就行。",
+  "voice": "alex"
+ },
+ "D-0440": {
+  "file": "voice/lines/xitong-renwu/D-0440.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "金茂 88 层观光厅看夜景是一绝：和小周聊上几句，再一起进金茂观光厅（进馆即算到，人在不人在场馆里不作判定，沿阶段 8 D-date-venue 口径）。",
+  "voice": "alex"
+ },
+ "D-0441": {
+  "file": "voice/lines/xitong-renwu/D-0441.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：进金茂观光厅＋和小周聊上话即可，顺序不限。",
+  "voice": "alex"
+ },
+ "D-0442": {
+  "file": "voice/lines/xitong-renwu/D-0442.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "成了恋人，约会的地方也要升级：成为恋人之后，再去一次上海海洋水族馆。",
+  "voice": "alex"
+ },
+ "D-0443": {
+  "file": "voice/lines/xitong-renwu/D-0443.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：先表白成功成为恋人，再进一次水族馆。",
+  "voice": "alex"
+ },
+ "D-0444": {
+  "file": "voice/lines/xitong-renwu/D-0444.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "脸熟就是关系的开始：和三位街坊的好感都到 15 点（相识档）。",
+  "voice": "alex"
+ },
+ "D-0445": {
+  "file": "voice/lines/xitong-renwu/D-0445.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：和任意三位 NPC 的好感都到 15 点就行。",
+  "voice": "alex"
+ },
+ "D-0446": {
+  "file": "voice/lines/xitong-renwu/D-0446.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "浦东美术馆在陆家嘴滨江：走到地面入口按 F 进馆，看看展。进馆免费，进馆即算到。",
+  "voice": "alex"
+ },
+ "D-0447": {
+  "file": "voice/lines/xitong-renwu/D-0447.mp3",
+  "section": "5",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：走到浦东美术馆地面入口按 F 进馆就行；进馆免费。",
+  "voice": "alex"
+ },
+ "D-0448": {
+  "file": "voice/lines/xitong-renwu/D-0448.mp3",
+  "section": "6",
+  "speaker": "系统（任务中心）",
+  "text": "〔…〕现在在 (〔…〕,〔…〕) 一带，想去〔…〕。先到 NPC 身边接上人，再把人送到目的地——两个到达点都取自真实世界状态（NPC 日程落点与地点库）。",
+  "voice": "alex"
+ },
+ "D-0449": {
+  "file": "voice/lines/xitong-renwu/D-0449.mp3",
+  "section": "6",
+  "speaker": "系统（任务中心）",
+  "text": "NPC 会按日程换位置：接取后目标按生成时落点判定，找不到人先看状态页日程。",
+  "voice": "alex"
+ },
+ "D-0450": {
+  "file": "voice/lines/xitong-renwu/D-0450.mp3",
+  "section": "6",
+  "speaker": "系统（任务中心）",
+  "text": "一单临时配送：先到〔…〕取货，再送到〔…〕。取送点全部取自地点库真实地点，不生成不存在的地址。",
+  "voice": "alex"
+ },
+ "D-0451": {
+  "file": "voice/lines/xitong-renwu/D-0451.mp3",
+  "section": "6",
+  "speaker": "系统（任务中心）",
+  "text": "只取不送或只送未取都不算完成；交通方式不限。",
+  "voice": "alex"
+ },
+ "D-0452": {
+  "file": "voice/lines/xitong-renwu/D-0452.mp3",
+  "section": "6",
+  "speaker": "系统（任务中心）",
+  "text": "信号路口 (〔…〕,〔…〕) 一带通行缓慢（交通规则层登记的真实路口）。到现场看一次，再设一次导航实测路线。拥堵度量模型尚未建立：只认到达＋实测，不编数字。",
+  "voice": "alex"
+ },
+ "D-0453": {
+  "file": "voice/lines/xitong-renwu/D-0453.mp3",
+  "section": "6",
+  "speaker": "系统（任务中心）",
+  "text": "在地图上看不算：要亲自到达路口附近。",
+  "voice": "alex"
+ },
+ "D-0454": {
+  "file": "voice/lines/xitong-renwu/D-0454.mp3",
+  "section": "6",
+  "speaker": "系统（任务中心）",
+  "text": "你建的建筑 (〔…〕,〔…〕) 报了一个小故障单：到现场查看并按 F 互动检修。目标就是你自己的建设产物——没有建设产物时这类任务不会生成。",
+  "voice": "alex"
+ },
+ "D-0455": {
+  "file": "voice/lines/xitong-renwu/D-0455.mp3",
+  "section": "6",
+  "speaker": "系统（任务中心）",
+  "text": "建筑被拆了就无从检修：本任务会随目标消失而无法完成，取消重接即可（取消不撤销任何建设成果）。",
+  "voice": "alex"
+ },
+ "D-0456": {
+  "file": "voice/lines/xitong-renwu/D-0456.mp3",
+  "section": "6",
+  "speaker": "系统（任务中心）",
+  "text": "有游客想看〔…〕：带他到地点附近，再拍一张照片留档（照片进手机相册）。地点取自地点库，真实存在。",
+  "voice": "alex"
+ },
+ "D-0457": {
+  "file": "voice/lines/xitong-renwu/D-0457.mp3",
+  "section": "6",
+  "speaker": "系统（任务中心）",
+  "text": "先到再拍：到达与拍照独立锁存，建议到了再按快门。",
+  "voice": "alex"
+ },
+ "D-0458": {
+  "file": "voice/lines/xitong-renwu/D-0458.mp3",
+  "section": "6",
+  "speaker": "系统（任务中心）",
+  "text": "一位生活 NPC 有个小需求：先找任意一位生活 NPC 聊上话（听清需求），再完成一次消费把东西买回来。需求内容以 NPC 台词与关系事件为准（gameLife 真实读数）。",
+  "voice": "alex"
+ },
+ "D-0459": {
+  "file": "voice/lines/xitong-renwu/D-0459.mp3",
+  "section": "6",
+  "speaker": "系统（任务中心）",
+  "text": "crowd 路人没有对话系统：要找有名字有日程的生活 NPC。",
+  "voice": "alex"
+ },
+ "D-0460": {
+  "file": "voice/lines/xitong-renwu/D-0460.mp3",
+  "section": "6",
+  "speaker": "系统（任务中心）",
+  "text": "去〔…〕完成一次接驳验证：到达站点，再完整乘坐一次公共交通（地铁/轮渡/观光隧道任一）。71 路已下线，不在选项内。",
+  "voice": "alex"
+ },
+ "D-0461": {
+  "file": "voice/lines/xitong-renwu/D-0461.mp3",
+  "section": "6",
+  "speaker": "系统（任务中心）",
+  "text": "乘坐须完整一次（位移 ≥300 米）；只到站点不坐车不算完成。",
+  "voice": "alex"
+ },
+ "D-0462": {
+  "file": "voice/lines/xitong-renwu/D-0462.mp3",
+  "section": "6",
+  "speaker": "系统（任务中心）",
+  "text": "去探索〔…〕：到达地点 18 米内即可。地点取自地点库真实记录（地标/区域代表点），不生成不存在的区域。",
+  "voice": "alex"
+ },
+ "D-0463": {
+  "file": "voice/lines/xitong-renwu/D-0463.mp3",
+  "section": "6",
+  "speaker": "系统（任务中心）",
+  "text": "没有失败：到达即完成，慢慢逛。",
+  "voice": "alex"
+ },
+ "D-0464": {
+  "file": "voice/lines/xitong-renwu/D-0464.mp3",
+  "section": "6",
+  "speaker": "系统（任务中心）",
+  "text": "建设挑战：在你已有的区划里再放一栋新建筑（判定读 worldState.playerBuildings 的真实新增量）。没有区划时这类任务不会生成——先划区，再接挑战。",
+  "voice": "alex"
+ },
+ "D-0465": {
+  "file": "voice/lines/xitong-renwu/D-0465.mp3",
+  "section": "6",
+  "speaker": "系统（任务中心）",
+  "text": "建筑要真实放置并保存；接取前建好的不算新增。",
+  "voice": "alex"
+ },
+ "D-0466": {
+  "file": "voice/lines/xitong-renwu/D-0466.mp3",
+  "section": "6",
+  "speaker": "系统（任务中心）",
+  "text": "建设挑战：在你自己修的路上实际驾驶满 30 米（判定读驾驶位置与玩家道路的真实距离）。没有玩家道路时这类任务不会生成。",
+  "voice": "alex"
+ },
+ "D-0467": {
+  "file": "voice/lines/xitong-renwu/D-0467.mp3",
+  "section": "6",
+  "speaker": "系统（任务中心）",
+  "text": "在真实道路上开不计入：要开上自己修的那条路。",
+  "voice": "alex"
+ },
+ "D-0468": {
+  "file": "voice/lines/xitong-renwu/D-0468.mp3",
+  "section": "7",
+  "speaker": "系统（任务中心）",
+  "text": "升职：〔…〕（完成〔…〕，月薪 〔…〕 元）。",
+  "voice": "alex"
+ },
+ "D-0469": {
+  "file": "voice/lines/xitong-renwu/D-0469.mp3",
+  "section": "7",
+  "speaker": "系统（任务中心）",
+  "text": "任务完成：〔…〕〔…〕",
+  "voice": "alex"
+ },
+ "D-0470": {
+  "file": "voice/lines/xitong-renwu/D-0470.mp3",
+  "section": "7",
+  "speaker": "系统（任务中心）",
+  "text": "新解锁：〔…〕（完成外卖主线，职业线已推进）。",
+  "voice": "alex"
+ },
+ "D-0471": {
+  "file": "voice/lines/xitong-renwu/D-0471.mp3",
+  "section": "7",
+  "speaker": "系统（任务中心）",
+  "text": "职业进阶：白领（净资产 ¥〔…〕，外卖主线已完成）——可以去岗位门口入职了。",
+  "voice": "alex"
+ },
+ "D-0472": {
+  "file": "voice/lines/xitong-renwu/D-0472.mp3",
+  "section": "7",
+  "speaker": "系统（任务中心）",
+  "text": "称号：百日沪爷（第 〔…〕 游戏日升沪爷）——百日登顶，魔都记下了这一天。",
+  "voice": "alex"
+ },
+ "D-0473": {
+  "file": "voice/lines/xitong-renwu/D-0473.mp3",
+  "section": "7",
+  "speaker": "系统（任务中心）",
+  "text": "新解锁：沪爷（白领主线 35 个全完成，净资产 ¥〔…〕）——魔都首富之路，从此你说了算。",
+  "voice": "alex"
+ },
+ "D-0474": {
+  "file": "voice/lines/xitong-toast/D-0474.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "现金不足：租这辆共享汽车至少需要 ¥〔…〕（1 分钟租金 ¥〔…〕/分钟）",
+  "voice": "alex"
+ },
+ "D-0475": {
+  "file": "voice/lines/xitong-toast/D-0475.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "租赁成功：按 E 上车。计费按现实时间走，游戏暂停也照常计费；还车请开回这辆车的原停车点 15 米内",
+  "voice": "alex"
+ },
+ "D-0476": {
+  "file": "voice/lines/xitong-toast/D-0476.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "不在还车区：请把车开回三件套广场东侧的原停车点（15 米内）再还车",
+  "voice": "alex"
+ },
+ "D-0477": {
+  "file": "voice/lines/xitong-toast/D-0477.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "不在还车区：请把车开回这辆车的原停车点（15 米内）再还车",
+  "voice": "alex"
+ },
+ "D-0478": {
+  "file": "voice/lines/xitong-toast/D-0478.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "还车成功：本次租金 ¥〔…〕（系统回收，已记入账目），车已恢复可租赁",
+  "voice": "alex"
+ },
+ "D-0479": {
+  "file": "voice/lines/xitong-toast/D-0479.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "升职：〔…〕",
+  "voice": "alex"
+ },
+ "D-0480": {
+  "file": "voice/lines/xitong-toast/D-0480.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "任务完成：〔…〕 · +¥〔…〕",
+  "voice": "alex"
+ },
+ "D-0481": {
+  "file": "voice/lines/xitong-toast/D-0481.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "任务完成：〔…〕",
+  "voice": "alex"
+ },
+ "D-0482": {
+  "file": "voice/lines/xitong-toast/D-0482.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "新解锁：〔…〕",
+  "voice": "alex"
+ },
+ "D-0483": {
+  "file": "voice/lines/xitong-toast/D-0483.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "职业进阶：白领",
+  "voice": "alex"
+ },
+ "D-0484": {
+  "file": "voice/lines/xitong-toast/D-0484.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "新解锁：沪爷",
+  "voice": "alex"
+ },
+ "D-0485": {
+  "file": "voice/lines/xitong-toast/D-0485.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "任务目标已被拆除，相关任务已失效——重新接取会按现在的城市重新定目标",
+  "voice": "alex"
+ },
+ "D-0486": {
+  "file": "voice/lines/xitong-toast/D-0486.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已接取：〔…〕",
+  "voice": "alex"
+ },
+ "D-0487": {
+  "file": "voice/lines/xitong-toast/D-0487.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "任务已取消——建设成果保留，不撤销（任务状态与世界状态分开，§8.4）",
+  "voice": "alex"
+ },
+ "D-0488": {
+  "file": "voice/lines/xitong-toast/D-0488.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "这个任务没有固定目的地——按任务说明在世界里完成",
+  "voice": "alex"
+ },
+ "D-0489": {
+  "file": "voice/lines/xitong-toast/D-0489.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已取餐：〔…〕，送往 〔…〕",
+  "voice": "alex"
+ },
+ "D-0490": {
+  "file": "voice/lines/xitong-toast/D-0490.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已送达（超时扣 〔…〕 元）：〔…〕 · +〔…〕 元",
+  "voice": "alex"
+ },
+ "D-0491": {
+  "file": "voice/lines/xitong-toast/D-0491.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已送达：〔…〕 · +〔…〕 元（时效奖 +〔…〕 元）",
+  "voice": "alex"
+ },
+ "D-0492": {
+  "file": "voice/lines/xitong-toast/D-0492.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已送达：〔…〕 · +〔…〕 元",
+  "voice": "alex"
+ },
+ "D-0493": {
+  "file": "voice/lines/xitong-toast/D-0493.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已接单：〔…〕 → 〔…〕 · 〔…〕 元",
+  "voice": "alex"
+ },
+ "D-0494": {
+  "file": "voice/lines/xitong-toast/D-0494.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "欠租满 30 天，合同已结束、回到外滩住所（欠款不再追讨）",
+  "voice": "alex"
+ },
+ "D-0495": {
+  "file": "voice/lines/xitong-toast/D-0495.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已付房租 〔…〕 元，滞纳金 〔…〕 元一并结清",
+  "voice": "alex"
+ },
+ "D-0496": {
+  "file": "voice/lines/xitong-toast/D-0496.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已付房租 〔…〕 元，滞纳金 〔…〕 元现金不足、下次再缴",
+  "voice": "alex"
+ },
+ "D-0497": {
+  "file": "voice/lines/xitong-toast/D-0497.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已付房租 〔…〕 元",
+  "voice": "alex"
+ },
+ "D-0498": {
+  "file": "voice/lines/xitong-toast/D-0498.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "现金不足，房租没付成",
+  "voice": "alex"
+ },
+ "D-0499": {
+  "file": "voice/lines/xitong-toast/D-0499.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已扣房租 〔…〕 元，滞纳金 〔…〕 元一并结清",
+  "voice": "alex"
+ },
+ "D-0500": {
+  "file": "voice/lines/xitong-toast/D-0500.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已扣房租 〔…〕 元，滞纳金 〔…〕 元现金不足、下次再缴",
+  "voice": "alex"
+ },
+ "D-0501": {
+  "file": "voice/lines/xitong-toast/D-0501.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已扣房租 〔…〕 元",
+  "voice": "alex"
+ },
+ "D-0502": {
+  "file": "voice/lines/xitong-toast/D-0502.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "房租没扣上：现金不足，已记欠租（7 天宽限，D+8 起每天收滞纳金）",
+  "voice": "alex"
+ },
+ "D-0503": {
+  "file": "voice/lines/xitong-toast/D-0503.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "工资到账 〔…〕 元（月薪 〔…〕＋奖金 〔…〕－迟到扣 〔…〕－请假扣 〔…〕）",
+  "voice": "alex"
+ },
+ "D-0504": {
+  "file": "voice/lines/xitong-toast/D-0504.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "工资到账 〔…〕 元（月薪 〔…〕＋奖金 〔…〕－迟到扣 〔…〕）",
+  "voice": "alex"
+ },
+ "D-0505": {
+  "file": "voice/lines/xitong-toast/D-0505.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "工资到账 〔…〕 元（月薪 〔…〕＋奖金 〔…〕－请假扣 〔…〕）",
+  "voice": "alex"
+ },
+ "D-0506": {
+  "file": "voice/lines/xitong-toast/D-0506.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "工资到账 〔…〕 元（月薪 〔…〕＋奖金 〔…〕）",
+  "voice": "alex"
+ },
+ "D-0507": {
+  "file": "voice/lines/xitong-toast/D-0507.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "工资到账 〔…〕 元（月薪 〔…〕－迟到扣 〔…〕－请假扣 〔…〕）",
+  "voice": "alex"
+ },
+ "D-0508": {
+  "file": "voice/lines/xitong-toast/D-0508.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "工资到账 〔…〕 元（月薪 〔…〕－迟到扣 〔…〕）",
+  "voice": "alex"
+ },
+ "D-0509": {
+  "file": "voice/lines/xitong-toast/D-0509.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "工资到账 〔…〕 元（月薪 〔…〕－请假扣 〔…〕）",
+  "voice": "alex"
+ },
+ "D-0510": {
+  "file": "voice/lines/xitong-toast/D-0510.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "工资到账 〔…〕 元（月薪 〔…〕）",
+  "voice": "alex"
+ },
+ "D-0511": {
+  "file": "voice/lines/xitong-toast/D-0511.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "连续 3 个工作日旷工，已被开除（重聘降一级）",
+  "voice": "alex"
+ },
+ "D-0512": {
+  "file": "voice/lines/xitong-toast/D-0512.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "贷款逾期 90 天，房产已拍卖（拍卖价 〔…〕 元，返还 〔…〕 元，短款不再追讨），30 天内不得新贷",
+  "voice": "alex"
+ },
+ "D-0513": {
+  "file": "voice/lines/xitong-toast/D-0513.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "贷款逾期 90 天，房产已拍卖（拍卖价 〔…〕 元，短款不再追讨），30 天内不得新贷",
+  "voice": "alex"
+ },
+ "D-0514": {
+  "file": "voice/lines/xitong-toast/D-0514.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "贷款逾期 90 天，房产已拍卖，30 天内不得新贷",
+  "voice": "alex"
+ },
+ "D-0515": {
+  "file": "voice/lines/xitong-toast/D-0515.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "贷款逾期 90 天，车辆已拍卖（拍卖价 〔…〕 元，返还 〔…〕 元，短款不再追讨），30 天内不得新贷",
+  "voice": "alex"
+ },
+ "D-0516": {
+  "file": "voice/lines/xitong-toast/D-0516.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "贷款逾期 90 天，车辆已拍卖（拍卖价 〔…〕 元，短款不再追讨），30 天内不得新贷",
+  "voice": "alex"
+ },
+ "D-0517": {
+  "file": "voice/lines/xitong-toast/D-0517.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "贷款逾期 90 天，车辆已拍卖，30 天内不得新贷",
+  "voice": "alex"
+ },
+ "D-0518": {
+  "file": "voice/lines/xitong-toast/D-0518.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "还没解锁白领档：先完成外卖主线，净资产到 5 万元再来入职",
+  "voice": "alex"
+ },
+ "D-0519": {
+  "file": "voice/lines/xitong-toast/D-0519.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已入职：〔…〕·〔…〕（实习，月薪 4500 元，发薪日每月第 1 天）",
+  "voice": "alex"
+ },
+ "D-0520": {
+  "file": "voice/lines/xitong-toast/D-0520.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "你已在〔…〕入职，先离职才能换岗",
+  "voice": "alex"
+ },
+ "D-0521": {
+  "file": "voice/lines/xitong-toast/D-0521.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "打卡成功（迟到，扣当日工资 10%）",
+  "voice": "alex"
+ },
+ "D-0522": {
+  "file": "voice/lines/xitong-toast/D-0522.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已请假 1 天（扣当日工资 50%，不算旷工）",
+  "voice": "alex"
+ },
+ "D-0523": {
+  "file": "voice/lines/xitong-toast/D-0523.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已从〔…〕离职（职级保留，重聘不降级）",
+  "voice": "alex"
+ },
+ "D-0524": {
+  "file": "voice/lines/xitong-toast/D-0524.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已租住〔…〕，先退租才能再签新房",
+  "voice": "alex"
+ },
+ "D-0525": {
+  "file": "voice/lines/xitong-toast/D-0525.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "现金不足：〔…〕首月租金 〔…〕 元，当前现金 〔…〕 元",
+  "voice": "alex"
+ },
+ "D-0526": {
+  "file": "voice/lines/xitong-toast/D-0526.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已签约：〔…〕（〔…〕 〔…〕 元/月），再按一次 F 付首月租金",
+  "voice": "alex"
+ },
+ "D-0527": {
+  "file": "voice/lines/xitong-toast/D-0527.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已买下〔…〕：集齐全房，房王奖励 100 万元已到账",
+  "voice": "alex"
+ },
+ "D-0528": {
+  "file": "voice/lines/xitong-toast/D-0528.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已买下〔…〕，回家导航已指向新家",
+  "voice": "alex"
+ },
+ "D-0530": {
+  "file": "voice/lines/xitong-toast/D-0530.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已贷款买下〔…〕，首期月供 〔…〕 元、30 天后扣款",
+  "voice": "alex"
+ },
+ "D-0531": {
+  "file": "voice/lines/xitong-toast/D-0531.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已卖出：到账 ¥〔…〕（已扣交易税与转手费，装修残值已返还）",
+  "voice": "alex"
+ },
+ "D-0532": {
+  "file": "voice/lines/xitong-toast/D-0532.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "装修完成：舒适度 〔…〕，睡觉回精力更多",
+  "voice": "alex"
+ },
+ "D-0533": {
+  "file": "voice/lines/xitong-toast/D-0533.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已开〔…〕：集齐全部，传奇首富奖励 500 万元已到账",
+  "voice": "alex"
+ },
+ "D-0534": {
+  "file": "voice/lines/xitong-toast/D-0534.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已开〔…〕：集齐全店，商业大亨奖励 200 万元已到账",
+  "voice": "alex"
+ },
+ "D-0535": {
+  "file": "voice/lines/xitong-toast/D-0535.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已开〔…〕，投资 ¥〔…〕，记得进货再等第二天结算",
+  "voice": "alex"
+ },
+ "D-0536": {
+  "file": "voice/lines/xitong-toast/D-0536.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已进货 〔…〕 件（¥〔…〕），库存 〔…〕 件",
+  "voice": "alex"
+ },
+ "D-0537": {
+  "file": "voice/lines/xitong-toast/D-0537.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已雇店长（月薪 ¥〔…〕，客流 ＋10%）",
+  "voice": "alex"
+ },
+ "D-0538": {
+  "file": "voice/lines/xitong-toast/D-0538.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已关店：退回 ¥〔…〕（投资额 30%）",
+  "voice": "alex"
+ },
+ "D-0539": {
+  "file": "voice/lines/xitong-toast/D-0539.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已出租：每月 1 号收租 ¥〔…〕（空置月跳过）",
+  "voice": "alex"
+ },
+ "D-0540": {
+  "file": "voice/lines/xitong-toast/D-0540.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已买入投资 ¥〔…〕，每月 1 号按年化中点结算收益",
+  "voice": "alex"
+ },
+ "D-0541": {
+  "file": "voice/lines/xitong-toast/D-0541.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已卖出投资：到账 ¥〔…〕（本金＋累计收益）",
+  "voice": "alex"
+ },
+ "D-0542": {
+  "file": "voice/lines/xitong-toast/D-0542.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已捐款 ¥〔…〕，累计捐款达 100 万元——称号：慈善家",
+  "voice": "alex"
+ },
+ "D-0543": {
+  "file": "voice/lines/xitong-toast/D-0543.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已捐款 ¥〔…〕（累计 ¥〔…〕）",
+  "voice": "alex"
+ },
+ "D-0544": {
+  "file": "voice/lines/xitong-toast/D-0544.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已冠名：〔…〕·〔…〕（冠名费 100 万元）",
+  "voice": "alex"
+ },
+ "D-0545": {
+  "file": "voice/lines/xitong-toast/D-0545.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已提前还清贷款，共还 ¥〔…〕",
+  "voice": "alex"
+ },
+ "D-0546": {
+  "file": "voice/lines/xitong-toast/D-0546.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "车已购入并记入资产，但挂场失败（稍后点失败条重试，或重进游戏自动恢复）",
+  "voice": "alex"
+ },
+ "D-0547": {
+  "file": "voice/lines/xitong-toast/D-0547.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已贷款购入〔…〕：集齐全车，车神奖励 50 万元已到账",
+  "voice": "alex"
+ },
+ "D-0548": {
+  "file": "voice/lines/xitong-toast/D-0548.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已贷款购入〔…〕，首期月供 〔…〕 元、30 天后扣款",
+  "voice": "alex"
+ },
+ "D-0549": {
+  "file": "voice/lines/xitong-toast/D-0549.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "档位不够：净资产没到这款车要求的档位",
+  "voice": "alex"
+ },
+ "D-0550": {
+  "file": "voice/lines/xitong-toast/D-0550.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "现金不够：全款购买须一次付清车价",
+  "voice": "alex"
+ },
+ "D-0551": {
+  "file": "voice/lines/xitong-toast/D-0551.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "租赁结算失败，先还车再买",
+  "voice": "alex"
+ },
+ "D-0552": {
+  "file": "voice/lines/xitong-toast/D-0552.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "租转买：已结算共享轿车租金 ¥〔…〕，车已归还车队",
+  "voice": "alex"
+ },
+ "D-0553": {
+  "file": "voice/lines/xitong-toast/D-0553.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已购入〔…〕：集齐全车，车神奖励 50 万元已到账",
+  "voice": "alex"
+ },
+ "D-0554": {
+  "file": "voice/lines/xitong-toast/D-0554.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已购入〔…〕，新车已停进自家车库",
+  "voice": "alex"
+ },
+ "D-0555": {
+  "file": "voice/lines/xitong-toast/D-0555.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已卖出：到账 ¥〔…〕（已扣交易税与转手费）",
+  "voice": "alex"
+ },
+ "D-0556": {
+  "file": "voice/lines/xitong-toast/D-0556.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "档位不够：这款车只能看，不能试驾",
+  "voice": "alex"
+ },
+ "D-0557": {
+  "file": "voice/lines/xitong-toast/D-0557.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "试驾车挂场失败，稍后再试",
+  "voice": "alex"
+ },
+ "D-0558": {
+  "file": "voice/lines/xitong-toast/D-0558.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "试驾车已备好：上车开满 200 米即完成试驾，下车归还",
+  "voice": "alex"
+ },
+ "D-0559": {
+  "file": "voice/lines/xitong-toast/D-0559.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已退租，出生点回到外滩住所（不退租金、不追讨欠款）",
+  "voice": "alex"
+ },
+ "D-0560": {
+  "file": "voice/lines/xitong-toast/D-0560.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "这是你建的公共服务建筑（占位白模，第一阶段只有外部体块＋碰撞）",
+  "voice": "alex"
+ },
+ "D-0561": {
+  "file": "voice/lines/xitong-toast/D-0561.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "现金不够：〔…〕 ¥〔…〕",
+  "voice": "alex"
+ },
+ "D-0562": {
+  "file": "voice/lines/xitong-toast/D-0562.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "在自己建的商铺买下「〔…〕」¥〔…〕，已进背包",
+  "voice": "alex"
+ },
+ "D-0563": {
+  "file": "voice/lines/xitong-toast/D-0563.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "烟花表演：〔…〕（江心三处发射点）",
+  "voice": "alex"
+ },
+ "D-0564": {
+  "file": "voice/lines/xitong-toast/D-0564.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "这个点设不了目的地：〔…〕，换个点试试",
+  "voice": "alex"
+ },
+ "D-0565": {
+  "file": "voice/lines/xitong-toast/D-0565.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "从这里沿路到不了这个点（路没连通），换个点试试",
+  "voice": "alex"
+ },
+ "D-0566": {
+  "file": "voice/lines/xitong-toast/D-0566.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已设目的地：〔…〕 · 沿路约 〔…〕 米，跟着导航箭头走",
+  "voice": "alex"
+ },
+ "D-0567": {
+  "file": "voice/lines/xitong-toast/D-0567.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "💕 你和〔…〕确立了恋人关系",
+  "voice": "alex"
+ },
+ "D-0568": {
+  "file": "voice/lines/xitong-toast/D-0568.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "睡醒了 · 第 〔…〕 天 〔…〕，精力满格",
+  "voice": "alex"
+ },
+ "D-0569": {
+  "file": "voice/lines/xitong-toast/D-0569.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "现金不够买地铁票（¥4），先走路或开车吧",
+  "voice": "alex"
+ },
+ "D-0570": {
+  "file": "voice/lines/xitong-toast/D-0570.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "到陆家嘴了，出站就是中央大道",
+  "voice": "alex"
+ },
+ "D-0571": {
+  "file": "voice/lines/xitong-toast/D-0571.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "篮子一共 ¥〔…〕，现金不够——先去挣点再来买吧",
+  "voice": "alex"
+ },
+ "D-0572": {
+  "file": "voice/lines/xitong-toast/D-0572.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "结账 ¥〔…〕，〔…〕 件东西都进背包了（手机「背包」里能看，食物能吃、礼物能送）",
+  "voice": "alex"
+ },
+ "D-0573": {
+  "file": "voice/lines/xitong-toast/D-0573.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "打卡到岗了：去收银台收银 3 次、到货架理货 2 次，做完回这里领工资",
+  "voice": "alex"
+ },
+ "D-0574": {
+  "file": "voice/lines/xitong-toast/D-0574.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "工资 ¥〔…〕 到手（当日已做主职，按 50% 计），服务技能 〔…〕/〔…〕——辛苦了",
+  "voice": "alex"
+ },
+ "D-0575": {
+  "file": "voice/lines/xitong-toast/D-0575.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "工资 ¥〔…〕 到手，服务技能 〔…〕/〔…〕——辛苦了",
+  "voice": "alex"
+ },
+ "D-0576": {
+  "file": "voice/lines/xitong-toast/D-0576.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "班还没上完：收银 〔…〕/3 · 理货 〔…〕/2，做完再来领工资",
+  "voice": "alex"
+ },
+ "D-0577": {
+  "file": "voice/lines/xitong-toast/D-0577.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "收银 +1（〔…〕/3）：「您好，一共 ¥〔…〕，请出示付款码」",
+  "voice": "alex"
+ },
+ "D-0578": {
+  "file": "voice/lines/xitong-toast/D-0578.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "自习一小时，学识 〔…〕/〔…〕——脑子清爽了",
+  "voice": "alex"
+ },
+ "D-0579": {
+  "file": "voice/lines/xitong-toast/D-0579.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "生煎套餐 ¥28，现金不够——先去挣点吧",
+  "voice": "alex"
+ },
+ "D-0580": {
+  "file": "voice/lines/xitong-toast/D-0580.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "到了 B1「上海之巅」序展区——穿过序展区，乘扶梯下到 B2 电梯厅",
+  "voice": "alex"
+ },
+ "D-0581": {
+  "file": "voice/lines/xitong-toast/D-0581.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "进了高速电梯——按 F 关门，约 45 秒直达 263 米主观光层",
+  "voice": "alex"
+ },
+ "D-0582": {
+  "file": "voice/lines/xitong-toast/D-0582.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "到了售票处与电梯厅（所在楼层未决、本白模按 B1 占位）——乘直达电梯上 88F 观光厅",
+  "voice": "alex"
+ },
+ "D-0583": {
+  "file": "voice/lines/xitong-toast/D-0583.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "到了 B1 观光入口与售票处——检票后乘高速电梯直达 94F 观光大厅",
+  "voice": "alex"
+ },
+ "D-0584": {
+  "file": "voice/lines/xitong-toast/D-0584.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "进了 1F 大厅——乘扶梯直达 3F 开始游览（1F→3F 扶梯/电梯说法并存、本白模按扶梯，部分已核实）",
+  "voice": "alex"
+ },
+ "D-0585": {
+  "file": "voice/lines/xitong-toast/D-0585.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "进了 1F 大厅——展厅、镜厅两处、中央展厅 Hall X、顶层屋顶露台",
+  "voice": "alex"
+ },
+ "D-0586": {
+  "file": "voice/lines/xitong-toast/D-0586.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "进了〔…〕——沿流线步行参观（第二梯队阶段 1 白模：只验证空间连通、楼层标高与真实台阶楼梯，全程步行无传送）",
+  "voice": "alex"
+ },
+ "D-0587": {
+  "file": "voice/lines/xitong-toast/D-0587.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "进了〔…〕——沿流线步行参观（第三梯队阶段 1 白模：只验证空间连通、地面标高与通廊位置，全程步行无传送）",
+  "voice": "alex"
+ },
+ "D-0588": {
+  "file": "voice/lines/xitong-toast/D-0588.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "你有一辆共享单车还停在外面——先把它骑回来停好，再取下一辆",
+  "voice": "alex"
+ },
+ "D-0589": {
+  "file": "voice/lines/xitong-toast/D-0589.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "账本对账不符（差额 ¥〔…〕），已记入日志，游戏不受影响。",
+  "voice": "alex"
+ },
+ "D-0590": {
+  "file": "voice/lines/xitong-toast/D-0590.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已到达当前开放地图边界。",
+  "voice": "alex"
+ },
+ "D-0591": {
+  "file": "voice/lines/xitong-toast/D-0591.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "开船了 · 〔…〕（全程约 2 分钟，甲板上可走动看江景）",
+  "voice": "alex"
+ },
+ "D-0592": {
+  "file": "voice/lines/xitong-toast/D-0592.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "到岸了 · 〔…〕——走下跳板即可上岸，自行车已随船到达",
+  "voice": "alex"
+ },
+ "D-0593": {
+  "file": "voice/lines/xitong-toast/D-0593.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "到岸了 · 〔…〕——走下跳板即可上岸",
+  "voice": "alex"
+ },
+ "D-0594": {
+  "file": "voice/lines/xitong-toast/D-0594.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "轮渡码头：汽车禁行——东复线仅限行人与自行车/电动车，东金线仅行人",
+  "voice": "alex"
+ },
+ "D-0595": {
+  "file": "voice/lines/xitong-toast/D-0595.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已修复一处旧档现金对账差额，现金已回到正确值。",
+  "voice": "alex"
+ },
+ "D-0596": {
+  "file": "voice/lines/xitong-toast/D-0596.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "由于游戏地图更新，原来的出生位置已不在当前开放区域，已将你安置在租住的住所门口。你的任务、金钱和游戏进度均已保留。由于游戏地图更新，原来的出生位置已不在当前开放区域，已将你安置在住所门口。你的任务、金钱和游戏进度均已保留。",
+  "voice": "alex"
+ },
+ "D-0597": {
+  "file": "voice/lines/xitong-toast/D-0597.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "轿车存档位置已失效，已把车挪到最近的可行驶点",
+  "voice": "alex"
+ },
+ "D-0598": {
+  "file": "voice/lines/xitong-toast/D-0598.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "轿车存档位置已失效，已把车停到你存档位置附近的可行驶点",
+  "voice": "alex"
+ },
+ "D-0599": {
+  "file": "voice/lines/xitong-toast/D-0599.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "轿车存档位置已失效，已把车送回三件套广场东侧的停车点",
+  "voice": "alex"
+ },
+ "D-0600": {
+  "file": "voice/lines/xitong-toast/D-0600.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已恢复到驾驶中：车速归零，踩油门继续开",
+  "voice": "alex"
+ },
+ "D-0601": {
+  "file": "voice/lines/xitong-toast/D-0601.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "出生点轿车存档位置已失效，已把车挪到最近的可行驶点",
+  "voice": "alex"
+ },
+ "D-0602": {
+  "file": "voice/lines/xitong-toast/D-0602.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "出生点轿车存档位置已失效，已把车停到你存档位置附近的可行驶点",
+  "voice": "alex"
+ },
+ "D-0603": {
+  "file": "voice/lines/xitong-toast/D-0603.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "出生点轿车存档位置已失效，已把车送回外滩中山东一路的停车点",
+  "voice": "alex"
+ },
+ "D-0604": {
+  "file": "voice/lines/xitong-toast/D-0604.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "自有车存档位置已失效，已按规则重新停放",
+  "voice": "alex"
+ },
+ "D-0605": {
+  "file": "voice/lines/xitong-toast/D-0605.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "上次租赁已按退出自动结算：租金 ¥〔…〕，共享车已恢复可租赁",
+  "voice": "alex"
+ },
+ "D-0606": {
+  "file": "voice/lines/xitong-toast/D-0606.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "巡游结束恢复有 〔…〕 项异常：〔…〕",
+  "voice": "alex"
+ },
+ "D-0607": {
+  "file": "voice/lines/xitong-toast/D-0607.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "巡游路径校验未通过：〔…〕 〔…〕，已取消开始",
+  "voice": "alex"
+ },
+ "D-0608": {
+  "file": "voice/lines/xitong-toast/D-0608.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "巡游路径校验未通过：登顶螺旋（镜 7）塔身净空严格下界 〔…〕m < 30m，已取消开始",
+  "voice": "alex"
+ },
+ "D-0609": {
+  "file": "voice/lines/xitong-toast/D-0609.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "巡游路径校验未通过：登顶螺旋（镜 7）塔身净空严格下界 无效值 < 30m，已取消开始",
+  "voice": "alex"
+ },
+ "D-0610": {
+  "file": "voice/lines/xitong-toast/D-0610.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "巡游路径校验未通过：镜界连续性超限 t=〔…〕s：posJump=〔…〕m fovJump=〔…〕° lookKink=〔…〕°，已取消开始",
+  "voice": "alex"
+ },
+ "D-0611": {
+  "file": "voice/lines/xitong-toast/D-0611.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "电影巡游开始：外滩 → 陆家嘴 → 东方明珠 → 上海中心，45 秒，任意操作随时打断",
+  "voice": "alex"
+ },
+ "D-0612": {
+  "file": "voice/lines/xitong-toast/D-0612.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "电影巡游：直达〔…〕，任意操作随时打断",
+  "voice": "alex"
+ },
+ "D-0613": {
+  "file": "voice/lines/xitong-toast/D-0613.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "录制失败：渲染器未就绪",
+  "voice": "alex"
+ },
+ "D-0614": {
+  "file": "voice/lines/xitong-toast/D-0614.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "录制失败：画布尺寸为 0",
+  "voice": "alex"
+ },
+ "D-0615": {
+  "file": "voice/lines/xitong-toast/D-0615.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "录制失败：WebGL 上下文已丢失",
+  "voice": "alex"
+ },
+ "D-0616": {
+  "file": "voice/lines/xitong-toast/D-0616.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "录制失败：浏览器不支持 MediaRecorder",
+  "voice": "alex"
+ },
+ "D-0617": {
+  "file": "voice/lines/xitong-toast/D-0617.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "录制失败：编码器出错",
+  "voice": "alex"
+ },
+ "D-0618": {
+  "file": "voice/lines/xitong-toast/D-0618.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "录制失败：未录到任何画面",
+  "voice": "alex"
+ },
+ "D-0619": {
+  "file": "voice/lines/xitong-toast/D-0619.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "隧道内禁止下车，请驶出隧道后再下车",
+  "voice": "alex"
+ },
+ "D-0620": {
+  "file": "voice/lines/xitong-toast/D-0620.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "这里不是指定停车点（最近的是〔…〕，约 〔…〕 米）——下次读档单车会回到最近的停放点",
+  "voice": "alex"
+ },
+ "D-0621": {
+  "file": "voice/lines/xitong-toast/D-0621.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "这里不是指定停车点——下次读档单车会回到最近的停放点",
+  "voice": "alex"
+ },
+ "D-0622": {
+  "file": "voice/lines/xitong-toast/D-0622.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "附近找不到可行驶的位置，拖车失败",
+  "voice": "alex"
+ },
+ "D-0623": {
+  "file": "voice/lines/xitong-toast/D-0623.mp3",
+  "section": "8",
+  "speaker": "系统（toast 提示）",
+  "text": "已登上上海中心观景层（约 〔…〕 米）· 在游览面板点「回地面」下来",
+  "voice": "alex"
+ },
+ "D-0624": {
+  "file": "voice/lines/xitong-jiaotong/D-0624.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "已经在车上了",
+  "voice": "alex"
+ },
+ "D-0625": {
+  "file": "voice/lines/xitong-jiaotong/D-0625.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "车还没停稳进站（站台门未开）",
+  "voice": "alex"
+ },
+ "D-0626": {
+  "file": "voice/lines/xitong-jiaotong/D-0626.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "不在车上",
+  "voice": "alex"
+ },
+ "D-0627": {
+  "file": "voice/lines/xitong-jiaotong/D-0627.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "行驶中不能下车，到站停稳后再按 F",
+  "voice": "alex"
+ },
+ "D-0628": {
+  "file": "voice/lines/xitong-jiaotong/D-0628.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "上了 〔…〕列车（去〔…〕）——停站约 〔…〕 秒后发车，到站按 F 下车",
+  "voice": "alex"
+ },
+ "D-0629": {
+  "file": "voice/lines/xitong-jiaotong/D-0629.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "下车了（〔…〕）",
+  "voice": "alex"
+ },
+ "D-0630": {
+  "file": "voice/lines/xitong-jiaotong/D-0630.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "手边已经有一辆自行车了",
+  "voice": "alex"
+ },
+ "D-0631": {
+  "file": "voice/lines/xitong-jiaotong/D-0631.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "附近没有码头自行车停放点",
+  "voice": "alex"
+ },
+ "D-0632": {
+  "file": "voice/lines/xitong-jiaotong/D-0632.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "停放点的车都被取走了",
+  "voice": "alex"
+ },
+ "D-0633": {
+  "file": "voice/lines/xitong-jiaotong/D-0633.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "取了一辆共享单车（东复线可带车上船；东金线仅行人，先还车再登船）",
+  "voice": "alex"
+ },
+ "D-0634": {
+  "file": "voice/lines/xitong-jiaotong/D-0634.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "手边没有自行车可还",
+  "voice": "alex"
+ },
+ "D-0635": {
+  "file": "voice/lines/xitong-jiaotong/D-0635.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "要停回码头的自行车停放点",
+  "voice": "alex"
+ },
+ "D-0636": {
+  "file": "voice/lines/xitong-jiaotong/D-0636.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "已还车到码头停放点",
+  "voice": "alex"
+ },
+ "D-0638": {
+  "file": "voice/lines/xitong-jiaotong/D-0638.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "已经在车上了",
+  "voice": "alex"
+ },
+ "D-0639": {
+  "file": "voice/lines/xitong-jiaotong/D-0639.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "先下行到站台再上车",
+  "voice": "alex"
+ },
+ "D-0640": {
+  "file": "voice/lines/xitong-jiaotong/D-0640.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "车还没停稳进站",
+  "voice": "alex"
+ },
+ "D-0641": {
+  "file": "voice/lines/xitong-jiaotong/D-0641.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "不在车上",
+  "voice": "alex"
+ },
+ "D-0642": {
+  "file": "voice/lines/xitong-jiaotong/D-0642.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "行驶中不能下车，到站停稳后再按 F",
+  "voice": "alex"
+ },
+ "D-0644": {
+  "file": "voice/lines/xitong-jiaotong/D-0644.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "下车了（〔…〕）——沿下行通道上行可回地面",
+  "voice": "alex"
+ },
+ "D-0645": {
+  "file": "voice/lines/xitong-jiaotong/D-0645.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "〔…〕列车行驶中 · 到站停稳后按 F 下车",
+  "voice": "alex"
+ },
+ "D-0646": {
+  "file": "voice/lines/xitong-jiaotong/D-0646.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "列车停站中（〔…〕 秒后发车）· 按 F 下车",
+  "voice": "alex"
+ },
+ "D-0647": {
+  "file": "voice/lines/xitong-jiaotong/D-0647.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "进入〔…〕 · 地铁 〔…〕 号线（下行到站台乘车过江）",
+  "voice": "alex"
+ },
+ "D-0648": {
+  "file": "voice/lines/xitong-jiaotong/D-0648.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "〔…〕的船在〔…〕——等它开过来靠泊",
+  "voice": "alex"
+ },
+ "D-0649": {
+  "file": "voice/lines/xitong-jiaotong/D-0649.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "〔…〕已停航（运营 〔…〕）——船停在〔…〕",
+  "voice": "alex"
+ },
+ "D-0650": {
+  "file": "voice/lines/xitong-jiaotong/D-0650.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "〔…〕即将开船——跳板已收起，等下一班",
+  "voice": "alex"
+ },
+ "D-0651": {
+  "file": "voice/lines/xitong-jiaotong/D-0651.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "〔…〕仅行人——自行车不能上船（先在停放点还车，或改乘东复线）",
+  "voice": "alex"
+ },
+ "D-0652": {
+  "file": "voice/lines/xitong-jiaotong/D-0652.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "走上跳板登船（〔…〕开往〔…〕，自行车随船装载，约〔…〕秒后开船）",
+  "voice": "alex"
+ },
+ "D-0653": {
+  "file": "voice/lines/xitong-jiaotong/D-0653.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "走上跳板登船（〔…〕开往〔…〕，约〔…〕秒后开船）",
+  "voice": "alex"
+ },
+ "D-0654": {
+  "file": "voice/lines/xitong-jiaotong/D-0654.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "观光车行驶中 · 到站停稳后按 F 下车",
+  "voice": "alex"
+ },
+ "D-0655": {
+  "file": "voice/lines/xitong-jiaotong/D-0655.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "观光车停站中（〔…〕秒后发车）· 按 F 下车",
+  "voice": "alex"
+ },
+ "D-0656": {
+  "file": "voice/lines/xitong-jiaotong/D-0656.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "到了，按 F 下车",
+  "voice": "alex"
+ },
+ "D-0657": {
+  "file": "voice/lines/xitong-jiaotong/D-0657.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "进入外滩观光隧道 · 〔…〕（下行到站台乘车过江）",
+  "voice": "alex"
+ },
+ "D-0658": {
+  "file": "voice/lines/xitong-jiaotong/D-0658.mp3",
+  "section": "9",
+  "speaker": "系统（交通）",
+  "text": "上观光车（去〔…〕）",
+  "voice": "alex"
+ },
+ "D-0660": {
+  "file": "voice/lines/xitong-jiaotong-rizhi/D-0660.mp3",
+  "section": "9",
+  "speaker": "系统（交通运行日志）",
+  "text": "〔…〕列车空车到达对岸站",
+  "voice": "alex"
+ },
+ "D-0661": {
+  "file": "voice/lines/xitong-jiaotong-rizhi/D-0661.mp3",
+  "section": "9",
+  "speaker": "系统（交通运行日志）",
+  "text": "步行进入地铁隧道区间被拦（区间禁入、请乘车）",
+  "voice": "alex"
+ },
+ "D-0662": {
+  "file": "voice/lines/xitong-jiaotong-rizhi/D-0662.mp3",
+  "section": "9",
+  "speaker": "系统（交通运行日志）",
+  "text": "〔…〕在〔…〕避让景观船，暂缓发船",
+  "voice": "alex"
+ },
+ "D-0663": {
+  "file": "voice/lines/xitong-jiaotong-rizhi/D-0663.mp3",
+  "section": "9",
+  "speaker": "系统（交通运行日志）",
+  "text": "〔…〕：自行车装载进非机动车舱",
+  "voice": "alex"
+ },
+ "D-0664": {
+  "file": "voice/lines/xitong-jiaotong-rizhi/D-0664.mp3",
+  "section": "9",
+  "speaker": "系统（交通运行日志）",
+  "text": "〔…〕航行中避让景观船，停船等待",
+  "voice": "alex"
+ },
+ "D-0665": {
+  "file": "voice/lines/xitong-jiaotong-rizhi/D-0665.mp3",
+  "section": "9",
+  "speaker": "系统（交通运行日志）",
+  "text": "〔…〕：自行车已取回（下船别忘骑走）",
+  "voice": "alex"
+ },
+ "D-0666": {
+  "file": "voice/lines/xitong-jiaotong-rizhi/D-0666.mp3",
+  "section": "9",
+  "speaker": "系统（交通运行日志）",
+  "text": "在〔…〕取了一辆共享单车",
+  "voice": "alex"
+ },
+ "D-0667": {
+  "file": "voice/lines/xitong-guochang/D-0667.mp3",
+  "section": "10",
+  "speaker": "系统（过场提示）",
+  "text": "💤 睡一觉…",
+  "voice": "alex"
+ },
+ "D-0668": {
+  "file": "voice/lines/xitong-guochang/D-0668.mp3",
+  "section": "10",
+  "speaker": "系统（过场提示）",
+  "text": "🏢 在上海中心办事…",
+  "voice": "alex"
+ },
+ "D-0669": {
+  "file": "voice/lines/xitong-guochang/D-0669.mp3",
+  "section": "10",
+  "speaker": "系统（过场提示）",
+  "text": "离开上海中心…",
+  "voice": "alex"
+ },
+ "D-0670": {
+  "file": "voice/lines/xitong-guochang/D-0670.mp3",
+  "section": "10",
+  "speaker": "系统（过场提示）",
+  "text": "离开东方明珠…",
+  "voice": "alex"
+ },
+ "D-0671": {
+  "file": "voice/lines/xitong-guochang/D-0671.mp3",
+  "section": "10",
+  "speaker": "系统（过场提示）",
+  "text": "离开金茂大厦…",
+  "voice": "alex"
+ },
+ "D-0672": {
+  "file": "voice/lines/xitong-guochang/D-0672.mp3",
+  "section": "10",
+  "speaker": "系统（过场提示）",
+  "text": "离开上海环球金融中心…",
+  "voice": "alex"
+ },
+ "D-0673": {
+  "file": "voice/lines/xitong-guochang/D-0673.mp3",
+  "section": "10",
+  "speaker": "系统（过场提示）",
+  "text": "离开上海海洋水族馆…",
+  "voice": "alex"
+ },
+ "D-0674": {
+  "file": "voice/lines/xitong-guochang/D-0674.mp3",
+  "section": "10",
+  "speaker": "系统（过场提示）",
+  "text": "离开浦东美术馆…",
+  "voice": "alex"
+ },
+ "D-0675": {
+  "file": "voice/lines/xitong-guochang/D-0675.mp3",
+  "section": "10",
+  "speaker": "系统（过场提示）",
+  "text": "离开〔…〕…",
+  "voice": "alex"
+ },
+ "D-0676": {
+  "file": "voice/lines/xitong-guochang/D-0676.mp3",
+  "section": "10",
+  "speaker": "系统（过场提示）",
+  "text": "离开〔…〕…",
+  "voice": "alex"
+ },
+ "D-0677": {
+  "file": "voice/lines/xitong-guochang/D-0677.mp3",
+  "section": "10",
+  "speaker": "系统（过场提示）",
+  "text": "🚇 外滩观光隧道 · 进站下行…",
+  "voice": "alex"
+ },
+ "D-0679": {
+  "file": "voice/lines/xitong-guochang/D-0679.mp3",
+  "section": "10",
+  "speaker": "系统（过场提示）",
+  "text": "🎫 上海之巅售票厅 · 过安检进 B1 序展区…",
+  "voice": "alex"
+ },
+ "D-0680": {
+  "file": "voice/lines/xitong-guochang/D-0680.mp3",
+  "section": "10",
+  "speaker": "系统（过场提示）",
+  "text": "🎫 东方明珠塔座入口 · 进高速电梯…",
+  "voice": "alex"
+ },
+ "D-0681": {
+  "file": "voice/lines/xitong-guochang/D-0681.mp3",
+  "section": "10",
+  "speaker": "系统（过场提示）",
+  "text": "🎫 金茂大厦入口 · 过安检进售票处与电梯厅…",
+  "voice": "alex"
+ },
+ "D-0682": {
+  "file": "voice/lines/xitong-guochang/D-0682.mp3",
+  "section": "10",
+  "speaker": "系统（过场提示）",
+  "text": "🎫 环球金融中心西侧入口 · 进 B1 观光入口与售票处…",
+  "voice": "alex"
+ },
+ "D-0683": {
+  "file": "voice/lines/xitong-guochang/D-0683.mp3",
+  "section": "10",
+  "speaker": "系统（过场提示）",
+  "text": "🎫 上海海洋水族馆入口 · 进 1F 大厅…",
+  "voice": "alex"
+ },
+ "D-0684": {
+  "file": "voice/lines/xitong-guochang/D-0684.mp3",
+  "section": "10",
+  "speaker": "系统（过场提示）",
+  "text": "🎫 浦东美术馆入口 · 进 1F 大厅…",
+  "voice": "alex"
+ },
+ "D-0685": {
+  "file": "voice/lines/xitong-guochang/D-0685.mp3",
+  "section": "10",
+  "speaker": "系统（过场提示）",
+  "text": "🎫 〔…〕入口 · 进入…",
+  "voice": "alex"
+ },
+ "D-0686": {
+  "file": "voice/lines/xitong-guochang/D-0686.mp3",
+  "section": "10",
+  "speaker": "系统（过场提示）",
+  "text": "离开〔…〕…",
+  "voice": "alex"
+ },
+ "D-0687": {
+  "file": "voice/lines/jiangjie/D-0687.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "这里是上球体的主观光层（Space Module／Space City 体系）。上球体直径 45 米、中心标高 272.5 米，共九层；主高速电梯自地面约 45 秒直达本层，再自上而下参观。环形落地玻璃幕墙外是浦江两岸 360 度视野。（263/259 米为观光高度口径，非楼板精确标高；本层平面细节为占位建模）",
+  "voice": "alex"
+ },
+ "D-0688": {
+  "file": "voice/lines/jiangjie/D-0688.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "悬空观光廊是世界首个 360 度环形全透明玻璃廊：周长 150 米、宽 2.1 米，由 24 块可收放「花瓣」钢化夹胶玻璃组成，脚下是全透明玻璃地板——下方 259 米处是真实城市（本游戏中为真实城市几何，非贴图）。廊内禁高跟鞋与自拍杆。（楼梯具体位置未核实，本模型为占位；259 米为观光高度口径）",
+  "voice": "alex"
+ },
+ "D-0689": {
+  "file": "voice/lines/jiangjie/D-0689.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "三球联票游客在这里检票，再换乘电梯上 351 米太空舱（换乘方式经三源交叉核实；另有记述称第二轮为定时排队、可达 40 分钟，D 级）。太空舱不从地面或 90 米直达——先到 263 米主观光层，再检票换乘。",
+  "voice": "alex"
+ },
+ "D-0690": {
+  "file": "voice/lines/jiangjie/D-0690.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "太空舱是塔顶小球体：直径 16 米、中心标高 342 米，内分上下两层（双层结构经阶段 0 裁定）。下层为「星际启元」航天文旅展：星球引力互动、重力训练、全息投影，外圈是透明玻璃地板——下方是真实城市（本游戏中为真实城市几何，非贴图）。（下层标高未核实，本层层位与展项尺寸为占位建模）",
+  "voice": "alex"
+ },
+ "D-0691": {
+  "file": "voice/lines/jiangjie/D-0691.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "上层是环形观景窗：透过窗格看到的是随视角变化的真实浦江两岸（本游戏中为真实城市几何，非全景贴图）。351 米是太空舱的观光高度口径（球顶一带），其上为天线与结构空间、没有公众楼层。（本层层位为占位；窗格分格未核实）",
+  "voice": "alex"
+ },
+ "D-0692": {
+  "file": "voice/lines/jiangjie/D-0692.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "从 1F 重新验票后，乘环形玻璃电梯上 90 米太空城（wildgreatwall 记述，D 级佐证）。这部电梯是奥的斯环形玻璃电梯，速度 2.5 米/秒（奥的斯官方项目页已核实）；2016 年改造时更换了 2 套轿厢门与 2 套 90 米层站门（Wittur 门系统记录）。（地面 0 米大厅不在本阶段，本连接厅与塔座大厅的连接关系为占位）",
+  "voice": "alex"
+ },
+ "D-0693": {
+  "file": "voice/lines/jiangjie/D-0693.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "太空城是东方明珠的最低观光层（90 米），环形玻璃电梯自 0 米层直达本层大厅。下球体是直径 50 米的预应力混凝土壳体、中心标高 93 米。出大厅就是一圈半露天户外观光廊。（本大厅的尺寸与设施未核实，这里是白模占位）",
+  "voice": "alex"
+ },
+ "D-0694": {
+  "file": "voice/lines/jiangjie/D-0694.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "半露天一圈观光廊：隔着栏杆吹江风、没有玻璃反光，雨雪天可能关闭（travelchinaguide 记述；游戏里暂未做关闭规则，等确认后再定）。廊道环半径约 24.82 米，是由下球体几何派生的（直径 50 米、中心标高 93 米的球在 90 米标高处的截面），不是实测平面；廊宽与栏杆高度未核实、为占位建模。眼前是浦江两岸的真实城市（本游戏中为真实城市几何，非贴图）。",
+  "voice": "alex"
+ },
+ "D-0695": {
+  "file": "voice/lines/jiangjie/D-0695.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "陈列馆位于东方明珠塔零米大厅内（多源证实，不在塔座 B1），从零米大厅进入、需二次验票（携程记述）。展示面积约 1 万平方米（携程/pingotrip 两源），占地面积 15000 平方米（维基百科）——两个口径并存、不混用。馆内分七个展区（携程名单）：华亭溯源、城厢风貌、开埠掠影、十里洋场、海上旧踪（暂用名，另一写法「海上追踪」，未决）、建筑博览、车马春秋。（本馆平面与各展厅尺寸未核实，这里是分区白模占位；展区数另有六部分/五部分说法，未决）",
+  "voice": "alex"
+ },
+ "D-0696": {
+  "file": "voice/lines/jiangjie/D-0696.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "游客记述（携程，D 级单源）：陈列馆一共两层，一层面积不大、主要展老汽车和公交车。这里按该记述在一层中央展厅放老汽车与公交车占位体量——具体车型、数量与尺寸未核实，不编造。",
+  "voice": "alex"
+ },
+ "D-0697": {
+  "file": "voice/lines/jiangjie/D-0697.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "游客记述（携程，D 级单源）：陈列馆二层环绕球体一周、用实体模型展示上海发展场景。这里按该记述做环形展厅与模型占位体量——环带尺寸与模型内容未核实，不编造具体场景。",
+  "voice": "alex"
+ },
+ "D-0698": {
+  "file": "voice/lines/jiangjie/D-0698.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "摆式电涡流调谐质量阻尼器——上海材料所自主研发，是中国自主研发的世界首台电涡流摆式阻尼器。由吊索、质量块、阻尼系统和主体结构保护系统四部分组成；质量块与吊索构成一个巨型复摆，与大楼自振周期（约 9 秒）调谐匹配。125、126 层建设时打通，是同一竖向贯通空间。（到达动线未核实，本空间按占位建模）",
+  "voice": "alex"
+ },
+ "D-0699": {
+  "file": "voice/lines/jiangjie/D-0699.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "质量块约 1000 吨，由 12 根长约 25 米的特种高强度钢索悬吊于大厦顶部。单边摆幅极限 2 米，楼体顶部最大幅度约 1.4 米。设备区为维护区域，参观请止步于围栏之外；身旁控制台可切换模式 B 看摆动原理演示。",
+  "voice": "alex"
+ },
+ "D-0700": {
+  "file": "voice/lines/jiangjie/D-0700.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "「上海慧眼」是阻尼器上方的艺术雕塑，重约 7 吨，设计取自《山海经》烛龙之眼，与约 1000 吨的质量块是两个独立对象（雕塑高度未核实，本模型按约 7.7 米占位）。126 层是世界最高人文艺术空间与音乐演出场地，可容纳 200–300 人，设 240 支高清扬声器。",
+  "voice": "alex"
+ },
+ "D-0701": {
+  "file": "voice/lines/jiangjie/D-0701.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "这里是金茂大厦观光售票处与电梯厅——所在楼层未决：旧说在 B1、新说在 1F Gate 4 内柜台，两说并存、未有定论，本白模按 B1 占位建模，不代表已核实。两台直达电梯 9.1 米/秒、约 45 秒到 88F，每台载 33 人。地铁 2 号线陆家嘴站 6 号口出站步行约 5 分钟可达。",
+  "voice": "alex"
+ },
+ "D-0702": {
+  "file": "voice/lines/jiangjie/D-0702.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "88F 观光厅：高度 340.1 米（观光高度口径）、面积 1520 平方米、可容纳 1000 人以上，360 度全景玻璃幕墙，可俯瞰黄浦江两岸与长江口。厅内可俯视金茂君悦中庭——直径 27 米、28 道环廊、净高约 115 米（56F–87F），建筑师称之为「时空隧道」。厅内设空中邮局、VR 体验与多媒体展示区（分区为白模占位）。",
+  "voice": "alex"
+ },
+ "D-0703": {
+  "file": "voice/lines/jiangjie/D-0703.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "云中漫步 SKYWALK：88F 观光厅西北侧室外无护栏玻璃步道，长约 60 米、宽 1.2 米，为世界最高室外全透明无护栏空中步道。游客穿戴安全设备、系安全绳于顶部轨道；同时最多 15 人、配 2 名安全员；需提前 30 分钟安检；受天气影响可能关闭。（本白模步道边缘设防坠落碰撞，走向为占位。）",
+  "voice": "alex"
+ },
+ "D-0704": {
+  "file": "voice/lines/jiangjie/D-0704.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "这里是大楼西侧的观光入口与售票处（B1，内部平面为白模占位）：售票、检票、行李寄存，检票后乘高速电梯直达 94F 观光大厅。2 号门在东泰路近花园石桥路；地铁 2/14 号线陆家嘴站 8 号口出站步行 5–10 分钟可达。",
+  "voice": "alex"
+ },
+ "D-0705": {
+  "file": "voice/lines/jiangjie/D-0705.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "高速电梯最高 8 米/秒。已核实口径：从地下 2 层到 94 层只需要 66 秒——66 秒是地下 2 层起算的行程，不是 B1 起算；B1 到 94F 的用时未有公开口径。电梯是否停靠 B1、还是 B1 乘客须先下到地下 2 层乘梯，无来源、未核实；本白模按停靠 B1 占位（另设占位楼梯连通 B1 与地下 2 层电梯厅）。",
+  "voice": "alex"
+ },
+ "D-0706": {
+  "file": "voice/lines/jiangjie/D-0706.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "94F 观光大厅：离地 423 米（观光高度口径）、面积约 750 平方米、净高 8 米，展览场地＋观景台，落地窗观黄浦江；设纪念品店、咖啡馆，可买明信片并邮寄。当前开放状态未决，施工前以官方渠道复核为准（官方电话 021-3867-2121）。",
+  "voice": "alex"
+ },
+ "D-0707": {
+  "file": "voice/lines/jiangjie/D-0707.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "震旦博物馆入口在震旦国际大楼 1 层（浦东新区富城路 99 号，安藤忠雄设计）。馆区共六层、总面积 6316 平方米（六层总面积）。售票处、服务台、文创店的具体位置未核实，本白模不画。从中庭楼梯上行参观。",
+  "voice": "alex"
+ },
+ "D-0708": {
+  "file": "voice/lines/jiangjie/D-0708.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "馆内有贯通多层的中庭与旋转楼梯（单源记述）：中庭按竖向空腔占位做、贯通层数未决不写死；旋转楼梯的具体形式未核实，本白模以中庭内的折返梯段近似（占位），楼梯位置与形式待平面图核对。",
+  "voice": "alex"
+ },
+ "D-0709": {
+  "file": "voice/lines/jiangjie/D-0709.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "2F 为通用展厅体量：主要藏品分布楼层仅有单源说法、每层展出类别未说明，本白模不指定本层展某类藏品。",
+  "voice": "alex"
+ },
+ "D-0710": {
+  "file": "voice/lines/jiangjie/D-0710.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "3F 为通用展厅体量：每层展出类别未核实，本白模不指定本层展某类藏品。",
+  "voice": "alex"
+ },
+ "D-0711": {
+  "file": "voice/lines/jiangjie/D-0711.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "4F 为通用展厅体量：每层展出类别未核实，本白模不指定本层展某类藏品。",
+  "voice": "alex"
+ },
+ "D-0712": {
+  "file": "voice/lines/jiangjie/D-0712.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "5F 功能未核实：没有任何来源说明本层用途，本层只做楼梯间平台与空体量，不按展厅建。",
+  "voice": "alex"
+ },
+ "D-0713": {
+  "file": "voice/lines/jiangjie/D-0713.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "6F 为通用展厅体量：每层展出类别未核实，本白模不指定本层展某类藏品。江景咖啡馆在本层暂放（见馆内占位间），其实际楼层未核实。",
+  "voice": "alex"
+ },
+ "D-0714": {
+  "file": "voice/lines/jiangjie/D-0714.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "江景咖啡馆 A Cafe 的存在已核实，但所在楼层未核实：本间为暂放占位，暂挂在 6F 流线旁，不代表其实际楼层。",
+  "voice": "alex"
+ },
+ "D-0715": {
+  "file": "voice/lines/jiangjie/D-0715.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "中国证券博物馆（黄浦路 15 号，浦江饭店）2018 年 12 月 22 日揭牌，是我国证券期货基金行业唯一一家国家级博物馆。底层大厅 1922 年改建、可容 500 余人；红墙中央楼梯在此上行。电梯厅存在已核实，但电梯是否可乘、停靠楼层未核实——电梯门只作占位件、不可乘坐。",
+  "voice": "alex"
+ },
+ "D-0716": {
+  "file": "voice/lines/jiangjie/D-0716.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "孔雀厅：中国资本市场改革开放历程展——邓小平会见范尔霖场景还原、第一股票交易柜台、敲钟体验；穹顶如孔雀、水晶吊灯。展览分段数未决，本牌不写具体分段数。",
+  "voice": "alex"
+ },
+ "D-0717": {
+  "file": "voice/lines/jiangjie/D-0717.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "礼查厅：世界与「一带一路」交易所文化展，序厅＋主展厅，中心展柜陈列世界各地股票；厅内为大提琴状弹簧地板。",
+  "voice": "alex"
+ },
+ "D-0718": {
+  "file": "voice/lines/jiangjie/D-0718.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "名人房：现展「伉俪情深——周恩来、邓颖超夫妇图片展及专题陈列」（展名以 2025 年报口径为准）；311 房场景还原、时光街区。",
+  "voice": "alex"
+ },
+ "D-0719": {
+  "file": "voice/lines/jiangjie/D-0719.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "4F 市场记忆展区：市场记忆展、油画；维多利亚厅作讲座用。本馆只做到 4F——更高楼层的层数未决，不做。名人客房所在楼层未决，本馆不作断言、不落位。",
+  "voice": "alex"
+ },
+ "D-0720": {
+  "file": "voice/lines/jiangjie/D-0720.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "常设展「百年潮绽新生——浦江历史文化专题展」的存在已核实，但所在楼层未核实：本间为暂放占位，暂挂在 1F 流线旁，不代表其实际楼层；重开年份两说未决，本牌不写。",
+  "voice": "alex"
+ },
+ "D-0721": {
+  "file": "voice/lines/jiangjie/D-0721.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "融通经济展的存在已核实（2025 年报常设展名单），但位置未核实：本间为暂放占位，暂挂在 2F 流线旁，不代表其实际位置。",
+  "voice": "alex"
+ },
+ "D-0722": {
+  "file": "voice/lines/jiangjie/D-0722.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "探秘·资本世界展的存在已核实（2025 年报常设展名单），但位置未核实：本间为暂放占位，暂挂在 2F 流线旁，不代表其实际位置。",
+  "voice": "alex"
+ },
+ "D-0723": {
+  "file": "voice/lines/jiangjie/D-0723.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "力量展的存在已核实（2025 年报常设展名单），但位置未核实：本间为暂放占位，暂挂在 3F 流线旁，不代表其实际位置。",
+  "voice": "alex"
+ },
+ "D-0724": {
+  "file": "voice/lines/jiangjie/D-0724.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "阅览室见于单源记述（西南角），所在楼层未核实：本间为暂放占位，暂挂在 4F 流线旁，不代表其实际楼层。",
+  "voice": "alex"
+ },
+ "D-0725": {
+  "file": "voice/lines/jiangjie/D-0725.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "外滩美术馆（虎丘路 20 号，亚洲文会大楼，洛克·外滩源片区），2025 年 5 月 2 日起免费开放。本楼 1931 年起造、1932 年主体建成、1933 年竣工开放，主体 5 层＋中间高 6 层。双入口：东门（洛克·外滩源博物院广场）与西门（虎丘路 20 号）；展览以整层为单位展开，当期临时展品位置不写死。",
+  "voice": "alex"
+ },
+ "D-0726": {
+  "file": "voice/lines/jiangjie/D-0726.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "2F 展厅（整层为单位展开；本层分工为单源布局示意）。",
+  "voice": "alex"
+ },
+ "D-0727": {
+  "file": "voice/lines/jiangjie/D-0727.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "3F 展厅（整层为单位展开；本层分工为单源布局示意）。",
+  "voice": "alex"
+ },
+ "D-0728": {
+  "file": "voice/lines/jiangjie/D-0728.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "4F 展厅。本层起为三层通高中庭的底部：中庭连接四至六层、顶棚开天窗（单源记述，白模示意）。",
+  "voice": "alex"
+ },
+ "D-0729": {
+  "file": "voice/lines/jiangjie/D-0729.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "三层通高新中庭连接四至六层、顶棚开天窗——存在性为单源记述、未达交叉核实：本中庭按「4–6 层通高＋顶棚天窗」做白模示意，井口栏杆封边、不可坠落。",
+  "voice": "alex"
+ },
+ "D-0730": {
+  "file": "voice/lines/jiangjie/D-0730.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "5F 展厅（整层为单位展开）。本层临中庭井口，栏杆封边。",
+  "voice": "alex"
+ },
+ "D-0731": {
+  "file": "voice/lines/jiangjie/D-0731.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "6F 咖啡厅与露台（本层分工为单源布局示意）。露台在南侧条带，围栏封边。",
+  "voice": "alex"
+ },
+ "D-0732": {
+  "file": "voice/lines/jiangjie/D-0732.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "外滩历史纪念馆（中山东一路 475 号，黄浦公园内），在上海市人民英雄纪念塔塔基大厅内组建，免费开放。展厅以珍贵历史照片为主，辅以档案文献与实物，并设数码相框、投影、触摸屏、电子书等多媒体。展厅位置（塔基大厅内）按白模示意、不写死；纪念塔塔体本身不在内部建模范围内。",
+  "voice": "alex"
+ },
+ "D-0733": {
+  "file": "voice/lines/jiangjie/D-0733.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "展厅板块一：解放前老外滩历史（板块划分为白模示意）。",
+  "voice": "alex"
+ },
+ "D-0734": {
+  "file": "voice/lines/jiangjie/D-0734.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "展厅板块二：解放后新外滩发展（板块划分为白模示意）。",
+  "voice": "alex"
+ },
+ "D-0735": {
+  "file": "voice/lines/jiangjie/D-0735.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "吴昌硕纪念馆设于陈桂春住宅（「浦东雕花楼」，陆家嘴唯一的上海市文物保护单位，陆家嘴东路 15 号，陆家嘴中心绿地内），1914 年动工、1917 年建成，占地 1103 平方米、建筑总面积 1531 平方米，两层老宅。参观沿中轴序列：前厅—小天井—仪门—门厅—大天井—后厅（院落排数/进数未决，本馆不写死）。",
+  "voice": "alex"
+ },
+ "D-0736": {
+  "file": "voice/lines/jiangjie/D-0736.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "小天井：中轴序列第二进空间（庭院露天为示意）。",
+  "voice": "alex"
+ },
+ "D-0737": {
+  "file": "voice/lines/jiangjie/D-0737.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "仪门：中轴序列的礼仪门道。",
+  "voice": "alex"
+ },
+ "D-0738": {
+  "file": "voice/lines/jiangjie/D-0738.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "「吴昌硕艺术生平展」四部分（根植沃土／磨历艰难／盛名沪上／树帜华夏），图片 79 幅、画集书刊 20 多本。本室名与展陈为 2020-10 闭馆改造前来源、改造后是否沿用未决；本室在第几进、楼上还是楼下未核实——本间为暂放占位，不代表其实际位置，也不写成当前常设展。",
+  "voice": "alex"
+ },
+ "D-0739": {
+  "file": "voice/lines/jiangjie/D-0739.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "大师画室：吴昌硕及其弟子、传人书画作品，生前文房四宝、书信、诗稿用具。本室名与展陈为改造前来源、是否沿用未决；所在位置未核实——本间为暂放占位。",
+  "voice": "alex"
+ },
+ "D-0740": {
+  "file": "voice/lines/jiangjie/D-0740.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "作品展示厅：吴昌硕、王一亭书画精品百余幅（山水、花鸟、书法、诗词手稿）。本室名与展陈为改造前来源、是否沿用未决；所在位置未核实——本间为暂放占位。",
+  "voice": "alex"
+ },
+ "D-0741": {
+  "file": "voice/lines/jiangjie/D-0741.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "大天井：中轴序列的中心庭院（庭院露天为示意）。庭院市集摊位为临时展览布置，不做常设建模。",
+  "voice": "alex"
+ },
+ "D-0742": {
+  "file": "voice/lines/jiangjie/D-0742.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "后厅：中轴序列末端。楼梯通 2F——2F 只做空体量占位（三室楼上楼下未核实，不在 2F 指定展室）。",
+  "voice": "alex"
+ },
+ "D-0743": {
+  "file": "voice/lines/jiangjie/D-0743.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "2F 为两层老宅的上层：本层只做空体量占位——三间展室在第几进、楼上还是楼下均未核实，不在本层指定展室；上下层装修风格的说法未核实、不写入。",
+  "voice": "alex"
+ },
+ "D-0744": {
+  "file": "voice/lines/jiangjie/D-0744.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "和平饭店北楼（南京东路 20 号，前身华懋饭店/沙逊大厦，1929 年）大堂：八角穹顶、彩色玻璃天窗。大堂按北楼做；南楼现为斯沃琪和平饭店艺术中心独立运营、不在本馆范围。经典之旅由此开始（价格与场次多说并存，本牌不写）。",
+  "voice": "alex"
+ },
+ "D-0745": {
+  "file": "voice/lines/jiangjie/D-0745.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "爵士酒吧：老年爵士乐队 1980 年成立、每晚演出（乐队年龄不写死）。",
+  "voice": "alex"
+ },
+ "D-0746": {
+  "file": "voice/lines/jiangjie/D-0746.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "和平博物馆：国内第一家饭店形式博物馆，位于 1F 拐角楼梯上（半层为白模占位落位）；展品有铜制冰筒壶、铜钥匙牌等。",
+  "voice": "alex"
+ },
+ "D-0747": {
+  "file": "voice/lines/jiangjie/D-0747.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "东区走廊及外滩东门：复古阶梯、卓别林婚礼仪式区、电影取景图片展。",
+  "voice": "alex"
+ },
+ "D-0748": {
+  "file": "voice/lines/jiangjie/D-0748.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "华懋阁：西餐厅、屋顶露天鸡尾酒廊、外滩观景台（南侧条带，围栏封边）。北楼层数已定 13 层（南京东路侧 9 层、江侧 13 层）；本馆内部空间楼层 1F/8F/9F 各源一致，楼梯通过层仍按 9 层口径。",
+  "voice": "alex"
+ },
+ "D-0749": {
+  "file": "voice/lines/jiangjie/D-0749.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "龙凤厅：红柱绿壁龙凤顶。",
+  "voice": "alex"
+ },
+ "D-0750": {
+  "file": "voice/lines/jiangjie/D-0750.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "拉力克走廊：拉利克艺术玻璃饰品——花鸟屏风、飞鸽展翅、鱼翔浅底，两旁灯罩亦为拉利克玻璃。本走廊楼层为推断、待平面图核对。",
+  "voice": "alex"
+ },
+ "D-0751": {
+  "file": "voice/lines/jiangjie/D-0751.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "和平厅：最大宴会厅——拱形屋顶、六盏水晶吊灯、弹簧地板、「金色大厅」；1998 年汪辜会谈在此举行。",
+  "voice": "alex"
+ },
+ "D-0752": {
+  "file": "voice/lines/jiangjie/D-0752.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "望江驿 5 号（浦东滨江杨浦大桥至徐浦大桥 22 公里贯通带 22 座望江驿之一，每隔约 1 公里一座），位于陆家嘴北滨江临江的跑步道和内侧的骑行道所限定的狭长堤状滨江绿地内，由一处现存的地下车库楼梯间出入口扩建而成（该出入口为扩建前的原有构筑物，本模不单独建内部）。地上 1 层单体小木屋，钢木混合结构、花旗松胶合木为主；占地面积 235 平方米、建筑面积 130 平方米，均为设计方单体值；2017 年 8 月 25 日至 9 月 25 日建造。本驿曾被称为「望江驿 1 号」，与 5 号为同一座，不另有一座。场地高于城市道路两米以上、北面临江侧比南侧略高：本白模平台标高为占位值，精确标高未核实，北高南低的差值未建模。前面是黄浦江，隔江与老外滩及北外滩对望，背靠陆家嘴摩天楼群。休息区 8:00–22:00，卫生间 24 小时开放。",
+  "voice": "alex"
+ },
+ "D-0753": {
+  "file": "voice/lines/jiangjie/D-0753.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "有顶通廊穿越建筑，连接背江一侧的骑行道和面江一侧的跑步道与漫步道。通廊净宽仅见通用口径「不到两米宽」（未单独说明本驿实测宽度，本模按两隔断间 1.9 米占位构造）；通廊长度、净高未核实。屋顶在通廊处被压到接近视平线的最低点以加强背江面进入感、将人由居中的通廊引向江景，三角形天窗一半在休息室内、一半在通廊上（屋顶与天窗本白模未建模，只作文字记录）。通廊设施 24 小时开放：自动售卖机、储物柜、冷热直饮水、共享雨伞机、充电宝、自动体外除颤器（均为示意摆放）。沿江一侧为檐下平台与通长坐凳。本白模出入统一走面江侧入口过场，通廊背江侧一端以封口占位（过场口径）。",
+  "voice": "alex"
+ },
+ "D-0754": {
+  "file": "voice/lines/jiangjie/D-0754.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "公共休息室兼「初心」主题陈列室，位于驿站一侧，开放通透；三面落地景观玻璃（白模以墙体示意，不做玻璃）；信息导览和发布、阅读书架、沙发、桌椅俱全，由有顶通廊与檐下平台进入，面江一侧为跑步道与漫步道。「初心」陈列只按来源证实的四件示意摆放：缝纫机、老式冰箱、旧日历、桌面玻璃下压着的借书卡——四件在室内的具体位置与数量未核实，摆放只作示意、不写死点位。周五晚 7 时放映主旋律剧集（100 部，如《从外滩到陆家嘴——上海金融改革 40 年》《激荡中国》《浦东传奇》《大江大河》《大浦东》）只作功能记录。休息室单间面积、层高未核实。",
+  "voice": "alex"
+ },
+ "D-0755": {
+  "file": "voice/lines/jiangjie/D-0755.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "公共卫生间位于驿站另一侧，相对封闭，与休息室由有顶通廊分隔：男卫生间、女卫生间与第三卫生间（无障碍、儿童专用、婴儿护理）俱全，男女厕位比例 1∶2，24 小时开放，入口处设无障碍通道。卫生间单间面积、厕位数量未核实，三间划分与门位为白模示意；整栋建筑面积 130 平方米不拆分到本空间；休息室、卫生间、走廊设置固定的面积比率，只见比率存在、具体数值未见。",
+  "voice": "alex"
+ },
+ "D-0756": {
+  "file": "voice/lines/jiangjie/D-0756.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "望江驿 6 号（浦东滨江杨浦大桥至徐浦大桥 22 公里贯通带 22 座望江驿之一，每隔约 1 公里一座）。地上 1 层单体小木屋，钢木混合结构、花旗松胶合木为主；2018 年 5 月 25 日至 8 月 15 日建造。占地面积 268 平方米、建筑面积 151 平方米为 1–4#、6–17#、19–22# 多座共用的设计方组值，不是本驿单体实测。本驿位于浦东滨江的具体段位、附近地标与邻近建筑均未核实，文字只写到「浦东滨江」一级；建模落位以注册表质心为准，不据此换算实地段位。本驿内部左右分布未有单体来源：本模按通用原则作示意布局，未写死、待平面图可读版或实地核对裁决。场地标高未核实，本模按地形面占位。休息区 8:00–22:00，卫生间 24 小时开放。",
+  "voice": "alex"
+ },
+ "D-0757": {
+  "file": "voice/lines/jiangjie/D-0757.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "有顶通廊（通用口径）：穿越建筑的有顶通廊，连接背江一侧的骑行道和面江一侧的跑步道与漫步道。通廊净宽仅见通用口径「不到两米宽」（未单独说明本驿实测宽度，本模按两隔断间 1.9 米占位构造）；通廊长度、净高未核实。三角形天窗一半在休息室内、一半在通廊上，屋顶在通廊处压低以引导人由通廊走向江景（屋顶与天窗本白模未建模，只作文字记录）。设施（通用口径，示意摆放）：自动贩卖机、储物柜、饮水机、共享雨伞机与租赁充电宝。沿江一侧为檐下平台与通长坐凳。本白模出入统一走面江侧入口过场，通廊背江侧一端以封口占位（过场口径）。",
+  "voice": "alex"
+ },
+ "D-0758": {
+  "file": "voice/lines/jiangjie/D-0758.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "公共休息室（通用口径）：每一座望江驿一侧为开放通透的公共休息室，三面通透、三面落地景观玻璃（白模以墙体示意，不做玻璃）；信息导览和发布、阅读书架、沙发、桌椅俱全，由有顶通廊与檐下平台进入，面江一侧为跑步道与漫步道。本驿有无主题、有无特色陈列均未核实，本模不设主题陈列。休息室单间面积、层高与三面落地玻璃的具体尺寸未核实；本间在本模中的左右位置为示意布局、未写死。",
+  "voice": "alex"
+ },
+ "D-0759": {
+  "file": "voice/lines/jiangjie/D-0759.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "公共卫生间：本驿卫生间真实存在且开放有单体直接证据——2023 年 11 月 28 日市规土局记者实地记录：跑者晨跑 10 点拐进了本驿，在公共厕所洗了把脸，拿出杯子接了水。通用结构上每一座望江驿均有一侧为相对封闭的公共卫生间：男卫生间、女卫生间与第三卫生间（无障碍、儿童专用、婴儿护理——三项为首座驿站单体详述与 22 座通用口径共同证实，未见本驿单体逐项核对记录，建模按通用口径、标明为通用口径），男女厕位比例 1∶2，24 小时开放。卫生间单间面积、厕位数量未核实，三间划分与门位为白模示意；组值建筑面积不拆分到本空间。",
+  "voice": "alex"
+ },
+ "D-0760": {
+  "file": "voice/lines/jiangjie/D-0760.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "上海海洋水族馆 1F 大厅：售票处、礼品店、餐厅（约 300 座）与游客中心（分区为白模占位）。本馆建筑面积 20500 平方米、展示区 12000 平方米，九大展区、450 多个品种、12000 多条鱼。游览从这里开始：乘扶梯/电梯直达 3F 展区——1F 至 3F 的交通工具类型说法并存（有称电梯、有称扶梯），动线已核实、类型部分已核实；本白模按扶梯建模并预留电梯接口，不作定论。",
+  "voice": "alex"
+ },
+ "D-0761": {
+  "file": "voice/lines/jiangjie/D-0761.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "3F 展区：中国展区、南美洲（亚马逊）展区、澳大利亚展区、长江流域珍稀水生物展区、化石展览、「武林大会」水生生物生存竞技仿生展、SOS 拯救鲨鱼展；另有设在金字塔之中的贵宾大厅、科普教室、瀑布与小溪。本层 7 个展示池为清单来源、单源未交叉，仅作记录；各展区具体位置为白模占位。看完乘扶梯下到 2F。",
+  "voice": "alex"
+ },
+ "D-0762": {
+  "file": "voice/lines/jiangjie/D-0762.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "2F 展区为六大展区：澳大利亚、非洲、东南亚、冷水、极地、海岸；另有企鹅展示中心。本层 20 个展示池为清单来源、单源未交叉，仅作记录；展区位置为白模占位。镇馆之宝草海龙、缎带海龙也在本馆。看完乘扶梯直达地下深海展区与海底隧道。",
+  "voice": "alex"
+ },
+ "D-0763": {
+  "file": "voice/lines/jiangjie/D-0763.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "地下深海展区是水族馆主体所在（本层楼层标号未决，只称地下深海层）。自动步行隧道穿过 650 立方米鹰鲼水景展示缸和长 155 米的海底隧道（世界最长之一），含「鲨鱼海湾」等深海风情（深海风情种数未决，不写种数）。游览结束乘扶梯回到 1F 礼品中心及餐厅出馆。",
+  "voice": "alex"
+ },
+ "D-0764": {
+  "file": "voice/lines/jiangjie/D-0764.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "海底隧道全长 155 米（已核实），自动步道穿行而过；这里是隧道尽头观景区，「鲨鱼海湾」在此一带（隧道走向与分段为白模占位，总长已核实）。请沿回程自动步道返回地下深海展区，再乘扶梯回 1F 礼品中心及餐厅出馆。",
+  "voice": "alex"
+ },
+ "D-0765": {
+  "file": "voice/lines/jiangjie/D-0765.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "浦东美术馆 1F：入口大厅、检票口、文创店、咖啡厅（分区为白模占位）；1F 展厅曾办达明·赫斯特展等大展；馆内另有 Manner Coffee（仅持票者）。本馆由让·努维尔设计，2021 年 7 月 8 日开放，13 个展厅、可展面积超 1 万平方米。本馆曾于 2026 年 11 月 16 日至 12 月 15 日临时闭馆（布撤展及场馆设施设备维护），临时闭馆已结束、现正常开放（按核验表口径，本馆空间按正常开放状态建模）。1F 尺寸未核实、与上层之间的动线未核实（部分已核实）。",
+  "voice": "alex"
+ },
+ "D-0766": {
+  "file": "voice/lines/jiangjie/D-0766.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "3F、4F 为大型特展展厅，一票通制、大小展览同票。展厅尺寸未核实；楼层间电梯/楼梯具体动线未核实（部分已核实），本白模按扶梯占位连接。从各层栏杆处可以俯瞰中央展厅 Hall X 里的同一件作品——不同楼层、不同视角。",
+  "voice": "alex"
+ },
+ "D-0767": {
+  "file": "voice/lines/jiangjie/D-0767.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "中央展厅 Hall X 是馆内最高大的中央展厅，用于大型装置：基底 17×17 米正方形、高 34.4 米（文旅局口径；央视网 34 米作记录）；底面一角设升降台、最高可升至地上 1 层高度；纵向设栈桥、顶部天光可遮盖成「黑盒子」。现展「卡罗莱娜·凯塞多：鲸鱼的致敬」（2026-02-12 至 2027-02-21）。Hall X 纵向范围未决，本白模底面标高为占位、不写死；观众可在不同楼层获得同一作品的不同视角。",
+  "voice": "alex"
+ },
+ "D-0768": {
+  "file": "voice/lines/jiangjie/D-0768.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "镜厅共有两处：2F 一处、3–4F 跨层一处（清单原「2–3F 镜厅」表述已裁定更正）。基底长 53 米、宽 5.2 米；2F 净高 6 米，3–4F 通高约 11 米（文旅局口径；央视网 55 米/12 米作记录）；单块玻璃最高 12 米、重达 10 吨、厚 130 毫米。巨大玻璃墙背后设 LED 屏幕：屏幕关闭时映出黄浦江与对岸外滩，开启时可作影像播放；裸眼 3D 秀表演场地为清单来源、本轮未独立交叉（部分已核实）。",
+  "voice": "alex"
+ },
+ "D-0769": {
+  "file": "voice/lines/jiangjie/D-0769.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "顶层屋顶露台直面东方明珠、黄浦江与外滩天际线，是游客评价最高的出片点；屋顶餐厅 ROOF P.M. 在露台层（露台附属设施，不单列空间）。上露台动线部分已核实：乘电梯到 4F 再扶梯上露台（本白模按扶梯建模），另有评论者找不到上行路。露台楼层标号未决，这里只称顶层屋顶露台。",
+  "voice": "alex"
+ },
+ "D-0770": {
+  "file": "voice/lines/jiangjie/D-0770.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "天阅艺术空间由上海国际会议中心东方滨江大酒店联袂上海视觉艺术学院美术与文物保护学院打造，位于酒店 3 楼及 5 楼，总建筑面积接近 600 平方米，2026 年 6 月 17 日正式对公众开放。3 楼为「名家」馆、5 楼为「青年」馆；首展「天阅·开卷」展期 2026 年 6 月 17 日至 9 月 30 日。本白模只做艺术空间 3F 与 5F 两层（不做整个会议中心）：两层平面划分、楼层标高与楼梯位置均为占位构造；票价/是否免费、是否需预约、每日开放时间均未查到，本馆不写票价、不编开放时间。",
+  "voice": "alex"
+ },
+ "D-0771": {
+  "file": "voice/lines/jiangjie/D-0771.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "5 楼定位青年艺术据点（「青年」馆）。展品与当期展览以官方发布为准，本白模不编展品清单。3F 与 5F 之间现实中的竖向交通（电梯/楼梯）位置未核实，本模以东侧楼梯间占位连接（见占位清单）。",
+  "voice": "alex"
+ },
+ "D-0772": {
+  "file": "voice/lines/jiangjie/D-0772.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "宝库匠心馆位于上海中心大厦 37、38 两层：38 层为匠心馆主展馆，37 层为宝库艺术中心/观复博物馆。馆为工艺美术/非遗精品展览馆（博物馆），馆区约 2000 平方米、主展馆总面积 2818 平方米，设九大工艺门类、馆藏 300 件以上。曾为国家 3A 级旅游景区，2023 年上海市旅游资源开发质量评定委员会公告因「景区功能调整」取消其 3A 等级。当前开放状态公开来源说法不一、本馆不下结论；当前票价未查到，本馆不写票价。",
+  "voice": "alex"
+ },
+ "D-0773": {
+  "file": "voice/lines/jiangjie/D-0773.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "37 层珐琅厅有吉尼斯认证「世界最大的景泰蓝地面」（465 平方米）。本白模以地面示意块标示珐琅厅位置（点位为占位）：景泰蓝地面在本层的位置与形状未核实。37F 与 38F 的竖向贯通/楼梯连接方式未核实，本模按两层独立空间＋东侧楼梯连接占位。",
+  "voice": "alex"
+ },
+ "D-0774": {
+  "file": "voice/lines/jiangjie/D-0774.mp3",
+  "section": "11",
+  "speaker": "讲解牌",
+  "text": "九重天酒吧位于金茂大厦 87 层、上海金茂君悦大酒店内，为 360 度环形观景酒吧/酒廊兼西餐，可俯瞰外滩与陆家嘴。到达方式：从 54 层酒店大堂乘电梯至 85 层，再换乘两部专用电梯上 87 层（本白模流线按此链登记）。对公众开放、无门票。本层楼板高为占位推导值（88F 观光高度 340.1 米减一层 5 米），酒吧区精确平面范围未查到——环形布局为占位；营业时间公开来源说法不一、待核实，本牌不写营业时间。",
+  "voice": "alex"
+ },
+ "D-0775": {
+  "file": "voice/lines/xitong-bangzhu/D-0775.mp3",
+  "section": "12",
+  "speaker": "系统（帮助与反馈）",
+  "text": "反馈通道正在开通，请稍后再试。",
+  "voice": "alex"
+ },
+ "D-0776": {
+  "file": "voice/lines/xitong-bangzhu/D-0776.mp3",
+  "section": "12",
+  "speaker": "系统（帮助与反馈）",
+  "text": "反馈已提交，谢谢！修好后会在更新公告里写。",
+  "voice": "alex"
+ },
+ "D-0777": {
+  "file": "voice/lines/xitong-bangzhu/D-0777.mp3",
+  "section": "12",
+  "speaker": "系统（帮助与反馈）",
+  "text": "提交失败，请检查网络后再试一次。",
+  "voice": "alex"
+ },
+ "D-0778": {
+  "file": "voice/lines/xitong-bangzhu/D-0778.mp3",
+  "section": "12",
+  "speaker": "系统（帮助与反馈）",
+  "text": "提交失败：网络不通或服务暂时不可达，请稍后再试一次。",
+  "voice": "alex"
+ },
+ "D-0779": {
+  "file": "voice/lines/xitong-bangzhu/D-0779.mp3",
+  "section": "12",
+  "speaker": "系统（帮助与反馈）",
+  "text": "提交失败：〔…〕",
+  "voice": "alex"
+ },
+ "D-0780": {
+  "file": "voice/lines/xitong-dibiao/D-0780.mp3",
+  "section": "13",
+  "speaker": "系统（地标信息卡）",
+  "text": "万国建筑博览群所在的滨江岸线，黄浦江西岸。",
+  "voice": "alex"
+ },
+ "D-0781": {
+  "file": "voice/lines/xitong-dibiao/D-0781.mp3",
+  "section": "13",
+  "speaker": "系统（地标信息卡）",
+  "text": "468 米，陆家嘴天际线的起点。",
+  "voice": "alex"
+ },
+ "D-0782": {
+  "file": "voice/lines/xitong-dibiao/D-0782.mp3",
+  "section": "13",
+  "speaker": "系统（地标信息卡）",
+  "text": "632 米，中国第一高楼。",
+  "voice": "alex"
+ },
+ "D-0783": {
+  "file": "voice/lines/xitong-dibiao/D-0783.mp3",
+  "section": "13",
+  "speaker": "系统（地标信息卡）",
+  "text": "492 米，陆家嘴三件套之一。",
+  "voice": "alex"
+ },
+ "D-0784": {
+  "file": "voice/lines/xitong-dibiao/D-0784.mp3",
+  "section": "13",
+  "speaker": "系统（地标信息卡）",
+  "text": "420.5 米，陆家嘴三件套之一。",
+  "voice": "alex"
+ },
+ "crowd/chat-01": {
+  "file": "voice/crowd/chat-01.mp3",
+  "speaker": "路人闲聊",
+  "voice": "alex"
+ },
+ "crowd/chat-02": {
+  "file": "voice/crowd/chat-02.mp3",
+  "speaker": "路人闲聊",
+  "voice": "anna"
+ },
+ "crowd/chat-03": {
+  "file": "voice/crowd/chat-03.mp3",
+  "speaker": "路人闲聊",
+  "voice": "alex"
+ },
+ "crowd/chat-04": {
+  "file": "voice/crowd/chat-04.mp3",
+  "speaker": "路人闲聊",
+  "voice": "anna"
+ },
+ "crowd/chat-05": {
+  "file": "voice/crowd/chat-05.mp3",
+  "speaker": "路人闲聊",
+  "voice": "alex"
+ },
+ "crowd/chat-06": {
+  "file": "voice/crowd/chat-06.mp3",
+  "speaker": "路人闲聊",
+  "voice": "anna"
+ },
+ "crowd/chat-07": {
+  "file": "voice/crowd/chat-07.mp3",
+  "speaker": "路人闲聊",
+  "voice": "alex"
+ },
+ "crowd/chat-08": {
+  "file": "voice/crowd/chat-08.mp3",
+  "speaker": "路人闲聊",
+  "voice": "anna"
+ },
+ "crowd/chat-09": {
+  "file": "voice/crowd/chat-09.mp3",
+  "speaker": "路人闲聊",
+  "voice": "alex"
+ },
+ "crowd/chat-10": {
+  "file": "voice/crowd/chat-10.mp3",
+  "speaker": "路人闲聊",
+  "voice": "anna"
+ },
+ "crowd/chat-11": {
+  "file": "voice/crowd/chat-11.mp3",
+  "speaker": "路人闲聊",
+  "voice": "alex"
+ },
+ "crowd/chat-12": {
+  "file": "voice/crowd/chat-12.mp3",
+  "speaker": "路人闲聊",
+  "voice": "anna"
+ },
+ "curse/female/1": {
+  "file": "voice/curse/female/1.mp3",
+  "speaker": "路人骂人",
+  "voice": "anna"
+ },
+ "curse/female/10": {
+  "file": "voice/curse/female/10.mp3",
+  "speaker": "路人骂人",
+  "voice": "anna"
+ },
+ "curse/female/2": {
+  "file": "voice/curse/female/2.mp3",
+  "speaker": "路人骂人",
+  "voice": "anna"
+ },
+ "curse/female/3": {
+  "file": "voice/curse/female/3.mp3",
+  "speaker": "路人骂人",
+  "voice": "anna"
+ },
+ "curse/female/4": {
+  "file": "voice/curse/female/4.mp3",
+  "speaker": "路人骂人",
+  "voice": "anna"
+ },
+ "curse/female/5": {
+  "file": "voice/curse/female/5.mp3",
+  "speaker": "路人骂人",
+  "voice": "anna"
+ },
+ "curse/female/6": {
+  "file": "voice/curse/female/6.mp3",
+  "speaker": "路人骂人",
+  "voice": "anna"
+ },
+ "curse/female/7": {
+  "file": "voice/curse/female/7.mp3",
+  "speaker": "路人骂人",
+  "voice": "anna"
+ },
+ "curse/female/8": {
+  "file": "voice/curse/female/8.mp3",
+  "speaker": "路人骂人",
+  "voice": "anna"
+ },
+ "curse/female/9": {
+  "file": "voice/curse/female/9.mp3",
+  "speaker": "路人骂人",
+  "voice": "anna"
+ },
+ "curse/male/1": {
+  "file": "voice/curse/male/1.mp3",
+  "speaker": "路人骂人",
+  "voice": "alex"
+ },
+ "curse/male/10": {
+  "file": "voice/curse/male/10.mp3",
+  "speaker": "路人骂人",
+  "voice": "alex"
+ },
+ "curse/male/2": {
+  "file": "voice/curse/male/2.mp3",
+  "speaker": "路人骂人",
+  "voice": "alex"
+ },
+ "curse/male/3": {
+  "file": "voice/curse/male/3.mp3",
+  "speaker": "路人骂人",
+  "voice": "alex"
+ },
+ "curse/male/4": {
+  "file": "voice/curse/male/4.mp3",
+  "speaker": "路人骂人",
+  "voice": "alex"
+ },
+ "curse/male/5": {
+  "file": "voice/curse/male/5.mp3",
+  "speaker": "路人骂人",
+  "voice": "alex"
+ },
+ "curse/male/6": {
+  "file": "voice/curse/male/6.mp3",
+  "speaker": "路人骂人",
+  "voice": "alex"
+ },
+ "curse/male/7": {
+  "file": "voice/curse/male/7.mp3",
+  "speaker": "路人骂人",
+  "voice": "alex"
+ },
+ "curse/male/8": {
+  "file": "voice/curse/male/8.mp3",
+  "speaker": "路人骂人",
+  "voice": "alex"
+ },
+ "curse/male/9": {
+  "file": "voice/curse/male/9.mp3",
+  "speaker": "路人骂人",
+  "voice": "alex"
+ },
+ "dlg-s01-大刘-0": {
+  "file": "voice/lines/daliu/D-0025.mp3",
+  "section": "1",
+  "speaker": "NPC·大刘",
+  "text": "滨江这一带我天天巡，路熟得很。",
+  "voice": "david"
+ },
+ "dlg-s01-大刘-1": {
+  "file": "voice/lines/daliu/D-0026.mp3",
+  "section": "1",
+  "speaker": "NPC·大刘",
+  "text": "在江边走走停停，扶好栏杆，安全第一。",
+  "voice": "david"
+ },
+ "dlg-s01-大刘-2": {
+  "file": "voice/lines/daliu/D-0027.mp3",
+  "section": "1",
+  "speaker": "NPC·大刘",
+  "text": "这一片我守了八年了，闭着眼都认路。",
+  "voice": "david"
+ },
+ "dlg-s01-小周-0": {
+  "file": "voice/lines/xiaozhou/D-0013.mp3",
+  "section": "1",
+  "speaker": "NPC·小周",
+  "text": "最近在找新工作，先在广场这边帮帮忙。",
+  "voice": "alex"
+ },
+ "dlg-s01-小周-1": {
+  "file": "voice/lines/xiaozhou/D-0014.mp3",
+  "section": "1",
+  "speaker": "NPC·小周",
+  "text": "以前守便利店，夜里饿了的人全靠那口热乎的。",
+  "voice": "alex"
+ },
+ "dlg-s01-小周-2": {
+  "file": "voice/lines/xiaozhou/D-0015.mp3",
+  "section": "1",
+  "speaker": "NPC·小周",
+  "text": "你要是知道哪儿招人，记得告诉我一声。",
+  "voice": "alex"
+ },
+ "dlg-s01-小林-0": {
+  "file": "voice/lines/xiaolin/D-0007.mp3",
+  "section": "1",
+  "speaker": "NPC·小林",
+  "text": "刚下班，准备去外滩吹吹风。",
+  "voice": "anna"
+ },
+ "dlg-s01-小林-1": {
+  "file": "voice/lines/xiaolin/D-0008.mp3",
+  "section": "1",
+  "speaker": "NPC·小林",
+  "text": "今天的会开得头昏脑涨。",
+  "voice": "anna"
+ },
+ "dlg-s01-小林-2": {
+  "file": "voice/lines/xiaolin/D-0009.mp3",
+  "section": "1",
+  "speaker": "NPC·小林",
+  "text": "你也常来陆家嘴这边吗？",
+  "voice": "anna"
+ },
+ "dlg-s01-小美-0": {
+  "file": "voice/lines/xiaomei/D-0022.mp3",
+  "section": "1",
+  "speaker": "NPC·小美",
+  "text": "我在备考呢，想考去苏州那边的学校。",
+  "voice": "anna"
+ },
+ "dlg-s01-小美-1": {
+  "file": "voice/lines/xiaomei/D-0023.mp3",
+  "section": "1",
+  "speaker": "NPC·小美",
+  "text": "广场这边采光好，坐得住，适合看书。",
+  "voice": "anna"
+ },
+ "dlg-s01-小美-2": {
+  "file": "voice/lines/xiaomei/D-0024.mp3",
+  "section": "1",
+  "speaker": "NPC·小美",
+  "text": "等考完了，我要把外滩夜景看个够。",
+  "voice": "anna"
+ },
+ "dlg-s01-王阿姨-0": {
+  "file": "voice/lines/wangayi/D-0001.mp3",
+  "section": "1",
+  "speaker": "NPC·王阿姨",
+  "text": "晨光好呀，吃过早饭没？",
+  "voice": "claire"
+ },
+ "dlg-s01-王阿姨-1": {
+  "file": "voice/lines/wangayi/D-0002.mp3",
+  "section": "1",
+  "speaker": "NPC·王阿姨",
+  "text": "我现在没个固定班，先在广场这边活动活动。",
+  "voice": "claire"
+ },
+ "dlg-s01-王阿姨-2": {
+  "file": "voice/lines/wangayi/D-0003.mp3",
+  "section": "1",
+  "speaker": "NPC·王阿姨",
+  "text": "慢点走，外滩人多，看着点脚下。",
+  "voice": "claire"
+ },
+ "dlg-s01-老陈-0": {
+  "file": "voice/lines/laochen/D-0004.mp3",
+  "section": "1",
+  "speaker": "NPC·老陈",
+  "text": "站岗中，有事招呼一声。",
+  "voice": "charles"
+ },
+ "dlg-s01-老陈-1": {
+  "file": "voice/lines/laochen/D-0005.mp3",
+  "section": "1",
+  "speaker": "NPC·老陈",
+  "text": "陆家嘴这边晚上灯光老灵的。",
+  "voice": "charles"
+ },
+ "dlg-s01-老陈-2": {
+  "file": "voice/lines/laochen/D-0006.mp3",
+  "section": "1",
+  "speaker": "NPC·老陈",
+  "text": "过马路看车，安全第一。",
+  "voice": "charles"
+ },
+ "dlg-s01-阿May-0": {
+  "file": "voice/lines/amay/D-0016.mp3",
+  "section": "1",
+  "speaker": "NPC·阿May",
+  "text": "现在在正大广场这边做活，手艺还在，生煎现做现卖。",
+  "voice": "bella"
+ },
+ "dlg-s01-阿May-1": {
+  "file": "voice/lines/amay/D-0017.mp3",
+  "section": "1",
+  "speaker": "NPC·阿May",
+  "text": "吃饱了才有力气逛街，对伐？",
+  "voice": "bella"
+ },
+ "dlg-s01-阿May-2": {
+  "file": "voice/lines/amay/D-0018.mp3",
+  "section": "1",
+  "speaker": "NPC·阿May",
+  "text": "饿了就来店里坐坐，生煎套餐管饱。",
+  "voice": "bella"
+ },
+ "dlg-s01-阿强-0": {
+  "file": "voice/lines/aqiang/D-0010.mp3",
+  "section": "1",
+  "speaker": "NPC·阿强",
+  "text": "手上还有两单，先走了啊！",
+  "voice": "benjamin"
+ },
+ "dlg-s01-阿强-1": {
+  "file": "voice/lines/aqiang/D-0011.mp3",
+  "section": "1",
+  "speaker": "NPC·阿强",
+  "text": "这一片我熟，哪家店出餐快门儿清。",
+  "voice": "benjamin"
+ },
+ "dlg-s01-阿强-2": {
+  "file": "voice/lines/aqiang/D-0012.mp3",
+  "section": "1",
+  "speaker": "NPC·阿强",
+  "text": "骑车注意安全，头盔戴好。",
+  "voice": "benjamin"
+ },
+ "dlg-s01-陈老师-0": {
+  "file": "voice/lines/chenlaoshi/D-0019.mp3",
+  "section": "1",
+  "speaker": "NPC·陈老师",
+  "text": "外滩这一排老建筑，每栋都有故事。",
+  "voice": "diana"
+ },
+ "dlg-s01-陈老师-1": {
+  "file": "voice/lines/chenlaoshi/D-0020.mp3",
+  "section": "1",
+  "speaker": "NPC·陈老师",
+  "text": "看书要爱惜，折角可不行。",
+  "voice": "diana"
+ },
+ "dlg-s01-陈老师-2": {
+  "file": "voice/lines/chenlaoshi/D-0021.mp3",
+  "section": "1",
+  "speaker": "NPC·陈老师",
+  "text": "安静看书的人，运气都不会差。",
+  "voice": "diana"
+ },
+ "dlg-s02-大刘-dl1": {
+  "file": "voice/lines/daliu/D-0052.mp3",
+  "section": "2",
+  "speaker": "NPC·大刘",
+  "text": "一排老建筑全是故事：汇丰、海关、和平饭店……顺着江边走一圈，老上海和新上海全看遍了。",
+  "voice": "david"
+ },
+ "dlg-s02-大刘-dl2": {
+  "file": "voice/lines/daliu/D-0053.mp3",
+  "section": "2",
+  "speaker": "NPC·大刘",
+  "text": "那是，江边人多，眼睛得尖，脚步得稳。安全这根弦，在我这儿从不松。",
+  "voice": "david"
+ },
+ "dlg-s02-大刘-dl3": {
+  "file": "voice/lines/daliu/D-0054.mp3",
+  "section": "2",
+  "speaker": "NPC·大刘",
+  "text": "八年喽。看着陆家嘴一年比一年亮堂，江边的人换了一茬又一茬，我这脚步还没停。",
+  "voice": "david"
+ },
+ "dlg-s02-小周-xz1": {
+  "file": "voice/lines/xiaozhou/D-0040.mp3",
+  "section": "2",
+  "speaker": "NPC·小周",
+  "text": "投了几份简历，还在等消息。以前守店时饭团和关东煮卖得最好，夜里加班的人全靠它们续命。",
+  "voice": "alex"
+ },
+ "dlg-s02-小周-xz2": {
+  "file": "voice/lines/xiaozhou/D-0041.mp3",
+  "section": "2",
+  "speaker": "NPC·小周",
+  "text": "嘿嘿，强迫症晚期。以前理货架就讲究整齐，现在干啥都改不了这个习惯。",
+  "voice": "alex"
+ },
+ "dlg-s02-小周-xz3": {
+  "file": "voice/lines/xiaozhou/D-0042.mp3",
+  "section": "2",
+  "speaker": "NPC·小周",
+  "text": "想闯一闯呗。这座城市机会多，人也热心——像你这样的朋友，就挺好的。",
+  "voice": "alex"
+ },
+ "dlg-s02-小林-xl1": {
+  "file": "voice/lines/xiaolin/D-0034.mp3",
+  "section": "2",
+  "speaker": "NPC·小林",
+  "text": "忙是真忙，不过项目上线那天，看着东方明珠的灯，觉得都值了。你呢，工作顺不顺心？",
+  "voice": "anna"
+ },
+ "dlg-s02-小林-xl2": {
+  "file": "voice/lines/xiaolin/D-0035.mp3",
+  "section": "2",
+  "speaker": "NPC·小林",
+  "text": "真的吗？今天特意早起化了妆……被你看出来了，还挺开心的。",
+  "voice": "anna"
+ },
+ "dlg-s02-小林-xl3": {
+  "file": "voice/lines/xiaolin/D-0036.mp3",
+  "section": "2",
+  "speaker": "NPC·小林",
+  "text": "好呀！外滩的晚风最舒服了。下次下班，你在滨江那边等我，不见不散。",
+  "voice": "anna"
+ },
+ "dlg-s02-小美-xm1": {
+  "file": "voice/lines/xiaomei/D-0049.mp3",
+  "section": "2",
+  "speaker": "NPC·小美",
+  "text": "现代物流管理，我想考去苏州那边的学校。数学有点难，不过在广场长椅上自习，氛围也好，坐得住。",
+  "voice": "anna"
+ },
+ "dlg-s02-小美-xm2": {
+  "file": "voice/lines/xiaomei/D-0050.mp3",
+  "section": "2",
+  "speaker": "NPC·小美",
+  "text": "谢谢你……其实我压力挺大的。听你这么说，心里松快多了。等考完试，我请你喝奶茶！",
+  "voice": "anna"
+ },
+ "dlg-s02-小美-xm3": {
+  "file": "voice/lines/xiaomei/D-0051.mp3",
+  "section": "2",
+  "speaker": "NPC·小美",
+  "text": "苏州那边学校多、机会也多。不过上海我也舍不得，到时候……走一步看一步吧，先把试考好。",
+  "voice": "anna"
+ },
+ "dlg-s02-王阿姨-wa1": {
+  "file": "voice/lines/wangayi/D-0028.mp3",
+  "section": "2",
+  "speaker": "NPC·王阿姨",
+  "text": "每天沿着江边走两圈，风吹着，人精神。你们年轻人也要多动动，别老坐着。",
+  "voice": "claire"
+ },
+ "dlg-s02-王阿姨-wa2": {
+  "file": "voice/lines/wangayi/D-0029.mp3",
+  "section": "2",
+  "speaker": "NPC·王阿姨",
+  "text": "我女儿在苏州工作，忙是忙，每个周末都打电话回来。你们年轻人，在外头也要多往家里报平安。",
+  "voice": "claire"
+ },
+ "dlg-s02-王阿姨-wa3": {
+  "file": "voice/lines/wangayi/D-0030.mp3",
+  "section": "2",
+  "speaker": "NPC·王阿姨",
+  "text": "哎哟，嘴真甜！今早晨练多走了两圈，人精神了，气色自然就好。",
+  "voice": "claire"
+ },
+ "dlg-s02-老陈-lc1": {
+  "file": "voice/lines/laochen/D-0031.mp3",
+  "section": "2",
+  "speaker": "NPC·老陈",
+  "text": "上海中心，632 米，我天天在它脚底下站岗。抬头看久了，脖子都练出劲儿了。",
+  "voice": "charles"
+ },
+ "dlg-s02-老陈-lc2": {
+  "file": "voice/lines/laochen/D-0032.mp3",
+  "section": "2",
+  "speaker": "NPC·老陈",
+  "text": "我刚站岗那会儿，陆家嘴还没这么多高楼。现在夜里灯一亮，跟天上的星星连成一片，看不够。",
+  "voice": "charles"
+ },
+ "dlg-s02-老陈-lc3": {
+  "file": "voice/lines/laochen/D-0033.mp3",
+  "section": "2",
+  "speaker": "NPC·老陈",
+  "text": "那是！站岗就得有个站岗的样子。腰板挺直，心里也敞亮。",
+  "voice": "charles"
+ },
+ "dlg-s02-阿May-am1": {
+  "file": "voice/lines/amay/D-0043.mp3",
+  "section": "2",
+  "speaker": "NPC·阿May",
+  "text": "火候是关键：急不得，也拖不得。趁热出锅那一声『滋啦』，最治愈了。",
+  "voice": "bella"
+ },
+ "dlg-s02-阿May-am2": {
+  "file": "voice/lines/amay/D-0044.mp3",
+  "section": "2",
+  "speaker": "NPC·阿May",
+  "text": "那当然，师傅手把手教的！等我有了新店面，第一个请你尝尝我的手艺。",
+  "voice": "bella"
+ },
+ "dlg-s02-阿May-am3": {
+  "file": "voice/lines/amay/D-0045.mp3",
+  "section": "2",
+  "speaker": "NPC·阿May",
+  "text": "我老家在安徽，小时候过年才吃得上家乡小吃。把年味做成日常，是我一直想做的事。",
+  "voice": "bella"
+ },
+ "dlg-s02-阿强-aq1": {
+  "file": "voice/lines/aqiang/D-0037.mp3",
+  "section": "2",
+  "speaker": "NPC·阿强",
+  "text": "外滩那几家老字号最稳，出餐快还不撒汤。新开的店你得等，急死个人。",
+  "voice": "benjamin"
+ },
+ "dlg-s02-阿强-aq2": {
+  "file": "voice/lines/aqiang/D-0038.mp3",
+  "section": "2",
+  "speaker": "NPC·阿强",
+  "text": "勤快点一天五六十单。累是累，可看着这座城市从早忙到晚，心里也热乎。",
+  "voice": "benjamin"
+ },
+ "dlg-s02-阿强-aq3": {
+  "file": "voice/lines/aqiang/D-0039.mp3",
+  "section": "2",
+  "speaker": "NPC·阿强",
+  "text": "哎，谢了兄弟！跑了一上午，正渴着呢。你这人，能处！",
+  "voice": "benjamin"
+ },
+ "dlg-s02-陈老师-ct1": {
+  "file": "voice/lines/chenlaoshi/D-0046.mp3",
+  "section": "2",
+  "speaker": "NPC·陈老师",
+  "text": "《上海老建筑》吧，从外滩看到石库门，看完再去街上走一圈，这座城就不一样了。",
+  "voice": "diana"
+ },
+ "dlg-s02-陈老师-ct2": {
+  "file": "voice/lines/chenlaoshi/D-0047.mp3",
+  "section": "2",
+  "speaker": "NPC·陈老师",
+  "text": "每栋老房子都有故事。武康大楼、国际饭店……有空我带你去认认门牌，讲讲背后的掌故。",
+  "voice": "diana"
+ },
+ "dlg-s02-陈老师-ct3": {
+  "file": "voice/lines/chenlaoshi/D-0048.mp3",
+  "section": "2",
+  "speaker": "NPC·陈老师",
+  "text": "小时候家里没电视，抱着一本旧书能看一下午。后来发现，书里有整个世界，就再也放不下了。",
+  "voice": "diana"
+ },
+ "variant/D-0059-amay": {
+  "file": "voice/variants/D-0059-amay.mp3",
+  "speaker": "D-0059 变体",
+  "voice": "bella"
+ },
+ "variant/D-0059-aqiang": {
+  "file": "voice/variants/D-0059-aqiang.mp3",
+  "speaker": "D-0059 变体",
+  "voice": "benjamin"
+ },
+ "variant/D-0059-chenlaoshi": {
+  "file": "voice/variants/D-0059-chenlaoshi.mp3",
+  "speaker": "D-0059 变体",
+  "voice": "diana"
+ },
+ "variant/D-0059-daliu": {
+  "file": "voice/variants/D-0059-daliu.mp3",
+  "speaker": "D-0059 变体",
+  "voice": "david"
+ },
+ "variant/D-0059-laochen": {
+  "file": "voice/variants/D-0059-laochen.mp3",
+  "speaker": "D-0059 变体",
+  "voice": "charles"
+ },
+ "variant/D-0059-wangayi": {
+  "file": "voice/variants/D-0059-wangayi.mp3",
+  "speaker": "D-0059 变体",
+  "voice": "claire"
+ },
+ "variant/D-0059-xiaolin": {
+  "file": "voice/variants/D-0059-xiaolin.mp3",
+  "speaker": "D-0059 变体",
+  "voice": "anna"
+ },
+ "variant/D-0059-xiaomei": {
+  "file": "voice/variants/D-0059-xiaomei.mp3",
+  "speaker": "D-0059 变体",
+  "voice": "anna"
+ },
+ "variant/D-0059-xiaozhou": {
+  "file": "voice/variants/D-0059-xiaozhou.mp3",
+  "speaker": "D-0059 变体",
+  "voice": "alex"
+ }
+}
